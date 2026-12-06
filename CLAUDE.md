@@ -49,6 +49,9 @@ build settings (and keep it valid: Xcode cannot open a malformed `pbxproj`).
 - **Logic out of views.** Filtering, sorting, validation, Markdown parsing and import/export
   are plain Swift types (structs/enums) that take values and return values, so they can be
   unit-tested without SwiftUI or a `ModelContainer`.
+- **Markdown**: `Shared/Markdown/MarkdownParser` handles the block subset (headings, paragraphs,
+  bullet / numbered lists nested by 2-space indentation); inline styles are rendered with
+  `AttributedString(markdown:)`. Extend the parser (with tests) rather than adding a dependency.
 - **Filtering is done in memory** on the fetched games (a personal collection is small, and
   SwiftData predicates cannot query arrays of Codable values).
 

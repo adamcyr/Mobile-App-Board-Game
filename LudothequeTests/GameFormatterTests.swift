@@ -19,3 +19,16 @@ struct GameFormatterTests {
         #expect(GameFormatter.minimumAge(8) == "8 ans et +")
     }
 }
+
+struct GameStatusFormatterTests {
+    @Test func describesOwnedAndWishlistByTheirLabel() {
+        #expect(GameFormatter.status(.owned, loanedTo: "Camille") == "Possédé")
+        #expect(GameFormatter.status(.wishlist, loanedTo: nil) == "Liste de souhaits")
+    }
+
+    @Test func describesLoanWithBorrower() {
+        #expect(GameFormatter.status(.loaned, loanedTo: "Camille") == "Prêté à Camille")
+        #expect(GameFormatter.status(.loaned, loanedTo: "  ") == "Prêté")
+        #expect(GameFormatter.status(.loaned, loanedTo: nil) == "Prêté")
+    }
+}

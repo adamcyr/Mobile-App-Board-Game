@@ -12,11 +12,16 @@ struct CollectionView: View {
                     CollectionEmptyStateView()
                 } else {
                     List(games) { game in
-                        GameRowView(game: game)
+                        NavigationLink(value: game) {
+                            GameRowView(game: game)
+                        }
                     }
                 }
             }
             .navigationTitle("Collection")
+            .navigationDestination(for: BoardGame.self) { game in
+                GameDetailView(game: game)
+            }
         }
     }
 }

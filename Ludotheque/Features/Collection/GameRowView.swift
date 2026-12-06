@@ -48,10 +48,7 @@ struct GameRowView: View {
     }
 
     private var statusText: String {
-        if game.status == .loaned, let borrower = game.loanedTo, !borrower.isEmpty {
-            return "Prêté à \(borrower)"
-        }
-        return game.status.label
+        GameFormatter.status(game.status, loanedTo: game.loanedTo)
     }
 
     private var accessibilityText: String {
