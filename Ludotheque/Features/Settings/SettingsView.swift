@@ -5,6 +5,8 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             Form {
+                SampleGamesSection()
+
                 Section("À propos") {
                     LabeledContent("Version", value: AppInfo.current)
                 }
@@ -16,4 +18,5 @@ struct SettingsView: View {
 
 #Preview {
     SettingsView()
+        .modelContainer(PreviewSampleData.container)
 }

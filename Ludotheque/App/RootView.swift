@@ -20,4 +20,5 @@ struct RootView: View {
 
 #Preview {
     RootView()
+        .modelContainer(PreviewSampleData.container)
 }

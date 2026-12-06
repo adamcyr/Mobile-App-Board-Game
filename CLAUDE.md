@@ -31,7 +31,8 @@ Ludotheque/                    App target sources — any file added here is com
     GameDetail/                Game sheet: badges, rules (Markdown), setup checklist
     GameEditor/                Add / edit form with validation
     Settings/                  JSON export / import, sample data management, about
-  Shared/                      Reusable views, Markdown renderer, backup codec, helpers
+  Shared/                      Reusable code: Components/ (views), SampleData/ (first-launch
+                               example games, seeder, preview container), formatters, Markdown, backup
   Resources/Assets.xcassets    App icon, accent color
 LudothequeTests/               Swift Testing unit tests (`@testable import Ludotheque`)
 ```
@@ -59,8 +60,13 @@ build settings (and keep it valid: Xcode cannot open a malformed `pbxproj`).
 - **Stay CloudKit-compatible** (iCloud sync is a planned feature): no `@Attribute(.unique)`,
   every stored property is optional or has a default value, every relationship is optional.
 - Each model has a stable `id: UUID` used by import/export to match records.
-- Enums are stored as their `String` raw value so adding a case never breaks existing data;
-  unknown raw values must decode to a sensible fallback.
+- Enums are stored as raw values in `…Raw` properties (`statusRaw`, `complexityRaw`,
+  `playStylesRaw`) and exposed through typed accessors in `Models/BoardGame.swift`, so adding a
+  case never breaks existing data; unknown raw values decode to a sensible fallback.
+- `BoardGame` is a typealias to the current schema's model (`SchemaV1.BoardGame`). Always use the
+  typealias outside `Models/`.
+- Codable value types stored in models (e.g. `SetupStep`) decode tolerantly (`decodeIfPresent`
+  with defaults) so new fields can be added later.
 - The JSON backup format (`BackupDocument`, with a `formatVersion`) is a separate DTO layer,
   decoupled from the SwiftData models.
 
@@ -79,6 +85,7 @@ barcode scan to add a game.
 - Every icon-only control and every badge has a VoiceOver label
   (`accessibilityLabel`, combine badge contents with `accessibilityElement(children: .combine)`).
 - Use `ContentUnavailableView` for empty states.
+- Previews use `PreviewSampleData.container` (in-memory, filled with the sample games).
 
 ## Build & test
 
