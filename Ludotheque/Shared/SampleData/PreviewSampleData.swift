@@ -1,4 +1,5 @@
 #if DEBUG
+import Foundation
 import SwiftData
 
 /// In-memory container filled with the sample games, for SwiftUI previews.
