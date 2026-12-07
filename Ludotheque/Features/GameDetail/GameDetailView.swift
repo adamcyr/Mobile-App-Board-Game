@@ -6,7 +6,14 @@ import UIKit
 struct GameDetailView: View {
     let game: BoardGame
 
+    @Environment(\.modelContext) private var modelContext
+    @Environment(\.dismiss) private var dismiss
+
     @State private var selectedTab: DetailTab = .rules
+    @State private var isEditing = false
+    /// Set when the game is deleted from the editor: the sheet pops back to the collection,
+    /// and the game is deleted once this screen has disappeared (never while it is displayed).
+    @State private var isPendingDeletion = false
     @ScaledMetric(relativeTo: .body) private var coverHeight: CGFloat = 340
 
     enum DetailTab: String, CaseIterable, Identifiable {
@@ -53,8 +60,30 @@ struct GameDetailView: View {
         .navigationBarTitleDisplayMode(.inline)
         .toolbarBackground(.hidden, for: .navigationBar)
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItemGroup(placement: .topBarTrailing) {
+                Button {
+                    isEditing = true
+                } label: {
+                    Image(systemName: "pencil")
+                }
+                .accessibilityLabel("Modifier le jeu")
+
                 FavoriteButton(game: game)
+            }
+        }
+        .sheet(isPresented: $isEditing, onDismiss: {
+            if isPendingDeletion {
+                dismiss()
+            }
+        }) {
+            GameEditorView(mode: .edit(game)) {
+                isPendingDeletion = true
+            }
+        }
+        .onDisappear {
+            if isPendingDeletion {
+                modelContext.delete(game)
+                try? modelContext.save()
             }
         }
     }

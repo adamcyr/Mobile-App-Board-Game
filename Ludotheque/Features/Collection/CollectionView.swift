@@ -4,26 +4,79 @@ import SwiftUI
 /// The user's board games as a grid of covers, sorted by name.
 struct CollectionView: View {
     @Query(sort: \BoardGame.name) private var games: [BoardGame]
+    @Environment(\.modelContext) private var modelContext
+
+    @State private var editorMode: GameEditorMode?
+    @State private var gamePendingDeletion: BoardGame?
 
     var body: some View {
         NavigationStack {
             Group {
                 if games.isEmpty {
-                    CollectionEmptyStateView()
+                    CollectionEmptyStateView {
+                        editorMode = .add
+                    }
                 } else {
-                    CollectionGridView(games: games)
+                    CollectionGridView(
+                        games: games,
+                        onEdit: { editorMode = .edit($0) },
+                        onDelete: { gamePendingDeletion = $0 }
+                    )
                 }
             }
             .navigationTitle("Collection")
             .navigationDestination(for: BoardGame.self) { game in
                 GameDetailView(game: game)
             }
+            .toolbar {
+                ToolbarItem(placement: .primaryAction) {
+                    Button {
+                        editorMode = .add
+                    } label: {
+                        Label("Ajouter un jeu", systemImage: "plus")
+                    }
+                }
+            }
+            .sheet(item: $editorMode) { mode in
+                GameEditorView(mode: mode)
+            }
+            .confirmationDialog(
+                "Supprimer ce jeu ?",
+                isPresented: isConfirmingDeletion,
+                titleVisibility: .visible,
+                presenting: gamePendingDeletion
+            ) { game in
+                Button("Supprimer « \(game.name) »", role: .destructive) {
+                    delete(game)
+                }
+            } message: { _ in
+                Text("Cette action est irréversible.")
+            }
         }
+    }
+
+    private var isConfirmingDeletion: Binding<Bool> {
+        Binding(
+            get: { gamePendingDeletion != nil },
+            set: { isPresented in
+                if !isPresented {
+                    gamePendingDeletion = nil
+                }
+            }
+        )
+    }
+
+    private func delete(_ game: BoardGame) {
+        modelContext.delete(game)
+        try? modelContext.save()
+        gamePendingDeletion = nil
     }
 }
 
 private struct CollectionGridView: View {
     let games: [BoardGame]
+    let onEdit: (BoardGame) -> Void
+    let onDelete: (BoardGame) -> Void
 
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
@@ -43,6 +96,18 @@ private struct CollectionGridView: View {
                             GameCardView(game: game)
                         }
                         .buttonStyle(.plain)
+                        .contextMenu {
+                            Button {
+                                onEdit(game)
+                            } label: {
+                                Label("Modifier", systemImage: "pencil")
+                            }
+                            Button(role: .destructive) {
+                                onDelete(game)
+                            } label: {
+                                Label("Supprimer", systemImage: "trash")
+                            }
+                        }
                     }
                 }
             }

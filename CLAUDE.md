@@ -53,6 +53,11 @@ build settings (and keep it valid: Xcode cannot open a malformed `pbxproj`).
 - **Markdown**: `Shared/Markdown/MarkdownParser` handles the block subset (headings, paragraphs,
   bullet / numbered lists nested by 2-space indentation); inline styles are rendered with
   `AttributedString(markdown:)`. Extend the parser (with tests) rather than adding a dependency.
+- **Editing** goes through `GameDraft` (a value copy of a game with validation); nothing touches the
+  model until the user saves. Cover photos come from VisionKit's document camera (device only, edge
+  detection and crop) or `PhotosPicker`, then `CoverImageProcessor` downsizes them (1600 px max, JPEG).
+- **Deleting a displayed game**: pop the screen first, delete in `onDisappear` (never delete a model
+  that a visible view still reads).
 - **Filtering is done in memory** on the fetched games (a personal collection is small, and
   SwiftData predicates cannot query arrays of Codable values).
 
