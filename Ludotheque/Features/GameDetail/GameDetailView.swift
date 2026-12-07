@@ -6,7 +6,6 @@ import UIKit
 struct GameDetailView: View {
     let game: BoardGame
 
-    @Environment(\.modelContext) private var modelContext
     @Environment(\.dismiss) private var dismiss
 
     @State private var selectedTab: DetailTab = .rules
@@ -81,9 +80,11 @@ struct GameDetailView: View {
             }
         }
         .onDisappear {
-            if isPendingDeletion {
-                modelContext.delete(game)
-                try? modelContext.save()
+            // Use the game's own context rather than an environment property
+            // (a ModelContext stored in the view triggers a Sendable warning).
+            if isPendingDeletion, let context = game.modelContext {
+                context.delete(game)
+                try? context.save()
             }
         }
     }
