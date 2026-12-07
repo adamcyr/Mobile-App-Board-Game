@@ -77,16 +77,17 @@ struct GameDraftValidationTests {
 struct GameDraftEditingTests {
     @Test func addsTrimmedMechanic() {
         var draft = GameDraft()
-        #expect(draft.addMechanic("  Bluff "))
+        // Mutating calls cannot go inside #expect: call first, then check the result.
+        let added = draft.addMechanic("  Bluff ")
+        #expect(added)
         #expect(draft.mechanics == ["Bluff"])
     }
 
     @Test func ignoresBlankAndDuplicateMechanics() {
         var draft = GameDraft()
         draft.addMechanic("Enchères")
-        #expect(!draft.addMechanic("   "))
-        #expect(!draft.addMechanic("encheres"))
-        #expect(!draft.addMechanic("ENCHÈRES"))
+        let results = ["   ", "encheres", "ENCHÈRES"].map { draft.addMechanic($0) }
+        #expect(results == [false, false, false])
         #expect(draft.mechanics == ["Enchères"])
     }
 
