@@ -3,12 +3,15 @@ import SwiftUI
 import UIKit
 
 /// Cover photo: preview, scan the box with the camera, pick from Photos, or remove.
+///
+/// The scanner presentation and the Photos loading live in `GameEditorView`, on the `Form`:
+/// modifiers attached to a `Section` are applied to each of its rows, so a `.fullScreenCover`
+/// here would be installed several times and the camera would close right after opening.
 struct EditorCoverSection: View {
     @Binding var draft: GameDraft
-
-    @State private var photoItem: PhotosPickerItem?
-    @State private var isShowingScanner = false
-    @State private var isProcessing = false
+    @Binding var isShowingScanner: Bool
+    @Binding var photoItem: PhotosPickerItem?
+    let isProcessingPhoto: Bool
 
     @ScaledMetric(relativeTo: .body) private var previewHeight: CGFloat = 200
 
@@ -18,7 +21,7 @@ struct EditorCoverSection: View {
                 .frame(height: previewHeight)
                 .overlay { preview }
                 .overlay {
-                    if isProcessing {
+                    if isProcessingPhoto {
                         ProgressView()
                             .controlSize(.large)
                     }
@@ -51,19 +54,7 @@ struct EditorCoverSection: View {
         } header: {
             Text("Couverture")
         } footer: {
-            Text("Cadre le dessus de la boîte : l'appareil photo détecte ses bords et la recadre.")
-        }
-        .onChange(of: photoItem) { _, item in
-            loadPhoto(item)
-        }
-        .fullScreenCover(isPresented: $isShowingScanner) {
-            DocumentScannerView { image in
-                isShowingScanner = false
-                setCover(image)
-            } onCancel: {
-                isShowingScanner = false
-            }
-            .ignoresSafeArea()
+            Text("Cadre le dessus de la boîte : l'appareil photo détecte ses bords et la recadre. Touche « Enregistrer » une fois la photo prise.")
         }
     }
 
@@ -78,22 +69,6 @@ struct EditorCoverSection: View {
                 title: draft.name.isEmpty ? "Nouveau jeu" : draft.name,
                 palette: CoverPalette.forSeed(draft.id)
             )
-        }
-    }
-
-    private func setCover(_ image: UIImage) {
-        draft.coverImageData = CoverImageProcessor.preparedJPEGData(from: image)
-    }
-
-    private func loadPhoto(_ item: PhotosPickerItem?) {
-        guard let item else { return }
-        isProcessing = true
-        Task {
-            if let data = try? await item.loadTransferable(type: Data.self), let image = UIImage(data: data) {
-                setCover(image)
-            }
-            isProcessing = false
-            photoItem = nil
         }
     }
 }

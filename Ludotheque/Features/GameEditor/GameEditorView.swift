@@ -1,5 +1,7 @@
+import PhotosUI
 import SwiftData
 import SwiftUI
+import UIKit
 
 /// Add / edit form for a game, presented as a sheet.
 /// Works on a `GameDraft` copy: nothing is saved until the user taps Ajouter / Enregistrer.
@@ -17,6 +19,9 @@ struct GameEditorView: View {
 
     @State private var isConfirmingDiscard = false
     @State private var isConfirmingDeletion = false
+    @State private var isShowingScanner = false
+    @State private var photoItem: PhotosPickerItem?
+    @State private var isProcessingPhoto = false
 
     init(mode: GameEditorMode, onDelete: (() -> Void)? = nil) {
         self.mode = mode
@@ -35,7 +40,12 @@ struct GameEditorView: View {
     var body: some View {
         NavigationStack {
             Form {
-                EditorCoverSection(draft: $draft)
+                EditorCoverSection(
+                    draft: $draft,
+                    isShowingScanner: $isShowingScanner,
+                    photoItem: $photoItem,
+                    isProcessingPhoto: isProcessingPhoto
+                )
                 EditorIdentitySection(draft: $draft)
                 EditorPlayersSection(draft: $draft)
                 EditorPlayTimeSection(draft: $draft)
@@ -50,6 +60,19 @@ struct GameEditorView: View {
                 if mode.isEditing {
                     deleteSection
                 }
+            }
+            // Presentations stay on the Form, never on a Section (see EditorCoverSection).
+            .fullScreenCover(isPresented: $isShowingScanner) {
+                DocumentScannerView { image in
+                    setCover(image)
+                    isShowingScanner = false
+                } onCancel: {
+                    isShowingScanner = false
+                }
+                .ignoresSafeArea()
+            }
+            .onChange(of: photoItem) { _, item in
+                loadPhoto(item)
             }
             .navigationTitle(mode.isEditing ? "Modifier le jeu" : "Nouveau jeu")
             .navigationBarTitleDisplayMode(.inline)
@@ -105,6 +128,22 @@ struct GameEditorView: View {
             isConfirmingDiscard = true
         } else {
             dismiss()
+        }
+    }
+
+    private func setCover(_ image: UIImage) {
+        draft.coverImageData = CoverImageProcessor.preparedJPEGData(from: image)
+    }
+
+    private func loadPhoto(_ item: PhotosPickerItem?) {
+        guard let item else { return }
+        isProcessingPhoto = true
+        Task {
+            if let data = try? await item.loadTransferable(type: Data.self), let image = UIImage(data: data) {
+                setCover(image)
+            }
+            isProcessingPhoto = false
+            photoItem = nil
         }
     }
 
