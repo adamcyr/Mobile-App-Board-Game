@@ -15,6 +15,11 @@ struct GameFormatterTests {
         #expect(GameFormatter.playTimeAccessibility(min: 30, max: 45) == "De 30 à 45 minutes")
     }
 
+    @Test func formatsBareRanges() {
+        #expect(GameFormatter.range(min: 2, max: 4) == "2–4")
+        #expect(GameFormatter.range(min: 30, max: 30) == "30")
+    }
+
     @Test func formatsAge() {
         #expect(GameFormatter.minimumAge(8) == "8 ans et +")
     }

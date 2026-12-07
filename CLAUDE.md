@@ -31,8 +31,9 @@ Ludotheque/                    App target sources — any file added here is com
     GameDetail/                Game sheet: badges, rules (Markdown), setup checklist
     GameEditor/                Add / edit form with validation
     Settings/                  JSON export / import, sample data management, about
-  Shared/                      Reusable code: Components/ (views), SampleData/ (first-launch
-                               example games, seeder, preview container), formatters, Markdown, backup
+  Shared/                      Reusable code: Design/ (tokens, palettes), Components/ (views),
+                               SampleData/ (first-launch example games, seeder, preview container),
+                               formatters, Markdown, backup
   Resources/Assets.xcassets    App icon, accent color
 LudothequeTests/               Swift Testing unit tests (`@testable import Ludotheque`)
 ```
@@ -79,6 +80,20 @@ Play history (dates, players, winner, scores) · "What do we play tonight?" sugg
 (reuses the collection filters) · import from an online source (e.g. BoardGameGeek) ·
 iCloud/CloudKit family sync · game tools (timer, first-player picker, score counter) ·
 barcode scan to add a game.
+
+## Visual style ("Vitrine")
+
+Mockups: https://claude.ai/artifact/3jksze9JnNPQQTdKnZyPju (owner-only canvas).
+
+- Simple but vibrant: white / system background, heavy black titles, **one accent color: green**
+  (`AccentColor` asset, #0B7F57 light / #1FA571 dark). Strong colors come from the covers.
+- Covers are the hero: square cards in a 2-column grid (1 column at accessibility sizes), a large
+  cover on the game sheet with the content in a rounded panel overlapping it.
+- Games without a photo get a generated cover (`GeneratedCoverView`) from a stable `CoverPalette`
+  picked from the game's `id` (FNV-1a hash). The palette also colors the game's setup progress card.
+- Layout constants live in `Shared/Design/DesignTokens.swift`; use them instead of magic numbers.
+- Key numbers are tiles (`GameStatsView`), secondary traits are capsule chips (`GameBadgeView`),
+  complexity is five pips (`ComplexityPipsView`).
 
 ## UX conventions
 

@@ -1,10 +1,13 @@
 import SwiftUI
+import UIKit
 
-/// The game sheet: characteristics as badges, then the rules or the setup checklist.
+/// The game sheet: a large cover, then a rounded panel with the key numbers,
+/// chips, notes, and the rules or the setup checklist.
 struct GameDetailView: View {
     let game: BoardGame
 
     @State private var selectedTab: DetailTab = .rules
+    @ScaledMetric(relativeTo: .body) private var coverHeight: CGFloat = 340
 
     enum DetailTab: String, CaseIterable, Identifiable {
         case rules
@@ -22,34 +25,66 @@ struct GameDetailView: View {
 
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 20) {
-                GameHeaderView(game: game)
-                GameBadgesView(badges: GameBadge.badges(for: game))
-
-                if !game.notes.isEmpty {
-                    GameNotesView(notes: game.notes)
-                }
-
-                Picker("Affichage", selection: $selectedTab) {
-                    ForEach(DetailTab.allCases) { tab in
-                        Text(tab.label).tag(tab)
+            VStack(spacing: 0) {
+                Color.clear
+                    .frame(height: coverHeight)
+                    .overlay {
+                        GameCoverView(game: game)
                     }
-                }
-                .pickerStyle(.segmented)
+                    .clipped()
 
-                switch selectedTab {
-                case .rules:
-                    GameRulesView(markdown: game.rulesOverview)
-                case .setup:
-                    SetupChecklistView(game: game)
-                }
+                content
+                    .padding(.horizontal, 20)
+                    .padding(.top, 24)
+                    .padding(.bottom, 32)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .background(
+                        Color(.systemBackground),
+                        in: UnevenRoundedRectangle(
+                            topLeadingRadius: DesignTokens.sheetRadius,
+                            topTrailingRadius: DesignTokens.sheetRadius,
+                            style: .continuous
+                        )
+                    )
+                    .padding(.top, -DesignTokens.sheetRadius)
             }
-            .padding()
         }
-        .navigationTitle(game.name)
+        .ignoresSafeArea(edges: .top)
+        .navigationBarTitleDisplayMode(.inline)
+        .toolbarBackground(.hidden, for: .navigationBar)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 FavoriteButton(game: game)
+            }
+        }
+    }
+
+    private var content: some View {
+        VStack(alignment: .leading, spacing: 20) {
+            GameHeaderView(game: game)
+            GameStatsView(game: game)
+
+            let badges = GameBadge.badges(for: game)
+            if !badges.isEmpty {
+                GameBadgesView(badges: badges)
+            }
+
+            if !game.notes.isEmpty {
+                GameNotesView(notes: game.notes)
+            }
+
+            Picker("Affichage", selection: $selectedTab) {
+                ForEach(DetailTab.allCases) { tab in
+                    Text(tab.label).tag(tab)
+                }
+            }
+            .pickerStyle(.segmented)
+
+            switch selectedTab {
+            case .rules:
+                GameRulesView(markdown: game.rulesOverview)
+            case .setup:
+                SetupChecklistView(game: game)
             }
         }
     }
@@ -63,7 +98,8 @@ private struct FavoriteButton: View {
             game.isFavorite.toggle()
         } label: {
             Image(systemName: game.isFavorite ? "heart.fill" : "heart")
-                .foregroundStyle(.pink)
+                .foregroundStyle(Color.accentColor)
+                .symbolEffect(.bounce, value: game.isFavorite)
         }
         .accessibilityLabel(game.isFavorite ? "Retirer des favoris" : "Ajouter aux favoris")
         .sensoryFeedback(.selection, trigger: game.isFavorite)

@@ -2,37 +2,23 @@ import Testing
 @testable import Ludotheque
 
 struct GameBadgeTests {
-    @Test func listsCharacteristicsThenStylesThenMechanics() {
+    @Test func listsBestPlayerCountThenStylesThenMechanics() {
         let game = BoardGame(
             name: "Test",
-            minPlayers: 2,
-            maxPlayers: 4,
             bestPlayerCount: 3,
-            minPlayTime: 30,
-            maxPlayTime: 45,
-            minAge: 10,
-            complexity: .hard,
             playStyles: [.solo, .cooperative],
             mechanics: ["Draft", "Bluff"]
         )
 
         let badges = GameBadge.badges(for: game)
 
-        #expect(badges.map(\.id) == [
-            "players", "best", "time", "age", "complexity",
-            "style-cooperative", "style-solo",
-            "mechanic-0", "mechanic-1",
-        ])
-        #expect(badges.map(\.text) == [
-            "2–4 joueurs", "Idéal à 3", "30–45 min", "10 ans et +", "Difficile",
-            "Coopératif", "Solo",
-            "Draft", "Bluff",
-        ])
+        #expect(badges.map(\.id) == ["best", "style-cooperative", "style-solo", "mechanic-0", "mechanic-1"])
+        #expect(badges.map(\.text) == ["Idéal à 3", "Coopératif", "Solo", "Draft", "Bluff"])
+        #expect(badges.map(\.kind) == [.highlight, .playStyle, .playStyle, .mechanic, .mechanic])
     }
 
-    @Test func omitsBestPlayerCountWhenUnknown() {
-        let badges = GameBadge.badges(for: BoardGame(name: "Test"))
-        #expect(!badges.contains { $0.id == "best" })
+    @Test func isEmptyWithoutBestCountStylesOrMechanics() {
+        #expect(GameBadge.badges(for: BoardGame(name: "Test")).isEmpty)
     }
 
     @Test func everyBadgeHasASpokenLabel() {

@@ -1,6 +1,7 @@
 import SwiftUI
+import UIKit
 
-/// A single rounded badge. Read by VoiceOver as one element with a spoken label.
+/// A single capsule chip. Read by VoiceOver as one element with a spoken label.
 struct GameBadgeView: View {
     let badge: GameBadge
 
@@ -8,28 +9,33 @@ struct GameBadgeView: View {
         HStack(spacing: 6) {
             if let systemImage = badge.systemImage {
                 Image(systemName: systemImage)
-                    .foregroundStyle(tint)
+                    .foregroundStyle(Color.accentColor)
             }
             Text(badge.text)
         }
-        .font(.subheadline.weight(.medium))
-        .padding(.horizontal, 10)
-        .padding(.vertical, 6)
-        .background(tint.opacity(0.15), in: RoundedRectangle(cornerRadius: 10))
+        .font(.subheadline.weight(badge.kind == .mechanic ? .medium : .semibold))
+        .foregroundStyle(badge.kind == .mechanic ? Color.secondary : Color.primary)
+        .padding(.horizontal, 12)
+        .padding(.vertical, 7)
+        .background { background }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(badge.accessibilityLabel)
     }
 
-    private var tint: Color {
+    @ViewBuilder
+    private var background: some View {
         switch badge.kind {
-        case .characteristic: .accentColor
-        case .playStyle: .indigo
-        case .mechanic: .gray
+        case .highlight:
+            Capsule().fill(Color.accentColor.opacity(0.18))
+        case .playStyle:
+            Capsule().fill(Color.accentColor.opacity(0.1))
+        case .mechanic:
+            Capsule().strokeBorder(Color(.separator), lineWidth: 1)
         }
     }
 }
 
-/// All the badges of a game, wrapping over several lines.
+/// All the chips of a game, wrapping over several lines.
 struct GameBadgesView: View {
     let badges: [GameBadge]
 
