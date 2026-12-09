@@ -23,9 +23,7 @@ struct CollectionGridView<Header: View>: View {
                             GameCardView(game: game)
                         }
                         .buttonStyle(.plain)
-                        .contextMenu {
-                            GameActionButtons(game: game, onEdit: onEdit, onDelete: onDelete)
-                        }
+                        .gameActions(for: game, onEdit: onEdit, onDelete: onDelete)
                     }
                 }
             }

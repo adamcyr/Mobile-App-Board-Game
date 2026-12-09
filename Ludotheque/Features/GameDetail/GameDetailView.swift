@@ -13,7 +13,6 @@ struct GameDetailView: View {
     /// Set when the game is deleted from the editor: the sheet pops back to the collection,
     /// and the game is deleted once this screen has disappeared (never while it is displayed).
     @State private var isPendingDeletion = false
-    @ScaledMetric(relativeTo: .body) private var coverHeight: CGFloat = 340
 
     enum DetailTab: String, CaseIterable, Identifiable {
         case rules
@@ -33,7 +32,7 @@ struct GameDetailView: View {
         ScrollView {
             VStack(spacing: 0) {
                 Color.clear
-                    .frame(height: coverHeight)
+                    .frame(height: DesignTokens.detailCoverHeight)
                     .overlay {
                         GameCoverView(game: game)
                     }

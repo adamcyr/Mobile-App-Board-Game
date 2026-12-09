@@ -14,9 +14,7 @@ struct CollectionListView<Header: View>: View {
                     NavigationLink(value: game) {
                         GameRowView(game: game)
                     }
-                    .contextMenu {
-                        GameActionButtons(game: game, onEdit: onEdit, onDelete: onDelete)
-                    }
+                    .gameActions(for: game, onEdit: onEdit, onDelete: onDelete)
                     // No destructive role: the row stays until the deletion is confirmed.
                     .swipeActions(edge: .trailing, allowsFullSwipe: false) {
                         Button {

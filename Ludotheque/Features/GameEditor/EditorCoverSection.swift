@@ -13,12 +13,10 @@ struct EditorCoverSection: View {
     @Binding var photoItem: PhotosPickerItem?
     let isProcessingPhoto: Bool
 
-    @ScaledMetric(relativeTo: .body) private var previewHeight: CGFloat = 200
-
     var body: some View {
         Section {
             Color.clear
-                .frame(height: previewHeight)
+                .frame(height: DesignTokens.editorCoverHeight)
                 .overlay { preview }
                 .overlay {
                     if isProcessingPhoto {
