@@ -1,25 +1,24 @@
 import SwiftUI
 
-/// Colors and pattern of a generated cover, used when a game has no photo.
-/// Each game gets a stable palette derived from its `id`, which also tints its game sheet.
+/// Colors of a generated cover, used when a game has no photo.
+/// Each game gets a stable palette derived from its `id`, which also tints its setup progress card.
+/// Deep, slightly muted colors so generated covers sit quietly next to real box photos.
 struct CoverPalette {
-    enum Pattern: CaseIterable {
-        case moon, diamonds, lanterns, band, bubbles, planet
-    }
-
     let background: Color
+    /// Accent for the cover's frame and rule, and the progress bar.
     let shape: Color
     /// Text color that stays readable on `background`.
     let text: Color
-    let pattern: Pattern
 
     static let all: [CoverPalette] = [
-        CoverPalette(background: Color(hex: 0x24275E), shape: Color(hex: 0xFFD84D), text: .white, pattern: .moon),
-        CoverPalette(background: Color(hex: 0xFFB020), shape: Color(hex: 0x8A3B12), text: Color(hex: 0x2A1400), pattern: .diamonds),
-        CoverPalette(background: Color(hex: 0xE4386B), shape: Color(hex: 0xFFE3A3), text: .white, pattern: .lanterns),
-        CoverPalette(background: Color(hex: 0x00806D), shape: Color(hex: 0x0B3D3A), text: .white, pattern: .band),
-        CoverPalette(background: Color(hex: 0x0A5BD6), shape: Color(hex: 0x7FD3FF), text: .white, pattern: .bubbles),
-        CoverPalette(background: Color(hex: 0x6C4BFF), shape: Color(hex: 0x00E0B8), text: .white, pattern: .planet),
+        CoverPalette(background: Color(hex: 0x1F2A44), shape: Color(hex: 0xE9C46A), text: .white),
+        CoverPalette(background: Color(hex: 0x2D4A3E), shape: Color(hex: 0xC9D6A3), text: .white),
+        CoverPalette(background: Color(hex: 0x8C3B2E), shape: Color(hex: 0xF2C6A0), text: .white),
+        CoverPalette(background: Color(hex: 0x4A2C4F), shape: Color(hex: 0xE7B7C8), text: .white),
+        CoverPalette(background: Color(hex: 0x1E5A73), shape: Color(hex: 0xA8DADC), text: .white),
+        CoverPalette(background: Color(hex: 0xD9A441), shape: Color(hex: 0x5A3E12), text: Color(hex: 0x2B1D05)),
+        CoverPalette(background: Color(hex: 0xA3B18A), shape: Color(hex: 0x344E41), text: Color(hex: 0x1B261F)),
+        CoverPalette(background: Color(hex: 0x3D405B), shape: Color(hex: 0xF4A261), text: .white),
     ]
 
     static func forSeed(_ seed: UUID) -> CoverPalette {

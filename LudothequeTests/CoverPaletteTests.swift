@@ -23,9 +23,8 @@ struct CoverPaletteTests {
         #expect(indices.count > 1)
     }
 
-    @Test func eachPatternIsUsedOnce() {
-        let patterns = CoverPalette.all.map(\.pattern)
-        #expect(Set(patterns).count == patterns.count)
-        #expect(Set(patterns) == Set(CoverPalette.Pattern.allCases))
+    @Test func palettesHaveDistinctBackgrounds() {
+        let backgrounds = CoverPalette.all.map(\.background)
+        #expect(Set(backgrounds).count == backgrounds.count)
     }
 }

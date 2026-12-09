@@ -1,7 +1,7 @@
 import SwiftUI
 
-/// Box-art-like cover drawn from a palette: flat color, a few geometric shapes and the title.
-/// Decorative, hidden from VoiceOver. Shapes stay in the top part so the title remains readable.
+/// Sober cover drawn when a game has no photo: a deep color, a thin inset frame,
+/// a small die and the title. Decorative, hidden from VoiceOver.
 struct GeneratedCoverView: View {
     let title: String
     let palette: CoverPalette
@@ -10,100 +10,38 @@ struct GeneratedCoverView: View {
     var body: some View {
         GeometryReader { proxy in
             let side = min(proxy.size.width, proxy.size.height)
+
             ZStack(alignment: .bottomLeading) {
                 palette.background
-                CoverPatternView(pattern: palette.pattern, color: palette.shape, size: proxy.size)
-                if showsTitle {
-                    Text(title.uppercased())
-                        .font(.system(size: max(side * 0.1, 9), weight: .heavy))
-                        .foregroundStyle(palette.text)
-                        .lineLimit(3)
-                        .minimumScaleFactor(0.6)
-                        .padding(side * 0.08)
+                // Soft light from the top, like a printed box.
+                LinearGradient(colors: [.white.opacity(0.14), .clear], startPoint: .top, endPoint: .center)
+
+                RoundedRectangle(cornerRadius: side * 0.04, style: .continuous)
+                    .strokeBorder(palette.shape.opacity(0.55), lineWidth: max(1, side * 0.008))
+                    .padding(side * 0.05)
+
+                VStack(alignment: .leading, spacing: side * 0.045) {
+                    Image(systemName: "die.face.5")
+                        .font(.system(size: max(side * 0.09, 8), weight: .regular))
+                        .foregroundStyle(palette.shape)
+                    Spacer(minLength: 0)
+                    if showsTitle {
+                        Capsule()
+                            .fill(palette.shape)
+                            .frame(width: side * 0.14, height: max(1.5, side * 0.014))
+                        Text(title)
+                            .font(.system(size: max(side * 0.11, 9), weight: .bold, design: .serif))
+                            .foregroundStyle(palette.text)
+                            .lineLimit(3)
+                            .minimumScaleFactor(0.55)
+                    }
                 }
+                .padding(side * 0.12)
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
             }
             .frame(width: proxy.size.width, height: proxy.size.height)
         }
         .accessibilityHidden(true)
-    }
-}
-
-private struct CoverPatternView: View {
-    let pattern: CoverPalette.Pattern
-    let color: Color
-    let size: CGSize
-
-    var body: some View {
-        let width = size.width
-        let height = size.height
-        let side = min(width, height)
-
-        ZStack {
-            switch pattern {
-            case .moon:
-                dot(side * 0.62, at: CGPoint(x: width * 0.86, y: height * 0.18))
-                dot(side * 0.1, at: CGPoint(x: width * 0.2, y: height * 0.36), opacity: 0.6)
-                dot(side * 0.06, at: CGPoint(x: width * 0.45, y: height * 0.52), opacity: 0.4)
-
-            case .diamonds:
-                diamond(side * 0.5, at: CGPoint(x: width * 0.66, y: 0))
-                diamond(side * 0.32, at: CGPoint(x: width * 0.28, y: height * 0.06), opacity: 0.75)
-
-            case .lanterns:
-                lantern(side, at: CGPoint(x: width * 0.22, y: height * 0.3))
-                lantern(side, at: CGPoint(x: width * 0.48, y: height * 0.22), opacity: 0.75)
-                lantern(side, at: CGPoint(x: width * 0.74, y: height * 0.36), opacity: 0.55)
-
-            case .band:
-                Rectangle()
-                    .fill(color)
-                    .frame(width: width * 1.6, height: side * 0.2)
-                    .rotationEffect(.degrees(-14))
-                    .position(x: width / 2, y: height * 0.38)
-
-            case .bubbles:
-                ring(side * 0.3, lineWidth: side * 0.03, at: CGPoint(x: width * 0.72, y: height * 0.26))
-                ring(side * 0.14, lineWidth: side * 0.02, at: CGPoint(x: width * 0.42, y: height * 0.42))
-
-            case .planet:
-                dot(side * 0.42, at: CGPoint(x: width * 0.5, y: height * 0.34))
-                Capsule()
-                    .stroke(color.opacity(0.6), lineWidth: side * 0.025)
-                    .frame(width: side * 0.75, height: side * 0.16)
-                    .rotationEffect(.degrees(-12))
-                    .position(x: width * 0.5, y: height * 0.34)
-            }
-        }
-        .frame(width: width, height: height)
-    }
-
-    private func dot(_ diameter: CGFloat, at point: CGPoint, opacity: Double = 1) -> some View {
-        Circle()
-            .fill(color.opacity(opacity))
-            .frame(width: diameter, height: diameter)
-            .position(point)
-    }
-
-    private func diamond(_ side: CGFloat, at point: CGPoint, opacity: Double = 1) -> some View {
-        Rectangle()
-            .fill(color.opacity(opacity))
-            .frame(width: side, height: side)
-            .rotationEffect(.degrees(45))
-            .position(point)
-    }
-
-    private func lantern(_ side: CGFloat, at point: CGPoint, opacity: Double = 1) -> some View {
-        RoundedRectangle(cornerRadius: side * 0.06, style: .continuous)
-            .fill(color.opacity(opacity))
-            .frame(width: side * 0.16, height: side * 0.21)
-            .position(point)
-    }
-
-    private func ring(_ diameter: CGFloat, lineWidth: CGFloat, at point: CGPoint) -> some View {
-        Circle()
-            .stroke(color, lineWidth: lineWidth)
-            .frame(width: diameter, height: diameter)
-            .position(point)
     }
 }
 

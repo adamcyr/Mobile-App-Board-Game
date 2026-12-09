@@ -8,6 +8,7 @@ struct CollectionView: View {
 
     @State private var editorMode: GameEditorMode?
     @State private var gamePendingDeletion: BoardGame?
+    @State private var isShowingPhotoQueue = false
 
     var body: some View {
         NavigationStack {
@@ -24,11 +25,23 @@ struct CollectionView: View {
                     )
                 }
             }
+            .sheet(isPresented: $isShowingPhotoQueue) {
+                CoverPhotoQueueView()
+            }
             .navigationTitle("Collection")
             .navigationDestination(for: BoardGame.self) { game in
                 GameDetailView(game: game)
             }
             .toolbar {
+                if !games.isEmpty {
+                    ToolbarItem(placement: .topBarLeading) {
+                        Button {
+                            isShowingPhotoQueue = true
+                        } label: {
+                            Label("Photos des boîtes", systemImage: "camera")
+                        }
+                    }
+                }
                 ToolbarItem(placement: .primaryAction) {
                     Button {
                         editorMode = .add

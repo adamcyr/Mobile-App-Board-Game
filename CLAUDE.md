@@ -98,8 +98,11 @@ Mockups: https://claude.ai/artifact/3jksze9JnNPQQTdKnZyPju (owner-only canvas).
   (`AccentColor` asset, #0B7F57 light / #1FA571 dark). Strong colors come from the covers.
 - Covers are the hero: square cards in a 2-column grid (1 column at accessibility sizes), a large
   cover on the game sheet with the content in a rounded panel overlapping it.
-- Games without a photo get a generated cover (`GeneratedCoverView`) from a stable `CoverPalette`
-  picked from the game's `id` (FNV-1a hash). The palette also colors the game's setup progress card.
+- Games without a photo get a sober generated cover (`GeneratedCoverView`: deep color, thin inset
+  frame, small die, serif title) from a stable `CoverPalette` picked from the game's `id` (FNV-1a
+  hash). The palette also colors the game's setup progress card.
+- "Photos des boîtes" (`CoverPhotoQueueView`, Collection toolbar) chains box photos: tap a game,
+  the VisionKit scanner opens, the photo is saved. Scanner and image downsizing live in `Shared/Photos/`.
 - Layout constants live in `Shared/Design/DesignTokens.swift`; use them instead of magic numbers.
 - Key numbers are tiles (`GameStatsView`), secondary traits are capsule chips (`GameBadgeView`),
   complexity is five pips (`ComplexityPipsView`).
