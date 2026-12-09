@@ -16,6 +16,15 @@ enum GameFormatter {
         return "De \(min) à \(max) joueurs"
     }
 
+    /// A bare range for stat tiles: "1–4", or "30" when both bounds are equal.
+    static func range(min: Int, max: Int) -> String {
+        min == max ? "\(min)" : "\(min)–\(max)"
+    }
+
+    static func playerUnit(max: Int) -> String {
+        max <= 1 ? "joueur" : "joueurs"
+    }
+
     static func playTime(min: Int, max: Int) -> String {
         min == max ? "\(min) min" : "\(min)–\(max) min"
     }

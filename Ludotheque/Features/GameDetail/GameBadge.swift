@@ -1,7 +1,8 @@
-/// A characteristic of a game shown as a visual badge on the game sheet.
+/// A secondary trait of a game shown as a chip on the game sheet:
+/// best player count, play styles and mechanics. Key numbers are `GameStat` tiles.
 struct GameBadge: Identifiable, Equatable {
     enum Kind {
-        case characteristic
+        case highlight
         case playStyle
         case mechanic
     }
@@ -12,17 +13,9 @@ struct GameBadge: Identifiable, Equatable {
     let accessibilityLabel: String
     let kind: Kind
 
-    /// Badges for a game, in display order: characteristics, play styles, then mechanics.
+    /// Chips for a game, in display order: best player count, play styles, then mechanics.
     static func badges(for game: BoardGame) -> [GameBadge] {
-        var badges: [GameBadge] = [
-            GameBadge(
-                id: "players",
-                text: GameFormatter.playerCount(min: game.minPlayers, max: game.maxPlayers),
-                systemImage: "person.2.fill",
-                accessibilityLabel: GameFormatter.playerCountAccessibility(min: game.minPlayers, max: game.maxPlayers),
-                kind: .characteristic
-            ),
-        ]
+        var badges: [GameBadge] = []
 
         if let best = game.bestPlayerCount {
             badges.append(GameBadge(
@@ -30,33 +23,9 @@ struct GameBadge: Identifiable, Equatable {
                 text: "Idéal à \(best)",
                 systemImage: "star.fill",
                 accessibilityLabel: "Idéal à \(best) joueurs",
-                kind: .characteristic
+                kind: .highlight
             ))
         }
-
-        badges += [
-            GameBadge(
-                id: "time",
-                text: GameFormatter.playTime(min: game.minPlayTime, max: game.maxPlayTime),
-                systemImage: "clock.fill",
-                accessibilityLabel: GameFormatter.playTimeAccessibility(min: game.minPlayTime, max: game.maxPlayTime),
-                kind: .characteristic
-            ),
-            GameBadge(
-                id: "age",
-                text: GameFormatter.minimumAge(game.minAge),
-                systemImage: "birthday.cake.fill",
-                accessibilityLabel: GameFormatter.minimumAgeAccessibility(game.minAge),
-                kind: .characteristic
-            ),
-            GameBadge(
-                id: "complexity",
-                text: game.complexity.label,
-                systemImage: "brain.head.profile",
-                accessibilityLabel: "Complexité : \(game.complexity.label)",
-                kind: .characteristic
-            ),
-        ]
 
         badges += game.playStyles.map { style in
             GameBadge(

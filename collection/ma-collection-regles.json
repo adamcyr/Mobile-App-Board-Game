@@ -1,0 +1,2504 @@
+{
+ "formatVersion": 1,
+ "games": [
+  {
+   "id": "089795C6-3978-5620-BABB-19C493570CDD",
+   "name": "Just One",
+   "rulesOverview": "## But du jeu\nJeu **coopératif** : faire deviner un maximum de mots sur les 13 cartes de la pioche.\n\n## Tour de jeu\n1. Le joueur actif pioche une carte **sans la regarder** et la place face à lui sur son chevalet ; il annonce un chiffre de 1 à 5.\n2. Les autres écrivent secrètement **un seul mot** d'indice sur leur chevalet.\n3. Les indices sont comparés : **les indices identiques ou invalides sont annulés** (mot de la même famille, traduction, mot inventé…).\n4. Le joueur actif voit les indices restants et fait **une seule proposition** (ou passe).\n\n## Résultat\n- **Bonne réponse** : la carte va dans la pile de réussite.\n- **Passe** : la carte est défaussée.\n- **Mauvaise réponse** : la carte est défaussée **et** on défausse aussi la carte du dessus de la pioche.\n\n## Fin de partie\nQuand la pioche est vide. Le score (nombre de cartes réussies sur 13) donne une appréciation dans le livret.",
+   "setupSteps": [
+    {
+     "text": "Mélanger les cartes et en former une pioche de 13 cartes face cachée."
+    },
+    {
+     "text": "Donner à chaque joueur un chevalet et un feutre effaçable."
+    },
+    {
+     "text": "Ranger le reste des cartes dans la boîte."
+    },
+    {
+     "text": "Désigner le premier joueur actif ; on tourne ensuite dans le sens horaire."
+    }
+   ]
+  },
+  {
+   "id": "8E75EB6A-58A2-5819-88C2-44C6C52E4BEB",
+   "name": "2 Pommes 3 Pains",
+   "rulesOverview": "## But du jeu\nFinir la partie avec **le moins de cartes** possible en main.\n\n## Tour de jeu\n1. Retourne la carte du dessus de la pioche et pose-la sur **l'une des trois piles**.\n2. Annonce **vite** le total visible sur les 3 piles : d'abord les **pommes**, puis les **pains** (« 3 pommes 4 pains »).\n3. Une **pomme de pin** compte pour **1 pomme et 2 pains**.\n\n## Erreurs\n- Si tu te trompes ou hésites trop longtemps, tu **ramasses les cartes** des piles.\n- Un joueur peut contester une annonce avant que la carte suivante soit posée : celui qui a tort ramasse les cartes.\n- Si les piles montrent exactement **2 pommes 3 pains**, tout le monde **tape sur la pioche** : le plus lent ramasse.\n\n## Fin de partie\nQuand la pioche est épuisée ; le joueur avec le moins de cartes gagne. Les cartes spéciales sont optionnelles.\n\n*Résumé établi d'après des critiques : vérifie les cas limites dans le livret.*",
+   "setupSteps": [
+    {
+     "text": "Mélanger les cartes (sans les cartes spéciales pour une première partie) et former une pioche face cachée."
+    },
+    {
+     "text": "Prévoir trois emplacements de pile au centre de la table."
+    },
+    {
+     "text": "Désigner le premier joueur ; on joue dans le sens horaire."
+    }
+   ]
+  },
+  {
+   "id": "B02120E3-99B1-58EA-A542-B28B583A55BB",
+   "name": "Flip 7",
+   "rulesOverview": "## But du jeu\nÊtre le premier à atteindre **200 points**, manche après manche, en jouant au « stop ou encore ».\n\n## Tour de jeu\nÀ tour de rôle, chaque joueur encore en jeu choisit :\n- **Encore** : retourner une carte de la pioche devant soi ;\n- **Stop** : sécuriser les points de ses cartes et sortir de la manche.\n\nSi tu retournes un **nombre que tu as déjà**, tu **sautes** : 0 point pour la manche.\n\n## Cartes spéciales\n- **Modificateurs** (+2 à +10, ×2) : s'ajoutent à ton total.\n- **Actions** : *Freeze* (force un joueur à s'arrêter), *Flip Three* (un joueur doit retourner 3 cartes), *Second Chance* (annule un doublon une fois).\n\n## Fin de manche et de partie\n- La manche s'arrête quand plus personne n'est en jeu, ou dès qu'un joueur aligne **7 nombres différents** (+15 points bonus).\n- Score : somme des nombres, ×2 éventuel, puis modificateurs +.\n- La partie se termine à la fin de la manche où quelqu'un atteint 200 points ; le plus haut score gagne.",
+   "setupSteps": [
+    {
+     "text": "Mélanger toutes les cartes et former une pioche face cachée."
+    },
+    {
+     "text": "Préparer le bloc de score et un crayon."
+    },
+    {
+     "text": "Désigner le donneur : il distribue une carte face visible à chaque joueur (en résolvant les actions)."
+    },
+    {
+     "text": "Le joueur à gauche du donneur commence ; le donneur change à chaque manche."
+    }
+   ]
+  },
+  {
+   "id": "47074289-DCB1-5BF8-BC97-B5BCEA2FD642",
+   "name": "Flip 7 With a Vengeance",
+   "rulesOverview": "## But du jeu\nMême principe que Flip 7 (stop ou encore, premier à **200 points**), mais avec beaucoup plus de **coups bas**.\n\n## Tour de jeu\n- **Encore** : retourner une carte ; **Stop** : garder ses points.\n- Un **nombre en double** te fait sauter (0 point).\n- Les nombres vont jusqu'à **13**.\n\n## Ce qui change\n- **Modificateurs négatifs** : on les donne à un adversaire pour **réduire** (ou diviser) son total.\n- **Nombres spéciaux** : le **Zéro** (ta main vaut 0, sauf si tu fais Flip 7) et le **7 malchanceux** (défausse tes autres cartes).\n- **Actions plus méchantes** : *Flip Four*, voler, échanger, défausser une carte… Elles peuvent viser un joueur qui s'est déjà arrêté (tant qu'il n'a pas sauté).\n\n## Fin de partie\nAligner 7 nombres différents termine la manche avec un bonus. On joue jusqu'à 200 points ; le plus haut total gagne.",
+   "setupSteps": [
+    {
+     "text": "Mélanger toutes les cartes et former une pioche face cachée."
+    },
+    {
+     "text": "Préparer le bloc de score et un crayon."
+    },
+    {
+     "text": "Le donneur distribue une carte face visible à chaque joueur, en résolvant les actions."
+    },
+    {
+     "text": "Le joueur à gauche du donneur commence ; le donneur change à chaque manche."
+    }
+   ]
+  },
+  {
+   "id": "EC37B5F9-01C4-5E5E-B4D5-F6AEEE8F047C",
+   "name": "Bandida",
+   "rulesOverview": "## But du jeu\nJeu **coopératif** : dans le mode principal, **refermer toutes les sorties** du réseau de tunnels avant que Bandida ne s'échappe (la pioche épuisée = défaite).\n\n## Tour de jeu\n1. Pose une carte de ta main **à côté** d'une carte déjà en jeu ; les tunnels doivent correspondre parfaitement avec toutes les cartes voisines.\n2. Repioche pour revenir à **3 cartes**.\n3. Si tu ne peux rien jouer, remets ta main sous la pioche et pioche autant de cartes.\n\n## Cartes Objet\n- **Dynamite** : rejoue immédiatement une carte.\n- **Carte** : retire des cartes déjà posées.\n- **Alarme** et autres objets : un effet à appliquer tout de suite (souvent une pénalité).\n\n## Fin de partie\n- **Victoire** dès que plus aucun tunnel n'est ouvert.\n- **Défaite** si la pioche est vide avant.\n- D'autres modes (aider Bandida à fuir, l'évasion des amoureux) sont décrits dans le livret.",
+   "setupSteps": [
+    {
+     "text": "Placer la grande carte Bandida au centre de la table."
+    },
+    {
+     "text": "Choisir le mode de jeu dans le livret (« Attraper Bandida » pour débuter)."
+    },
+    {
+     "text": "Mélanger les cartes Tunnel et former une pioche."
+    },
+    {
+     "text": "Distribuer 3 cartes à chaque joueur."
+    },
+    {
+     "text": "Le plus jeune commence."
+    }
+   ]
+  },
+  {
+   "id": "C4D88E0C-C162-5468-9E6A-EA30688D4F04",
+   "name": "So Clover!",
+   "rulesOverview": "## But du jeu\nJeu **coopératif** : retrouver les mots-clés de chaque joueur à partir de ses indices.\n\n## Phase d'indices (simultanée)\n1. Chacun pose **4 cartes** de 4 mots au hasard sur son plateau trèfle.\n2. Pour chacune des **4 paires de mots** qui se font face, écris **un seul mot** d'indice qui les relie.\n3. Retire les 4 cartes, ajoute **une 5ᵉ carte** piège, et mélange-les.\n\n## Phase de réflexion (un plateau à la fois)\n- Le propriétaire du trèfle **se tait**.\n- Les autres discutent et replacent les cartes pour que chaque indice relie les bons mots.\n- Ils ont **2 essais** : au premier, le propriétaire indique seulement combien de cartes sont bien placées et retire les autres.\n\n## Fin de partie\nQuand tous les trèfles ont été résolus. Chaque carte bien placée rapporte **1 point**, plus **2 points bonus** si tout le trèfle est juste du premier coup (6 points au maximum). Comparez votre total à la table du livret.",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur un plateau trèfle et un feutre effaçable."
+    },
+    {
+     "text": "Mélanger les cartes Mot et en placer la pioche au centre."
+    },
+    {
+     "text": "Chaque joueur pioche 4 cartes et les place au hasard sur son trèfle."
+    },
+    {
+     "text": "Préparer le sablier ou un minuteur si vous voulez limiter le temps."
+    }
+   ]
+  },
+  {
+   "id": "BFD96C2F-1697-5AA4-90C1-E3CBE1AEDC0C",
+   "name": "Hitster",
+   "rulesOverview": "## But du jeu\nÊtre le premier à placer **10 cartes** chanson dans ta ligne du temps, dans le bon ordre chronologique.\n\n## Tour de jeu\n1. Le joueur actif scanne une carte avec l'**application Hitster** : la musique démarre.\n2. Sans retourner la carte, il la place dans sa ligne du temps (avant, après ou entre ses cartes) selon l'**année** qu'il imagine.\n3. On retourne la carte : si elle est bien placée, il la garde ; sinon elle est défaussée.\n\n## Jetons Hitster\n- Gagne un jeton en devinant **titre et artiste**.\n- Dépense un jeton pour **passer** une chanson, pour **contester** le placement d'un adversaire (et lui voler la carte s'il s'est trompé), ou pour échanger 3 jetons contre une carte.\n\n## Fin de partie\nLe premier à aligner 10 cartes gagne. Variantes « Pro » et « Expert » : nommer aussi l'artiste et le titre, voire l'année exacte.",
+   "setupSteps": [
+    {
+     "text": "Installer l'application Hitster et activer Spotify (ou le mode intégré) sur un téléphone."
+    },
+    {
+     "text": "Donner à chaque joueur une carte chanson face année visible : c'est le début de sa ligne du temps."
+    },
+    {
+     "text": "Donner 2 jetons Hitster à chaque joueur."
+    },
+    {
+     "text": "Former la pioche avec les autres cartes."
+    },
+    {
+     "text": "Le plus jeune joueur commence."
+    }
+   ]
+  },
+  {
+   "id": "654AF799-F4BD-5D83-A327-795DAB1E8EDA",
+   "name": "Hitster – Guilty Pleasures / Plaisirs coupables",
+   "rulesOverview": "## But du jeu\nÊtre le premier à placer **10 cartes** chanson dans ta ligne du temps, dans le bon ordre chronologique.\n\n## Tour de jeu\n1. Le joueur actif scanne une carte avec l'**application Hitster** : la musique démarre.\n2. Sans retourner la carte, il la place dans sa ligne du temps (avant, après ou entre ses cartes) selon l'**année** qu'il imagine.\n3. On retourne la carte : si elle est bien placée, il la garde ; sinon elle est défaussée.\n\n## Jetons Hitster\n- Gagne un jeton en devinant **titre et artiste**.\n- Dépense un jeton pour **passer** une chanson, pour **contester** le placement d'un adversaire (et lui voler la carte s'il s'est trompé), ou pour échanger 3 jetons contre une carte.\n\n## Fin de partie\nLe premier à aligner 10 cartes gagne. Variantes « Pro » et « Expert » : nommer aussi l'artiste et le titre, voire l'année exacte.\n\n*Cette boîte contient des succès « plaisirs coupables » ; elle se joue seule ou mélangée avec les autres boîtes Hitster.*",
+   "setupSteps": [
+    {
+     "text": "Installer l'application Hitster et activer Spotify (ou le mode intégré) sur un téléphone."
+    },
+    {
+     "text": "Donner à chaque joueur une carte chanson face année visible : c'est le début de sa ligne du temps."
+    },
+    {
+     "text": "Donner 2 jetons Hitster à chaque joueur."
+    },
+    {
+     "text": "Former la pioche avec les autres cartes."
+    },
+    {
+     "text": "Le plus jeune joueur commence."
+    }
+   ]
+  },
+  {
+   "id": "B636E9EE-4DCE-5730-A53A-9CEF4C832B46",
+   "name": "Hitster – Christmas / Noël",
+   "rulesOverview": "## But du jeu\nÊtre le premier à placer **10 cartes** chanson dans ta ligne du temps, dans le bon ordre chronologique.\n\n## Tour de jeu\n1. Le joueur actif scanne une carte avec l'**application Hitster** : la musique démarre.\n2. Sans retourner la carte, il la place dans sa ligne du temps (avant, après ou entre ses cartes) selon l'**année** qu'il imagine.\n3. On retourne la carte : si elle est bien placée, il la garde ; sinon elle est défaussée.\n\n## Jetons Hitster\n- Gagne un jeton en devinant **titre et artiste**.\n- Dépense un jeton pour **passer** une chanson, pour **contester** le placement d'un adversaire (et lui voler la carte s'il s'est trompé), ou pour échanger 3 jetons contre une carte.\n\n## Fin de partie\nLe premier à aligner 10 cartes gagne. Variantes « Pro » et « Expert » : nommer aussi l'artiste et le titre, voire l'année exacte.\n\n*Cette boîte ne contient que des chansons de Noël ; elle se joue seule ou mélangée avec les autres boîtes Hitster.*",
+   "setupSteps": [
+    {
+     "text": "Installer l'application Hitster et activer Spotify (ou le mode intégré) sur un téléphone."
+    },
+    {
+     "text": "Donner à chaque joueur une carte chanson face année visible : c'est le début de sa ligne du temps."
+    },
+    {
+     "text": "Donner 2 jetons Hitster à chaque joueur."
+    },
+    {
+     "text": "Former la pioche avec les autres cartes."
+    },
+    {
+     "text": "Le plus jeune joueur commence."
+    }
+   ]
+  },
+  {
+   "id": "7C5A167E-0178-5634-8FD8-6235F2575FF0",
+   "name": "Hitster – 100 % Franco",
+   "rulesOverview": "## But du jeu\nÊtre le premier à placer **10 cartes** chanson dans ta ligne du temps, dans le bon ordre chronologique.\n\n## Tour de jeu\n1. Le joueur actif scanne une carte avec l'**application Hitster** : la musique démarre.\n2. Sans retourner la carte, il la place dans sa ligne du temps (avant, après ou entre ses cartes) selon l'**année** qu'il imagine.\n3. On retourne la carte : si elle est bien placée, il la garde ; sinon elle est défaussée.\n\n## Jetons Hitster\n- Gagne un jeton en devinant **titre et artiste**.\n- Dépense un jeton pour **passer** une chanson, pour **contester** le placement d'un adversaire (et lui voler la carte s'il s'est trompé), ou pour échanger 3 jetons contre une carte.\n\n## Fin de partie\nLe premier à aligner 10 cartes gagne. Variantes « Pro » et « Expert » : nommer aussi l'artiste et le titre, voire l'année exacte.\n\n*Cette boîte ne contient que des chansons francophones ; elle se joue seule ou mélangée avec les autres boîtes Hitster.*",
+   "setupSteps": [
+    {
+     "text": "Installer l'application Hitster et activer Spotify (ou le mode intégré) sur un téléphone."
+    },
+    {
+     "text": "Donner à chaque joueur une carte chanson face année visible : c'est le début de sa ligne du temps."
+    },
+    {
+     "text": "Donner 2 jetons Hitster à chaque joueur."
+    },
+    {
+     "text": "Former la pioche avec les autres cartes."
+    },
+    {
+     "text": "Le plus jeune joueur commence."
+    }
+   ]
+  },
+  {
+   "id": "47648729-C769-5DF1-BAF7-E6686238B54A",
+   "name": "$#!% Happens – Le monde est en feu",
+   "rulesOverview": "## But du jeu\nÊtre le premier à réunir **10 cartes** de situations catastrophiques, classées de la moins pire à la pire.\n\n## Principe\nChaque carte décrit une situation horrible avec un **indice de misère** de 1 à 100.\n\n## Tour de jeu\n1. Le joueur à ta droite lit une nouvelle situation **sans montrer l'indice**.\n2. Tu dois deviner **où elle se place** parmi tes cartes (entre deux indices).\n3. Bonne réponse : tu gardes la carte. Mauvaise réponse : le joueur suivant peut tenter sa chance et la voler.\n\n## Fin de partie\nLe premier à avoir 10 cartes devant lui gagne.\n\n*Cette édition se joue seule ou mélangée avec le jeu de base.*",
+   "setupSteps": [
+    {
+     "text": "Mélanger les cartes situation et former une pioche face cachée, indice caché."
+    },
+    {
+     "text": "Donner 3 cartes à chaque joueur, à placer face visible par ordre d'indice."
+    },
+    {
+     "text": "Choisir le premier joueur ; c'est son voisin qui lui lit la première situation."
+    }
+   ]
+  },
+  {
+   "id": "AB19650A-BBFD-5C75-B601-3DFC5A014D6B",
+   "name": "L'Île des Mots Dits",
+   "rulesOverview": "## But du jeu\nExplorer l'île grâce aux indices d'un seul mot de l'**Éclaireur**, trouver les **trésors** et la **sortie** sans tomber dans les pièges.\n\n## Rôles\nL'**Éclaireur** (le même toute la partie) est le seul à connaître la carte secrète de l'île. Les autres sont les **Aventuriers**.\n\n## Tour de jeu\n1. L'Éclaireur écrit **un mot** sur une tuile vierge, en lien avec les mots déjà posés sur l'île.\n2. Les Aventuriers discutent et placent la tuile sur une case **adjacente** à un mot déjà posé.\n3. L'Éclaireur révèle ce qui s'y trouve : **trésor**, **piège**, malédiction, amulette, point d'eau, sortie… ou rien.\n\n## Fin de partie\n- **Coopératif** : réunir les trésors demandés puis atteindre la sortie avant d'épuiser vos tuiles (une malédiction sans amulette fait perdre).\n- **Compétitif** (deux équipes) : la première équipe à **4 trésors** gagne.\n\n*Résumé établi d'après des critiques : vérifie les détails dans le livret.*",
+   "setupSteps": [
+    {
+     "text": "Choisir l'Éclaireur et lui donner l'écran et une carte Plan secrète."
+    },
+    {
+     "text": "Installer le plateau de l'île et le plateau de suivi avec ses tuiles."
+    },
+    {
+     "text": "L'Éclaireur place les premiers mots indiqués par sa carte Plan."
+    },
+    {
+     "text": "Donner les feutres effaçables et les tuiles vierges à l'Éclaireur."
+    }
+   ]
+  },
+  {
+   "id": "91C6D4D4-FA59-5755-B39B-5D8CAF311002",
+   "name": "Magic Maze",
+   "rulesOverview": "## But du jeu\nJeu **coopératif en temps réel** : les 4 héros doivent **voler chacun leur objet** puis **sortir** du centre commercial avant la fin du sablier.\n\n## Règle d'or\nChaque joueur a une **tuile Action** : il ne peut faire bouger les héros **que dans sa direction** ou faire **son action** (explorer, escalator, vortex). N'importe qui peut bouger n'importe quel héros.\n\n## Pendant la partie\n- **Interdit de parler** et de se faire des signes, sauf quand on retourne le **sablier** sur une case sablier (on peut alors discuter jusqu'à ce que quelqu'un rebouge un pion).\n- Pour attirer l'attention d'un joueur, pose le **gros pion « Fais quelque chose ! »** devant lui.\n- **Explorer** : un héros sur la case loupe de sa couleur permet d'ajouter une nouvelle tuile.\n\n## Fin de partie\n- **Victoire** : tous les héros ont pris leur objet (l'alarme se déclenche) et sont sortis.\n- **Défaite** : le sablier est épuisé.",
+   "setupSteps": [
+    {
+     "text": "Placer la tuile de départ (1a) au centre et les 4 héros dessus."
+    },
+    {
+     "text": "Mélanger les tuiles Centre commercial du scénario choisi et en faire une pile."
+    },
+    {
+     "text": "Distribuer les tuiles Action selon le nombre de joueurs."
+    },
+    {
+     "text": "Placer le gros pion « Fais quelque chose ! » au milieu de la table."
+    },
+    {
+     "text": "Préparer le sablier, puis le retourner pour commencer : tout le monde joue en même temps."
+    }
+   ]
+  },
+  {
+   "id": "5BCE1D2B-ABA9-5A15-929F-415AD7C02678",
+   "name": "Odin",
+   "rulesOverview": "## But du jeu\nSe débarrasser de toutes ses cartes et finir la partie avec **le moins de points**.\n\n## Tour de jeu\n- Pose **une ou plusieurs cartes** de **la même couleur** ou **du même chiffre**.\n- Elles se lisent comme un nombre, du plus grand chiffre au plus petit (un 7 et un 3 = 73).\n- Tu dois poser **le même nombre de cartes que le pli précédent, ou une de plus**, avec une **valeur supérieure**.\n- Après avoir joué, **reprends une des cartes** que tu viens de recouvrir.\n- Sinon, **passe**. Si tout le monde passe, le dernier à avoir joué libère la table et rejoue ce qu'il veut.\n\n## Fin de manche\nDès qu'un joueur vide sa main. Chaque autre joueur marque **1 point par carte** restant en main.\n\n## Fin de partie\nQuand un joueur atteint le seuil fixé (15 points suggérés) ; le plus petit score gagne.",
+   "setupSteps": [
+    {
+     "text": "Mélanger les 54 cartes."
+    },
+    {
+     "text": "Distribuer 9 cartes à chaque joueur."
+    },
+    {
+     "text": "Préparer de quoi noter les points."
+    },
+    {
+     "text": "Le premier joueur pose une carte pour ouvrir la manche."
+    }
+   ]
+  },
+  {
+   "id": "EFDBE635-342E-515C-9C95-496AAEB2C55A",
+   "name": "Présages",
+   "rulesOverview": "## But du jeu\nJeu de cartes **en équipes** : qu'un membre de ton équipe soit le premier à n'avoir **plus qu'une carte** en main. La première équipe à gagner **2 manches** l'emporte.\n\n## Équipes\nLes cartes **L'Absolu** forment les équipes : la plus petite s'allie avec la plus grande, et ainsi de suite (à 5 : une équipe de 2 contre une de 3).\n\n## Tour de jeu (un pli)\n1. Chacun pose une carte, à tour de rôle, en annonçant son **pouvoir**.\n2. Les pouvoirs immédiats s'appliquent tout de suite.\n3. Une fois toutes les cartes posées, la **carte la plus forte est défaussée**, puis les autres pouvoirs se résolvent.\n4. Les autres cartes **reviennent dans la main** de leur propriétaire.\n\nLes pouvoirs peuvent changer qui défausse : il faut lire le jeu de ses partenaires.\n\n## Fin de manche\nDès qu'un joueur n'a plus qu'une carte après la résolution d'un pli.\n\n*Résumé établi d'après des critiques : la règle officielle détaille chaque pouvoir.*",
+   "setupSteps": [
+    {
+     "text": "Distribuer une carte L'Absolu à chaque joueur et former les équipes."
+    },
+    {
+     "text": "Placer les partenaires en alternance autour de la table."
+    },
+    {
+     "text": "Mélanger les cartes Arcane et en distribuer le nombre indiqué par le livret selon le nombre de joueurs."
+    },
+    {
+     "text": "Chaque joueur garde sa carte L'Absolu en main avec ses autres cartes."
+    }
+   ]
+  },
+  {
+   "id": "4E85091B-88F1-5D56-8A5A-A8665B01CABB",
+   "name": "Symbiose",
+   "rulesOverview": "## But du jeu\nFormer une **mare de 8 cartes** qui rapporte le plus de points.\n\n## Tour de jeu\n1. Prends **une carte dans la Rivière** (les cartes visibles au centre).\n2. **Échange-la** avec une carte de ta mare : la nouvelle carte est posée **face visible**, l'ancienne retourne dans la Rivière.\n\n## Points\nChaque espèce marque à sa manière, souvent selon ses **voisines** dans ta mare : le placement compte autant que le choix des cartes.\n\n## Fin de partie\nQuand toutes les cartes de ta mare sont face visible (selon le livret), on compte les points ; le plus haut score gagne.\n\nLe livret propose un mode **Duel** à 2 et une variante **par équipes** à 4.\n\n*Résumé établi d'après des critiques : vérifie la fin de partie dans le livret.*",
+   "setupSteps": [
+    {
+     "text": "Mélanger les 36 cartes."
+    },
+    {
+     "text": "Donner à chaque joueur 8 cartes face cachée, disposées en mare devant lui."
+    },
+    {
+     "text": "Révéler au centre les cartes de la Rivière."
+    },
+    {
+     "text": "Préparer le bloc de score."
+    }
+   ]
+  },
+  {
+   "id": "DB8D71E8-F06F-5857-805F-688DBAAEB1D4",
+   "name": "Coup",
+   "rulesOverview": "## But du jeu\nÊtre le **dernier joueur** à avoir encore de l'influence (au moins une carte face cachée).\n\n## Tour de jeu : une action\n- **Revenu** : +1 pièce. **Aide étrangère** : +2 (bloquée par le Duc).\n- **Coup d'État** : paye 7 pièces, un joueur perd une influence (obligatoire à 10 pièces ou plus).\n- Actions de personnage : **Duc** +3 pièces ; **Assassin** paye 3 pour éliminer une influence ; **Capitaine** vole 2 pièces ; **Ambassadeur** échange des cartes avec la pioche ; **Comtesse** bloque l'assassinat.\n\n## Bluff\nTu peux prétendre avoir **n'importe quel personnage**. Tout joueur peut te **contester** :\n- tu mentais → tu perds une influence ;\n- tu disais vrai → le contestataire perd une influence, et tu remplaces ta carte.\n\n## Fin de partie\nUne influence perdue est retournée face visible. Le dernier joueur avec une carte cachée gagne.",
+   "setupSteps": [
+    {
+     "text": "Mélanger les 15 cartes personnage (3 de chaque)."
+    },
+    {
+     "text": "Distribuer 2 cartes face cachée à chaque joueur."
+    },
+    {
+     "text": "Donner 2 pièces à chaque joueur et placer le reste au trésor."
+    },
+    {
+     "text": "Placer le reste des cartes en pioche (la Cour)."
+    },
+    {
+     "text": "Le gagnant de la partie précédente commence."
+    }
+   ]
+  },
+  {
+   "id": "6C9AB25E-355E-5F43-B202-F33451FD216D",
+   "name": "Taco vs Burrito",
+   "rulesOverview": "## But du jeu\nAvoir le **repas le plus savoureux** (le plus de points) quand la pioche est épuisée.\n\n## Tour de jeu\n1. **Pioche une carte**, puis **joue une carte** :\n   - un **aliment** dans ton taco/burrito… ou dans celui d'un adversaire (les aliments dégoûtants valent peu ou rien) ;\n   - une **carte Action** (mal de ventre, sauce piquante, échange, vol…).\n2. Certaines cartes, comme l'**Inspecteur sanitaire**, s'appliquent immédiatement quand on les pioche.\n\n## Fin de partie\nQuand la pioche est vide et que tout le monde a joué sa main, on additionne la valeur des aliments de chaque repas. Le plus haut total gagne ; en cas d'égalité, une **bataille de bouffe** départage les joueurs.",
+   "setupSteps": [
+    {
+     "text": "Chaque joueur choisit d'être un Taco ou un Burrito et prend la carte correspondante."
+    },
+    {
+     "text": "Mélanger les cartes et en distribuer 5 à chaque joueur."
+    },
+    {
+     "text": "Placer le reste au centre en pioche."
+    },
+    {
+     "text": "Le plus jeune commence ; on joue dans le sens horaire."
+    }
+   ]
+  },
+  {
+   "id": "E985467E-27AD-553A-933B-AB0664625E48",
+   "name": "Sea Salt & Paper",
+   "rulesOverview": "## But du jeu\nÊtre le premier à atteindre l'objectif de points (**40** à 2 joueurs, **35** à 3, **30** à 4) au fil des manches.\n\n## Tour de jeu\n1. **Prends une carte** : pioche 2 cartes et garde-en une (l'autre va sur une défausse), **ou** prends la carte du dessus d'une des 2 défausses.\n2. **Option** : pose devant toi une **paire** pour son effet (2 crabes : prends une carte d'une défausse ; 2 bateaux : rejoue un tour ; 2 poissons : pioche une carte ; nageur + requin : vole une carte).\n3. **Fin de manche** possible si tu as **au moins 7 points**.\n\n## Fin de manche\n- **« Stop »** : tout le monde compte ses points.\n- **« Dernière chance »** : les autres jouent un dernier tour. Si tu as alors le plus de points, tu marques tes cartes **et** ton bonus couleur, les autres seulement leur bonus couleur. Sinon, c'est l'inverse : tu ne marques que ton bonus couleur et les autres marquent leurs cartes.\n- Les **4 sirènes** en main = victoire immédiate.",
+   "setupSteps": [
+    {
+     "text": "Mélanger toutes les cartes et former une pioche face cachée."
+    },
+    {
+     "text": "Retourner 2 cartes pour démarrer les 2 piles de défausse."
+    },
+    {
+     "text": "Préparer de quoi noter les scores."
+    },
+    {
+     "text": "Le joueur le plus récemment allé à la mer commence."
+    }
+   ]
+  },
+  {
+   "id": "30EC15A2-73BC-515C-BA62-E17A693D3961",
+   "name": "Pixies",
+   "rulesOverview": "## But du jeu\nConstruire en **3 manches** une grille de **3 × 3 cartes** qui rapporte le plus de points.\n\n## Tour de manche\n1. On révèle une rangée de cartes au centre ; à tour de rôle, chacun en prend une.\n2. Chaque carte porte un **chiffre de 1 à 9** : place-la sur la case de ta grille portant ce numéro.\n3. Si la case est déjà occupée, la nouvelle carte vient **par-dessus** et la carte devient **validée** ; une case validée ne peut plus changer.\n4. La manche s'arrête quand les grilles sont complètes.\n\n## Scores de manche\nQuatre critères : les **cartes validées**, les symboles **spirales** et **croix** visibles, et la **plus grande zone de couleur**. Le détail des points est sur la carte d'aide.\n\n## Fin de partie\nAprès la 3ᵉ manche, le plus haut total gagne.",
+   "setupSteps": [
+    {
+     "text": "Mélanger les cartes et former une pioche."
+    },
+    {
+     "text": "Donner à chaque joueur une carte d'aide."
+    },
+    {
+     "text": "Prévoir le bloc de score."
+    },
+    {
+     "text": "Le premier joueur prend la pioche et révèle les premières cartes."
+    }
+   ]
+  },
+  {
+   "id": "E9498E96-EAC0-5EC9-8A85-02A78E3D573D",
+   "name": "Courtisans",
+   "rulesOverview": "## But du jeu\nAvoir le **plus de prestige** en plaçant ses espions et ses alliés auprès des familles **en grâce** auprès de la Reine.\n\n## Tour de jeu\nPioche jusqu'à avoir **3 cartes**, puis joue-les toutes :\n1. **Une à la table de la Reine**, côté **lumière** (la famille gagne en grâce) ou côté **ombre** (elle tombe en disgrâce).\n2. **Une dans ton domaine** (tes courtisans).\n3. **Une dans le domaine d'un adversaire** (souvent pour le gêner).\n\n## Cartes spéciales\n- **Noble** : vaut 2 points. **Espion** : joué face cachée.\n- **Assassin** : élimine un courtisan visé.\n- **Garde** : protège des assassins.\n\n## Fin de partie\nQuand la pioche est vide. Une famille est **en grâce** si elle a plus de cartes côté lumière que côté ombre. Chaque courtisan d'une famille en grâce rapporte **1 point** (le Noble 2), chaque courtisan d'une famille en disgrâce en **fait perdre** autant. Les familles neutres ne comptent pas.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau de la table de la Reine au centre."
+    },
+    {
+     "text": "Mélanger les cartes Courtisan et former une pioche."
+    },
+    {
+     "text": "Chaque joueur pioche 3 cartes."
+    },
+    {
+     "text": "Le joueur le plus distingué commence."
+    }
+   ]
+  },
+  {
+   "id": "D4645200-D066-54E5-8E56-5A238A94E606",
+   "name": "Point Galaxy",
+   "rulesOverview": "## But du jeu\nConstruire une galaxie de **systèmes solaires** qui rapporte le plus de points, en **13 tours**.\n\n## Tour de jeu\nPrends **2 cartes**, une à la fois, dans le marché ou sur le dessus des pioches, et place-les dans tes systèmes :\n- **Planètes** : en suite numérique, ajoutées à un bout de la colonne (jamais au milieu).\n- **Soleil** : un seul par système ; il donne la **règle de score** de cette colonne.\n- **Lunes** : à un bout, à côté de planètes de la bonne couleur.\n- **Astéroïdes** et **trous de ver** : règles propres (voir la carte d'aide).\n\nLe marché n'est rempli qu'à la fin de ton tour.\n\n## Fusées\nChaque fois que ta galaxie cumule **5 icônes fusée**, prends un **jeton Fusée** : il marque si tu remplis sa condition en fin de partie.\n\n## Fin de partie\nAprès le 13ᵉ tour de chacun : on compte les suites de planètes, les soleils, les lunes, les fusées et les autres bonus.",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur un soleil de départ et une carte d'aide."
+    },
+    {
+     "text": "Mélanger les cartes par type et former les pioches."
+    },
+    {
+     "text": "Révéler le marché de cartes à côté des pioches."
+    },
+    {
+     "text": "Placer les jetons Fusée à portée de main."
+    },
+    {
+     "text": "Le joueur avec le symbole premier joueur commence."
+    }
+   ]
+  },
+  {
+   "id": "0E915BB5-8098-5B82-9760-27452C3281A7",
+   "name": "Point City",
+   "rulesOverview": "## But du jeu\nBâtir la ville qui rapporte le plus de points avec ses **bâtiments** et ses **jetons civiques**.\n\n## Tour de jeu\n1. **Prendre 2 cartes** : deux cartes **adjacentes** du marché (qui partagent un côté), **ou** les 2 cartes du dessus de la pioche.\n   - Une **ressource** se prend librement.\n   - Un **bâtiment** doit être **payé tout de suite** avec tes ressources ; il rejoint ta ville.\n2. **Construire** : tu peux aussi payer un bâtiment ou prendre un jeton civique si tu remplis sa condition.\n3. **Retourner** (option) : une fois par tour, retourne une ressource côté bâtiment dans une ligne ou colonne qui n'a que des ressources.\n4. **Remplir le marché**.\n\nLes cartes **Ingéniosité** servent de ressource joker.\n\n## Fin de partie\nQuand la pioche ne permet plus de remplir le marché. Additionne les points de tes bâtiments et de tes jetons civiques ; égalité : le plus de ressources restantes.",
+   "setupSteps": [
+    {
+     "text": "Préparer la pioche selon le nombre de joueurs (paliers 1, 2 et 3)."
+    },
+    {
+     "text": "Disposer le marché : une grille de cartes, en alternant côté ressource et côté bâtiment comme indiqué."
+    },
+    {
+     "text": "Révéler les jetons civiques de la partie."
+    },
+    {
+     "text": "Donner à chaque joueur sa carte de départ."
+    },
+    {
+     "text": "Le dernier joueur à avoir visité une ville commence."
+    }
+   ]
+  },
+  {
+   "id": "CAB530EB-1590-58A7-BC11-4B949766354B",
+   "name": "Far Away",
+   "rulesOverview": "## But du jeu\nExplorer le continent d'Alula pendant **8 manches**… puis marquer ses points **à rebours**.\n\n## Tour de manche\n1. Tout le monde joue **une carte Région** de sa main, face cachée, puis on révèle.\n2. Les cartes s'ajoutent **dans l'ordre**, de gauche à droite, dans ta rangée de 8.\n3. Si la carte jouée a un numéro **plus grand que la précédente**, tu prends une **carte Sanctuaire**.\n4. Ensuite, dans l'ordre croissant des numéros joués, chacun prend une carte Région parmi celles proposées au centre.\n\n## Fin de partie\nRetourne tes cartes **de la dernière à la première** : chaque carte marque des points selon ce qui est visible **à ce moment-là** (elle ne voit que les cartes à sa droite, et tes Sanctuaires). Le plus haut total gagne.",
+   "setupSteps": [
+    {
+     "text": "Mélanger les cartes Région et les cartes Sanctuaire séparément."
+    },
+    {
+     "text": "Distribuer 3 cartes Région à chaque joueur."
+    },
+    {
+     "text": "Révéler au centre autant de cartes Région que de joueurs + 1."
+    },
+    {
+     "text": "Préparer le bloc de score."
+    }
+   ]
+  },
+  {
+   "id": "D964CEEA-A318-5436-A252-EA3C6BE07119",
+   "name": "Codenames Images",
+   "rulesOverview": "## But du jeu\nDeux équipes : chaque **maître-espion** fait deviner à ses agents **toutes ses images** avant l'autre équipe.\n\n## Tour de jeu\n1. Le maître-espion regarde la **carte Clé** (seuls les maîtres-espions la voient).\n2. Il donne **un mot et un nombre** (par ex. « Château 2 »).\n3. Ses agents touchent les images une à une :\n   - image de leur couleur : on la couvre, ils peuvent continuer (jusqu'au nombre + 1) ;\n   - image neutre ou adverse : leur tour s'arrête ;\n   - **l'assassin** : défaite immédiate.\n\n## Fin de partie\nLa première équipe à avoir couvert toutes ses images gagne.",
+   "setupSteps": [
+    {
+     "text": "Former deux équipes et désigner un maître-espion dans chacune."
+    },
+    {
+     "text": "Disposer 20 cartes Image au hasard en grille de 5 × 4."
+    },
+    {
+     "text": "Tirer une carte Clé et la placer dans le support visible des maîtres-espions."
+    },
+    {
+     "text": "Préparer les cartes Agent de chaque couleur et la carte Assassin."
+    },
+    {
+     "text": "L'équipe indiquée par la carte Clé commence (elle a une image de plus à trouver)."
+    }
+   ]
+  },
+  {
+   "id": "58446A63-34A9-5ACA-BF13-4BB53EF9C85F",
+   "name": "Take Time",
+   "rulesOverview": "## But du jeu\nJeu **coopératif sans parole** : réussir les **40 horloges** de la campagne (10 chapitres de 4).\n\n## Déroulement d'une horloge\n1. **Préparation** : on découvre l'horloge et ses contraintes, et on discute d'un plan **sans regarder ses cartes**.\n2. **Pose** : chacun prend sa main (12 cartes réparties entre les joueurs) et pose ses cartes autour de l'horloge, souvent **face cachée**, **sans communiquer**.\n3. **Vérification** : on révèle et on additionne les valeurs **par quartier**. Chaque quartier doit contenir au moins une carte, les totaux doivent **augmenter dans le sens des aiguilles d'une montre** et toutes les contraintes de l'horloge doivent être respectées.\n\n## Après l'horloge\n- **Réussite** : on passe à l'horloge suivante.\n- **Échec** : on recommence, ou on la range dans l'**enveloppe des regrets** pour y revenir plus tard.\n\nIl n'y a pas de chrono. Une règle officielle adapte le jeu à 2 joueurs.",
+   "setupSteps": [
+    {
+     "text": "Prendre l'horloge suivante de la campagne (dans l'ordre des chapitres)."
+    },
+    {
+     "text": "Lire ses contraintes à voix haute et discuter d'une stratégie, sans cartes en main."
+    },
+    {
+     "text": "Mélanger les cartes et distribuer les 12 cartes entre les joueurs (3 chacun à 4, 4 chacun à 3 ; voir le livret à 2)."
+    },
+    {
+     "text": "Garder l'enveloppe des regrets à portée de main."
+    }
+   ]
+  },
+  {
+   "id": "1792ED09-16C0-5843-B7A4-476890CE963C",
+   "name": "Le Chat et la Tour",
+   "rulesOverview": "## But du jeu\nJeu **d'équilibre coopératif** : construire une tour bancale pour faire monter **Neko**, le chat noir, jusqu'au palier visé (10ᵉ, 13ᵉ, 15ᵉ, 17ᵉ ou 20ᵉ étage selon la difficulté).\n\n## Tour de jeu\n1. Applique la **carte Action** visible : poser des murs, un étage, placer ou déplacer des chats…\n2. Essaie de réaliser une **carte Mission** : une configuration de chats (les **Nakama**) à obtenir sur l'étage juste au-dessus de Neko.\n3. Mission réussie : défausse-la, **Neko monte**, pioche une nouvelle mission.\n\nDiscutez avant chaque placement !\n\n## Fin de partie\n- **Victoire** quand Neko atteint le palier choisi.\n- **Défaite** si la tour (ou un élément) s'écroule, ou si la pioche s'épuise.\n\nUne variante **compétitive** est décrite dans le livret.",
+   "setupSteps": [
+    {
+     "text": "Choisir le palier à atteindre et coller ou poser le repère correspondant."
+    },
+    {
+     "text": "Poser la base de la tour avec un premier étage."
+    },
+    {
+     "text": "Placer Neko, le chat noir, sur le premier étage."
+    },
+    {
+     "text": "Mélanger les cartes Action et Mission et former deux pioches ; révéler les premières cartes."
+    },
+    {
+     "text": "Garder les tuiles Mur, Étage et les chats en réserve à portée de main."
+    }
+   ]
+  },
+  {
+   "id": "6AE5A99C-3E62-54A7-9C28-B2F0E7FDC56E",
+   "name": "Agent Avenue",
+   "rulesOverview": "## But du jeu\n**Rattraper le pion de l'adversaire** sur la rue, en devinant quelle carte il a cachée.\n\n## Tour de jeu\n1. **Jouer** : pose 2 cartes de ta main au centre, **une face visible et une face cachée** (noms différents).\n2. **Recruter** : ton adversaire choisit une des deux cartes ; tu gardes l'autre. Chacun place la carte prise dans sa zone de recrutement.\n3. **Déplacer** : chaque joueur avance (ou recule) son pion selon le **nombre de cartes de ce type** dans sa zone.\n4. Complète ta main à **4 cartes**.\n\n## Fin de partie\n- Tu gagnes si ton pion **rattrape ou dépasse** celui de l'adversaire.\n- Certains agents ont un effet spécial quand on en recrute plusieurs (indiqué sur leur carte) : certains font gagner ou perdre directement.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau rue et les pions des joueurs sur les cases de départ (face à face)."
+    },
+    {
+     "text": "Mélanger les cartes Agent et en distribuer 4 à chaque joueur."
+    },
+    {
+     "text": "Placer le reste en pioche."
+    },
+    {
+     "text": "Le dernier à avoir espionné quelqu'un commence."
+    }
+   ]
+  },
+  {
+   "id": "06EBED68-7A17-5ADE-A2C3-281AD2C79CEC",
+   "name": "Bomb Busters",
+   "rulesOverview": "## But du jeu\nJeu **coopératif de déduction** : couper **tous les fils** de la bombe sans la faire exploser.\n\n## Principe\nChaque joueur a des **fils numérotés**, rangés par ordre croissant sur son support, **visibles seulement par lui**. Il y a 4 fils de chaque valeur.\n\n## Tour de jeu : une action\n- **Double coupe** : choisis une valeur que tu possèdes, désigne un fil d'un coéquipier et affirme qu'il a la même valeur.\n  - Juste : on révèle les deux fils.\n  - Faux : le **détonateur avance** d'un cran et un jeton Info révèle la vraie valeur du fil désigné.\n  - Fil **rouge** : la bombe explose.\n- **Coupe solo** : si tu as tous les exemplaires restants d'une valeur, coupe-les.\n- **Révéler tes fils rouges** quand il ne te reste qu'eux.\n\n## Fin de partie\n- **Victoire** : tous les supports sont vides.\n- **Défaite** : un fil rouge est coupé ou le détonateur atteint la tête de mort.\n- 66 missions de difficulté croissante ajoutent fils jaunes et équipements.",
+   "setupSteps": [
+    {
+     "text": "Choisir la mission (commencer par la mission 1) et lire sa carte."
+    },
+    {
+     "text": "Désigner le Capitaine et donner un support de fils et une carte personnage à chaque joueur."
+    },
+    {
+     "text": "Mélanger les fils indiqués par la mission et les distribuer face cachée."
+    },
+    {
+     "text": "Chaque joueur range ses fils par ordre croissant sur son support, face vers lui."
+    },
+    {
+     "text": "Régler le détonateur selon la mission et le nombre de joueurs."
+    },
+    {
+     "text": "Le Capitaine commence."
+    }
+   ]
+  },
+  {
+   "id": "8BB80927-79A7-5DB1-8588-3D51F60786C7",
+   "name": "Sleeping Gods",
+   "rulesOverview": "## But du jeu\nCampagne **coopérative** : l'équipage du *Manticore* explore un monde inconnu pour trouver le plus de **totems** possible et rentrer chez lui. Le nombre de totems trouvés décide de la fin de l'histoire.\n\n## Tour de jeu (le joueur Capitaine)\n1. **Action du navire** : déplace le pion sur une salle du navire et fais son action (voyager, explorer un lieu en lisant le livre d'histoires, marché, port…).\n2. **Événement** : pioche et résous la carte Événement du dessus (impossible à ignorer).\n3. **Fin du tour** : passe le jeton Capitaine à gauche.\n\n## Tests et combats\n- **Test de compétence** : engage des membres d'équipage (ils prennent de la fatigue), additionne leur compétence et la **valeur de destin** d'une carte Capacité piochée.\n- **Combat** : les ennemis sont alignés ; on répartit les jetons d'action de combat et on joue des rounds jusqu'à la victoire ou la défaite de l'équipage.\n\n## Fin de la campagne\nAprès **3 passages** dans la pioche Événement, on lit le final correspondant aux totems trouvés. On peut sauvegarder la partie entre deux sessions.",
+   "setupSteps": [
+    {
+     "text": "Installer le plateau du navire et donner à chaque joueur ses membres d'équipage."
+    },
+    {
+     "text": "Ouvrir l'atlas à la page de départ indiquée et placer le pion navire."
+    },
+    {
+     "text": "Mélanger la pioche Événement, la pioche Capacité et les cartes Ennemi."
+    },
+    {
+     "text": "Préparer les ressources (nourriture, pièces, jetons) et le registre de campagne."
+    },
+    {
+     "text": "Lire le paragraphe d'introduction dans le livre d'histoires."
+    },
+    {
+     "text": "Donner le jeton Capitaine au premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "2ACD65EA-CF3F-5A5E-B950-E29FC05B782C",
+   "name": "Dinosaur World",
+   "rulesOverview": "## But du jeu\nConstruire le **parc à dinosaures** le plus attractif en **5 manches**, sans qu'il devienne trop dangereux.\n\n## Phases d'une manche\n1. **Recrutement** : choisis des cartes Employés et gagne des ouvriers.\n2. **Actions publiques** : place des ouvriers pour prendre des **dés ADN**, des **tuiles parc** et des améliorations.\n3. **Actions privées** (simultanées) : utilise tes ouvriers dans ton parc pour créer des dinosaures et construire.\n4. **Visite du parc** (simultanée) : déplace ta **jeep** pour activer les tuiles de ton parc. Attention : un dinosaure peut s'en prendre aux visiteurs, ce qui augmente la **menace**.\n5. **Revenus et entretien** : gagne de l'argent selon ton **excitation**, compare menace et sécurité.\n\n## Fin de partie\nAprès la 5ᵉ manche. Points : parc, dinosaures, objectifs… moins les pénalités de menace et de morts.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau principal et le marqueur de manche au départ."
+    },
+    {
+     "text": "Donner à chaque joueur son plateau de parc, sa jeep et ses marqueurs."
+    },
+    {
+     "text": "Révéler les tuiles parc et les cartes du marché."
+    },
+    {
+     "text": "Lancer les dés ADN et les placer sur le plateau."
+    },
+    {
+     "text": "Distribuer l'argent et les ressources de départ."
+    }
+   ]
+  },
+  {
+   "id": "1897DE1D-914A-551A-A99D-D2CFCE595EFC",
+   "name": "The Fox Experiment",
+   "rulesOverview": "## But du jeu\nRecréer l'expérience scientifique d'apprivoisement des renards : élever les renards les plus **amicaux** et réaliser des **études** en **5 manches**.\n\n## Manche\n1. **Sélection** : à tour de rôle, choisis tes parents (**1 renarde et 1 renard**) et des fournitures.\n2. **Reproduction** : lance les **dés de traits** donnés par chaque parent. Leurs faces montrent des symboles entiers ou des demi-symboles ; les dés « amicaux » sont des jokers.\n3. **Études** : arrange tes dés pour remplir des **cartes Étude**, qui ont 3 paliers de progression (2, 5 puis 10 points).\n4. Gagne des **mécènes** et des **améliorations** pour ton laboratoire.\n\n## Fin de partie\nAprès la 5ᵉ manche : études réalisées, mécènes, améliorations et renards les plus amicaux. Le plus haut score gagne.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau au centre (face 1-4 joueurs) avec les chenils."
+    },
+    {
+     "text": "Mélanger séparément les renardes et les renards et en révéler un de plus que le nombre de joueurs dans chaque rangée."
+    },
+    {
+     "text": "Donner à chaque joueur son plateau, ses dés et une carte Étude d'objectif."
+    },
+    {
+     "text": "Révéler les mécènes et les fournitures."
+    },
+    {
+     "text": "Désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "F6DC628D-25C5-5685-A8D5-8CE1F1B9D10B",
+   "name": "Earth",
+   "rulesOverview": "## But du jeu\nFaire pousser l'**île** la plus riche en écosystème : une grille de **4 × 4 cartes** (plantes, terrain, faune).\n\n## Tour de jeu\nLe joueur actif choisit une action parmi 4 et en reçoit le **bonus principal**. Tous les autres font la **même action**, sans bonus :\n- **Planter** : poser des cartes de ta main sur ton île en payant leur coût en terre.\n- **Composter**, **Arroser**, **Croître** : gagner de la terre, du compost, des pousses, des troncs et des canopées (détail sur l'aide de jeu).\n\nEnsuite, chaque joueur active toutes ses **capacités vertes** de la couleur de l'action.\n\n## Fin de partie\nQuand un joueur complète son île de **16 cartes**, on termine le tour. Points : cartes, objectifs d'écosystème et de faune, pousses, canopées, compost…",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur un plateau, une carte Île et une carte Climat."
+    },
+    {
+     "text": "Révéler les objectifs d'écosystème et de faune communs."
+    },
+    {
+     "text": "Mélanger les cartes Terre et distribuer la main de départ indiquée par le livret."
+    },
+    {
+     "text": "Placer les pousses, troncs, canopées et la terre en réserve."
+    },
+    {
+     "text": "Le premier joueur prend le jeton."
+    }
+   ]
+  },
+  {
+   "id": "9433482D-026A-55A8-804D-3DC528CEDAFD",
+   "name": "Whistle Mountain",
+   "rulesOverview": "## But du jeu\nConstruire des **machines** sur la montagne et mettre tes **ouvriers** à l'abri de l'eau qui monte.\n\n## Tour de jeu\n1. Pose un de tes **dirigeables** sur le plateau : il récupère les ressources adjacentes (charbon, fer, eau, or, sifflets = joker).\n2. Achète des **échafaudages** et construis des **machines** par-dessus : un ouvrier sur l'échafaudage monte à la **Tour**.\n3. **Bonus** : joue une carte et utilise une récompense (une de chaque par tour).\n\n## L'eau monte\nLe niveau de l'eau monte : un ouvrier emporté tombe dans le **tourbillon** (−5 points s'il n'est pas sauvé).\n\n## Fin de partie\nQuand tous les ouvriers ont atteint la **Tour** ou le **tourbillon**. Le plus de points gagne.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau montagne, empiler les échafaudages sur leurs cases et installer les barres d'eau."
+    },
+    {
+     "text": "Révéler 3 petites, 3 moyennes et 3 grandes machines ; empiler le reste face cachée."
+    },
+    {
+     "text": "Donner à chaque joueur ses ouvriers, ses dirigeables et son plateau."
+    },
+    {
+     "text": "Donner 1 charbon, 1 fer, 1 or et 1 eau à chacun ; les joueurs suivants reçoivent de l'eau ou des sifflets en plus."
+    },
+    {
+     "text": "Désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "844A425E-34F6-523D-AC27-CFC894A89786",
+   "name": "À tire d'ailes",
+   "rulesOverview": "## But du jeu\nAttirer les meilleurs **oiseaux** dans ta réserve naturelle en **4 manches**.\n\n## Tour de jeu : une action\nPlace un de tes cubes action sur ton plateau :\n- **Jouer un oiseau** : paie sa nourriture et le coût en œufs de sa colonne, place-le dans un habitat qui lui convient.\n- **Forêt** : gagner de la **nourriture** (dés de la mangeoire).\n- **Prairie** : pondre des **œufs**.\n- **Zone humide** : piocher des **cartes Oiseau**.\n\nPlus un habitat compte d'oiseaux, plus l'action est forte ; puis les **pouvoirs bruns** de cet habitat s'activent de droite à gauche.\n\n## Manches\nTu as 8 actions à la 1ʳᵉ manche, puis 7, 6 et 5. À la fin de chaque manche, on évalue l'**objectif de manche**.\n\n## Fin de partie\nPoints des oiseaux, cartes Bonus, objectifs de manche, œufs, nourriture stockée et cartes glissées sous les oiseaux.",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur un plateau, 8 cubes d'action, 5 cartes Oiseau, 5 jetons Nourriture (un de chaque) et 2 cartes Bonus (il en garde 1)."
+    },
+    {
+     "text": "Chaque joueur défausse 1 jeton Nourriture pour chaque oiseau qu'il garde en main."
+    },
+    {
+     "text": "Révéler 3 cartes Oiseau sur le présentoir."
+    },
+    {
+     "text": "Lancer les 5 dés dans la mangeoire."
+    },
+    {
+     "text": "Placer 4 objectifs de manche sur le plateau d'objectifs."
+    },
+    {
+     "text": "Le premier joueur prend le jeton."
+    }
+   ]
+  },
+  {
+   "id": "47C8D7BB-4292-59A7-B15F-DAAA20DFF7A6",
+   "name": "Wingspan Pocket",
+   "rulesOverview": "## But du jeu\nVersion **rapide** (20-30 min) d'*À tire d'ailes* : attirer les meilleurs oiseaux dans ta réserve. Les cartes ne sont pas compatibles avec le grand jeu.\n\n## Tour de jeu : une action\n- **Jouer un oiseau** : paie sa nourriture (cartes Nourriture de ta réserve) et son coût en œufs.\n- **Piocher 2 cartes**.\n- **Pondre jusqu'à 3 œufs** sur des oiseaux différents.\n\nEnsuite, active les **pouvoirs bruns** de la rangée concernée, de gauche à droite. Les **pouvoirs verts** sont permanents.\n\n## Fin de partie\nDès qu'un joueur pose son **6ᵉ oiseau**, on termine le tour pour que chacun ait joué autant de fois. Points : oiseaux, 1 par œuf, 1 par carte glissée, œufs du nid.\n\nEn règles avancées, 2 cartes **Objectif** comptent en fin de partie.",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur un nid de départ et une aide de jeu."
+    },
+    {
+     "text": "Mélanger les cartes double face Oiseau/Nourriture et en distribuer la main de départ."
+    },
+    {
+     "text": "Chaque joueur prépare sa réserve de nourriture selon le livret."
+    },
+    {
+     "text": "Règles avancées : placer 2 cartes Objectif sur le présentoir."
+    },
+    {
+     "text": "Le premier joueur prend la carte premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "64FFE849-C1AD-51A8-A706-8A71EEB4E384",
+   "name": "Wyrmspan",
+   "rulesOverview": "## But du jeu\nAttirer les meilleurs **dragons** dans tes cavernes en **4 manches**.\n\n## Tour de jeu : une action\nPaie l'action en posant des **pièces** ou des **œufs** sur son emplacement :\n- **Creuser** : ajoute une carte Caverne à ton plateau (de gauche à droite ; les emplacements éloignés coûtent des œufs en plus).\n- **Attirer un dragon** : joue un dragon dans une caverne creusée de l'un de ses habitats préférés (1 pièce + son coût). Son effet « quand joué » s'active.\n- **Explorer** : ton aventurier parcourt une rangée de cavernes et déclenche les capacités des dragons qu'il croise ; certaines icônes font avancer sur la piste de la **Guilde des dragons**.\n\nOn joue jusqu'à ce que tout le monde passe.\n\n## Fin de partie\nAprès la 4ᵉ manche (objectifs de manche à chaque fin de manche) : dragons, œufs, cartes glissées, objectifs, Guilde et objectifs personnels.",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur un plateau de cavernes, son aventurier, ses pièces et sa main de départ (dragons et cavernes)."
+    },
+    {
+     "text": "Placer le plateau principal avec la Guilde des dragons et les objectifs de manche."
+    },
+    {
+     "text": "Révéler les dragons et cavernes disponibles au marché."
+    },
+    {
+     "text": "Préparer les œufs, les ressources et les pièces en réserve."
+    },
+    {
+     "text": "Le joueur avec le jeton premier joueur commence."
+    }
+   ]
+  },
+  {
+   "id": "29CCDBCB-F3B4-5281-8102-DD45D21F9F1C",
+   "name": "Viticulture – Édition Essentielle",
+   "rulesOverview": "## But du jeu\nÊtre le premier vigneron à atteindre **20 points de victoire** (fin d'année).\n\n## Une année\n1. **Printemps** : choisis ton **ordre de réveil** (plus tard = meilleur bonus).\n2. **Été** : place tes ouvriers : planter des vignes, construire des bâtiments, vendre du raisin, accueillir des **visiteurs d'été**…\n3. **Automne** : pioche une carte Visiteur (été ou hiver).\n4. **Hiver** : place les ouvriers restants : **vendanger**, faire du **vin**, honorer des **commandes de vin** (points), former des ouvriers, **visiteurs d'hiver**…\n5. **Fin d'année** : le vin et le raisin vieillissent, tes ouvriers reviennent, tu touches ton revenu.\n\nLe **grand ouvrier** peut aller sur une case déjà occupée.\n\n## Fin de partie\nÀ la fin de l'année où un joueur atteint 20 points : le plus de points gagne.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau et les marqueurs de chaque joueur (score à 0, résiduel, argent)."
+    },
+    {
+     "text": "Donner à chaque joueur son plateau de vignoble, 2 ouvriers et 1 grand ouvrier."
+    },
+    {
+     "text": "Mélanger les 5 pioches (vignes, commandes, visiteurs d'été, visiteurs d'hiver, raisin)."
+    },
+    {
+     "text": "Distribuer une carte Maman et Papa à chaque joueur et appliquer leurs bonus de départ."
+    },
+    {
+     "text": "Désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "3CB7C166-523D-5597-B591-AC98F3A12941",
+   "name": "Honeypot",
+   "rulesOverview": "## But du jeu\nJeu d'**ours espions** : « j'empile, tu choisis ». Réunir les meilleures **séries de cartes** en **5 manches**.\n\n## Manche\n1. **Empiler** (tous ensemble) : pioche ta pile de cartes et range-la secrètement en **paires** dans ton **dossier**, puis passe le dossier à ton voisin.\n2. **Choisir** : regarde la première paire du dossier reçu. **Garde-la**, ou défausse-la pour voir la suivante… Si tu refuses la dernière, tu dois quand même la prendre.\n3. **Subtiliser** : dépense un jeton pour prendre les cartes laissées par un adversaire.\n\n## Cartes\n- Cartes **Action** : effet immédiat (échanger, piocher 2 cartes, gagner un jeton…).\n- **Rayons de miel** : 3 points chacun, mais prendre le premier donne le **jeton Abeilles** (−7 en fin de partie, il passe de main en main).\n- **Fausses infos** : points négatifs ; le joueur qui en a le plus à chaque manche reçoit le **bonus de manche**.\n\n## Fin de partie\nAprès 5 manches, on compte les séries et les jetons. Égalité : le plus de fausses infos.",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur une carte Identité, le dossier assorti et 2 jetons Subtiliser."
+    },
+    {
+     "text": "Mélanger les cartes Honeypot et former la pioche."
+    },
+    {
+     "text": "Tirer 5 cartes Bonus de manche face cachée à côté de la pioche."
+    },
+    {
+     "text": "Le premier joueur prend le jeton de rotation."
+    }
+   ]
+  },
+  {
+   "id": "8EF84480-003B-541A-BEA9-E1433E964E7B",
+   "name": "Forage",
+   "rulesOverview": "## But du jeu\nJeu de **lancer et écrire** : explorer la forêt en cochant des icônes, remplir son garde-manger et faire des cadeaux, en **13 manches**.\n\n## Manche\n1. Lance les **dés de cueillette** et révèle une **tuile Sentier**.\n2. Les dés sont regroupés par icône ; chaque joueur choisit **un groupe** et fait une action :\n   - **Explorer** : coche les icônes sur tes cartes Sentier (avec les dés isolés et le dé spécial) ;\n   - **Stocker** : range des ingrédients dans ton garde-manger (avec les dés identiques) ;\n   - **Offrir** : réaliser un cadeau pour des points.\n3. Les bonus débloquent de nouvelles actions ; tu ajoutes ensuite une carte à ton tableau.\n\n## Fin de partie\nAprès la 13ᵉ manche. On compte les cartes objectifs communes, les cartes de score et les bonus.\n\n*Résumé établi d'après des critiques : le livret détaille le score.*",
+   "setupSteps": [
+    {
+     "text": "Mélanger les cartes Objectif et en placer 3 au centre (face A conseillée pour débuter)."
+    },
+    {
+     "text": "Donner à chaque joueur ses feuilles et un crayon."
+    },
+    {
+     "text": "Mélanger les tuiles Sentier en pile face cachée."
+    },
+    {
+     "text": "Préparer les dés de cueillette et le dé spécial."
+    }
+   ]
+  },
+  {
+   "id": "6BAEC817-0CBF-54A6-885C-C3EAA5F3FDA7",
+   "name": "Deep Dive",
+   "rulesOverview": "## But du jeu\nAvec tes **manchots**, plonger pour récupérer de la **nourriture** et former les meilleures séries de couleurs.\n\n## Tour de jeu\n1. Envoie un manchot à l'eau : il descend **profondeur par profondeur**.\n2. À chaque profondeur, choisis :\n   - **retourner une tuile** cachée ;\n   - **ou prendre une tuile visible** et remonter (fin du tour).\n3. Selon la tuile :\n   - **Eau libre** (bulles) : tu dois continuer à descendre.\n   - **Rocher** ou **nourriture** : prends-la et remonte, ou continue.\n   - **Prédateur** : ton manchot est **piégé** (il pourra plus tard sauter cette profondeur). Si tous tes manchots sont piégés, ils reviennent.\n\nUn **rocher** peut être défaussé plus tard pour commencer une plongée à n'importe quelle profondeur.\n\n## Points\nLa nourriture se range par **couleur** dans 3 colonnes ; les séries de couleurs rapportent des points.\n\n## Fin de partie\nQuand une profondeur n'a plus de tuile cachée, chacun joue un dernier tour.",
+   "setupSteps": [
+    {
+     "text": "Former les 5 rangées de profondeur avec les tuiles océan, face cachée, selon le livret."
+    },
+    {
+     "text": "Donner à chaque joueur ses manchots de sa couleur."
+    },
+    {
+     "text": "Laisser de la place devant soi pour les 3 colonnes de couleur."
+    },
+    {
+     "text": "Le dernier joueur à avoir nagé commence et prend le jeton premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "E0F2835B-2548-5EDE-84B7-6C6D0627D6B4",
+   "name": "Camping Season",
+   "rulesOverview": "## But du jeu\nGérer le camping le plus rentable et le plus apprécié en **6 saisons**.\n\n## Saison (tout le monde en même temps)\n1. **Hiver** : projets, entretien, agrandissements, améliorations et commodités.\n2. **Jouer une carte Commodité** (1 par saison ; certaines ont des prérequis).\n3. **Piocher une carte Saison**.\n4. **Lancer le dé d'entretien**.\n5. **Tirer des campeurs** de ton **sac** et les installer sur tes emplacements de camping.\n6. **Scorer** la saison selon la piste de score commune.\n\nLes joueurs en retard reçoivent un peu plus de revenu en fin de saison.\n\n## Fin de partie\nAprès 6 saisons ; décompte final indiqué au dos de l'aide de jeu.\n\n*Résumé établi d'après des critiques : le livret détaille chaque phase.*",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur ses 2 plateaux, ses cadrans de revenu et de capacité, et un sac."
+    },
+    {
+     "text": "Mettre les campeurs de départ dans chaque sac."
+    },
+    {
+     "text": "Distribuer un objectif de score personnel et une main de cartes Commodité."
+    },
+    {
+     "text": "Préparer la piste de score et les cartes Saison."
+    }
+   ]
+  },
+  {
+   "id": "9A41B1FF-E719-5340-A57A-C715A11967E7",
+   "name": "Distilled",
+   "rulesOverview": "## But du jeu\nCréer la distillerie la plus réputée et gagner le plus de **points d'esprit** en **7 manches**.\n\n## Manche\n1. **Marché** : à tour de rôle, achète des ingrédients (2 au plus au marché de base), des articles premium ou des recettes.\n2. **Distillation** (simultanée) : mets tes ingrédients (levure, sucre, eau, alcool) dans ta cuve, distille **un spiritueux**, ajoute un fût et prends une **étiquette**.\n3. **Vente** (dans l'ordre) : vends un spiritueux par tour, prends un bonus d'étiquette et ajoute la bouteille à ta collection. Les recettes avec un **sablier** doivent vieillir au moins une manche.\n4. Vérifiez les **récompenses** de fin de manche.\n\n## Fin de partie\nAprès la 7ᵉ manche : ventes, récompenses, objectifs de distillerie (on en garde 2 sur 3), bouteilles par région, améliorations et spiritueux vieillis.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau principal et révéler le marché de base, premium et les recettes."
+    },
+    {
+     "text": "Donner à chaque joueur son plateau de distillerie, son distillateur et sa main de départ."
+    },
+    {
+     "text": "Distribuer 3 objectifs de distillerie à chaque joueur."
+    },
+    {
+     "text": "Révéler les récompenses de spiritueux de la partie."
+    },
+    {
+     "text": "Préparer l'argent et les fûts en réserve ; désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "B1C4AF01-DFD3-5A6C-B29B-FED20418591E",
+   "name": "Forest Shuffle",
+   "rulesOverview": "## But du jeu\nMarquer le plus de points en plantant des **arbres** et en y accueillant **animaux, plantes et champignons**.\n\n## Tour de jeu : une action\n- **Prendre 2 cartes**, une par une, dans la **pioche** ou dans la **clairière** (cartes visibles).\n- **Ou jouer une carte** en payant son coût avec des cartes de ta main (elles vont dans la clairière) :\n  - un **arbre** devant toi ;\n  - une **carte à moitié** sur un côté libre d'un arbre (haut, bas, gauche ou droite).\n\nApplique l'effet ou le bonus de la carte (rejouer, piocher…). Si la clairière atteint **10 cartes**, elle est défaussée. Main limitée à **10 cartes**.\n\n## Fin de partie\nDès que la **3ᵉ carte Hiver** est révélée. Chaque carte marque selon son texte (souvent selon les autres cartes de ta forêt).",
+   "setupSteps": [
+    {
+     "text": "Mélanger toutes les cartes, en retirer le nombre indiqué selon le nombre de joueurs."
+    },
+    {
+     "text": "Glisser les cartes Hiver dans le dernier tiers de la pioche."
+    },
+    {
+     "text": "Distribuer 6 cartes à chaque joueur."
+    },
+    {
+     "text": "Laisser de la place au centre pour la clairière."
+    },
+    {
+     "text": "Le dernier joueur à s'être promené en forêt commence."
+    }
+   ]
+  },
+  {
+   "id": "8C534C62-0E57-5BBE-963A-F520A173B919",
+   "name": "Propolis",
+   "rulesOverview": "## But du jeu\nFaire prospérer sa **ruche** en construisant des **structures** et un **palais de la Reine**.\n\n## Tour de jeu : une seule action\n- **Déployer** : place des abeilles sur une carte paysage libre pour gagner ses ressources.\n- **Fortifier** : renforcer une abeille déjà posée (elle compte double).\n- **Rappeler** : reprends tes abeilles.\n- **Construire une structure** du marché avec tes ressources (et les ressources permanentes de tes structures).\n- **Construire un palais de la Reine** (avec abeilles et ressources permanentes).\n\n## Majorités\nQuand les 4 cartes d'une rangée de paysage sont occupées, on vérifie la **majorité** (fortifiées = double) ; le joueur qui complète la rangée gagne une ressource joker.\n\n## Fin de partie\nQuand un joueur a construit **10 structures** (départ et palais compris), on termine le tour. On compte les structures, le palais et les ressources restantes.",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur un plateau, ses 12 abeilles et une structure de départ au hasard."
+    },
+    {
+     "text": "Chaque joueur garde 9 abeilles en réserve et place les 3 autres près des paysages."
+    },
+    {
+     "text": "Disposer les cartes Paysage en rangées de 4."
+    },
+    {
+     "text": "Révéler le marché de structures et de palais."
+    },
+    {
+     "text": "Le joueur dont la structure de départ a le plus petit numéro commence."
+    }
+   ]
+  },
+  {
+   "id": "849E839A-47ED-5628-BA49-CF40A8535D9F",
+   "name": "Fort",
+   "rulesOverview": "## But du jeu\nRecruter les meilleurs amis pour construire le plus beau **fort** : atteindre **25 points**.\n\n## Tour de jeu\n1. **Nettoyage** : récupère les cartes restées dans ta cour (sauf au premier tour).\n2. **Jouer** : joue une carte et utilise son action **publique** et/ou **privée**. Les autres peuvent **suivre** l'action publique en jouant une carte de la même famille.\n3. **Recruter** (obligatoire) : prends une carte du **parc**, la carte du dessus de sa pioche, ou une carte dans la **cour d'un autre joueur**.\n4. **Défausser** : les cartes non jouées vont dans ta **cour** (les autres pourront les recruter !).\n5. **Piocher** 5 cartes.\n\n## Fort\nMonte de niveau en payant des **pizzas** et des **jouets**.\n\n## Fin de partie\nDès qu'un joueur atteint 25 points, le niveau 5 du fort, ou que la pioche du parc est vide. On compte score, niveau du fort et bonus.",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur ses 2 Meilleurs amis et 8 cartes au hasard pour former un paquet de 10."
+    },
+    {
+     "text": "Chaque joueur mélange son paquet et pioche 5 cartes."
+    },
+    {
+     "text": "Révéler les cartes du parc et placer sa pioche à côté."
+    },
+    {
+     "text": "Donner à chaque joueur son plateau de fort et préparer pizzas et jouets."
+    },
+    {
+     "text": "Désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "AB0C6ED4-827D-5691-83A3-30A5FE44DCDA",
+   "name": "Innovation",
+   "rulesOverview": "## But du jeu\nFaire progresser sa civilisation à travers **10 âges** et être le premier à réunir assez de **succès**.\n\n## Tour de jeu : 2 actions (1 seule au premier tour)\n- **Piocher** une carte de l'âge de ta meilleure carte active.\n- **Poser** une carte de ta main sur ta pile de sa couleur.\n- **Réalisation** : prends un succès si tu as assez de points d'influence et une carte d'un âge suffisant.\n- **Dogme** : active l'effet de ta carte du dessus. Les adversaires qui ont **autant ou plus** du symbole principal profitent aussi des effets **partagés** ; les effets **impératifs** frappent ceux qui en ont moins.\n\n## Décaler\nCertains effets **décalent** une pile (gauche, droite, haut) pour montrer plus de symboles.\n\n## Fin de partie\nVictoire avec **6 succès** à 2 joueurs, 5 à 3, 4 à 4. Si quelqu'un doit piocher au-delà de l'âge 10, le plus d'influence gagne.",
+   "setupSteps": [
+    {
+     "text": "Trier les cartes par âge et mélanger chaque pile."
+    },
+    {
+     "text": "Retirer une carte de chaque âge (1 à 9) : ce sont les succès disponibles."
+    },
+    {
+     "text": "Placer les cartes Domaine spéciales à côté."
+    },
+    {
+     "text": "Donner 2 cartes de l'âge 1 à chaque joueur : chacun en pose une, l'autre reste en main."
+    },
+    {
+     "text": "Le joueur qui a posé la carte la plus tôt dans l'alphabet commence."
+    }
+   ]
+  },
+  {
+   "id": "D234B552-DFED-5D30-AA44-F28DE0810307",
+   "name": "Château Combo",
+   "rulesOverview": "## But du jeu\nConstruire un **château de 3 × 3 cartes** dont les effets et les points se combinent au mieux.\n\n## Tour de jeu\n1. **Option** : dépense une **clé** pour déplacer le Messager sur l'autre rangée, ou pour remplacer les 3 cartes de sa rangée.\n2. **Acheter une carte** (obligatoire) parmi les 3 cartes de la rangée où se trouve le **Messager** (Nobles ou Villageois), en payant son coût en **or**. Tu peux aussi la prendre **face cachée** : tu ne la paies pas et tu gagnes de l'or et des clés au lieu de son effet (voir le livret).\n3. **Placer** la carte dans ta grille, **orthogonalement adjacente** à une carte déjà posée.\n4. Appliquer son **effet immédiat** (or, clés…).\n5. Si la bannière l'indique, **déplacer le Messager** sur l'autre rangée.\n6. Compléter la rangée.\n\n## Fin de partie\nQuand chaque joueur a 9 cartes. Chaque carte marque selon son **objectif de score** (cartes voisines, ligne, colonne, blasons…). Le plus haut total gagne.",
+   "setupSteps": [
+    {
+     "text": "Mélanger les Nobles et les Villageois séparément et révéler 3 cartes de chaque."
+    },
+    {
+     "text": "Placer le Messager sur l'une des deux rangées."
+    },
+    {
+     "text": "Donner à chaque joueur 15 pièces d'or et 2 clés."
+    },
+    {
+     "text": "Préparer le bloc de score."
+    },
+    {
+     "text": "Le dernier joueur à avoir visité un château commence."
+    }
+   ]
+  },
+  {
+   "id": "8B1E9736-AF4A-518C-A36F-354B01C86C3A",
+   "name": "Welcome… (to your perfect home)",
+   "rulesOverview": "## But du jeu\nRemplir les **3 rues** de ta feuille de quartier pour obtenir le plus de points, comme architecte des années 50.\n\n## Tour de jeu (tous en même temps)\n1. On retourne 3 cartes : chaque paire **numéro + action** est une combinaison possible.\n2. Chacun choisit **une** combinaison et écrit le numéro dans une maison, de façon à ce que **chaque rue soit en ordre croissant**.\n3. Applique l'action : **géomètre** (clôtures pour former des lotissements), **agent immobilier** (valoriser des lotissements), **paysagiste** (parcs), **piscine**, **intérimaire** (±2 au numéro), **bis** (dupliquer un numéro).\n4. Si tu ne peux rien écrire, coche une case **Permis refusé**.\n\n## Fin de partie\nDès qu'un joueur réalise les **3 plans** de ville, coche son 3ᵉ permis refusé, ou que toutes les maisons sont remplies. On compte plans, parcs, piscines, lotissements, intérimaires et bis.",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur une feuille de quartier et un crayon."
+    },
+    {
+     "text": "Tirer au hasard une carte Plan de chaque niveau (n°1, n°2, n°3)."
+    },
+    {
+     "text": "Mélanger les cartes Construction et en former 3 pioches égales."
+    },
+    {
+     "text": "Retourner la première carte de chaque pioche pour le premier tour."
+    }
+   ]
+  },
+  {
+   "id": "F4C9269A-28E1-5FF1-A3DD-CEFDB903BA9C",
+   "name": "Welcome to the Moon",
+   "rulesOverview": "## But du jeu\nCampagne de **8 aventures** sur la Lune : chaque aventure a sa propre feuille et ses propres règles de score.\n\n## Tour de jeu (tous en même temps)\n1. On retourne 3 cartes : chaque paire **numéro + action** forme une combinaison.\n2. Chacun choisit une combinaison, écrit le **numéro** sur sa feuille en respectant l'**ordre croissant** (selon les règles de l'aventure) et applique l'**action** (robot, plante, eau, énergie, astronaute, planification…).\n3. Impossible d'écrire : coche une case **Système** (pénalité).\n\n## Missions et campagne\n- Les **missions** communes rapportent plus au premier qui les réalise.\n- En mode **campagne**, tes résultats donnent des avantages ou des handicaps pour l'aventure suivante.\n\n## Fin de partie\nSelon l'aventure : missions accomplies, cases Système cochées, ou feuille remplie. On compte selon la feuille.",
+   "setupSteps": [
+    {
+     "text": "Choisir l'aventure (1 pour débuter) et donner la feuille correspondante à chacun."
+    },
+    {
+     "text": "Tirer les 3 cartes Mission de cette aventure."
+    },
+    {
+     "text": "Mélanger les cartes Astronaute et en former 3 pioches."
+    },
+    {
+     "text": "Retourner la première carte de chaque pioche."
+    },
+    {
+     "text": "Donner un crayon à chaque joueur."
+    }
+   ]
+  },
+  {
+   "id": "11265E9B-03DD-558E-A8B0-04C36BCD7FCD",
+   "name": "Scholars of the South Tigris",
+   "rulesOverview": "## But du jeu\nDiriger une équipe de **savants** à la Maison de la Sagesse : traduire des **manuscrits** et faire progresser la science.\n\n## Tour de jeu : travailler ou se reposer\n- **Travailler** : pose une carte Action sur un emplacement de ton plateau, en utilisant des **dés** (et des ouvriers) qui fixent sa force et sa couleur :\n  - **Recruter** des traducteurs ;\n  - **Voyager** sur la carte et activer le lieu d'arrivée ;\n  - **Rechercher** (sciences et mathématiques) ;\n  - **Traduire** des manuscrits et les livrer à la Maison de la Sagesse.\n- **Se reposer** : récupère tes cartes et tes dés.\n\nLes ouvriers peuvent changer la couleur d'un dé ou augmenter sa valeur.\n\n## Fin de partie\nQuand la **4ᵉ carte Calife** est révélée, on termine la manche puis on joue une manche finale. Points : manuscrits, sciences, guildes et traducteurs retraités.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau principal et la Maison de la Sagesse."
+    },
+    {
+     "text": "Mélanger les cartes Calife selon le livret et les placer sur leur emplacement."
+    },
+    {
+     "text": "Donner à chaque joueur son plateau, ses dés, ses ouvriers et ses cartes Action de départ."
+    },
+    {
+     "text": "Placer les manuscrits, les traducteurs et les ressources en réserve."
+    },
+    {
+     "text": "Désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "3F385272-8753-55DB-A44B-5A2B1F094477",
+   "name": "Intarsia",
+   "rulesOverview": "## But du jeu\nRénover les plus beaux **parquets en marqueterie** en **3 manches**.\n\n## Manche\n1. **Préparation** : on remplit l'offre de cartes Matériau et de pièces de bois.\n2. **Construction** : à ton tour, achète une **pièce de bois** avec des **cartes Matériau** de sa couleur (plus la pièce est grande, plus elle coûte) ; deux cartes quelconques remplacent une carte. Les cartes joker valent n'importe quelle couleur. Pose la pièce sur ton parquet, **en contact** avec une pièce déjà posée.\n3. Remplis les conditions d'un **outil** pour gagner sa tuile (points).\n4. Si tu ne peux plus jouer, tu passes. Quand tout le monde a passé, la manche se termine.\n\n## Fin de partie\nAprès la 3ᵉ manche : décompte final selon les motifs réalisés et les outils.",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur un plateau parquet, face A pour une première partie."
+    },
+    {
+     "text": "Trier les pièces de bois et préparer l'offre."
+    },
+    {
+     "text": "Mélanger les cartes Matériau et en distribuer selon le livret."
+    },
+    {
+     "text": "Révéler les outils de la partie."
+    },
+    {
+     "text": "Désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "98EC8D46-E956-5948-B8F3-00C421864CCA",
+   "name": "Ice and Idols",
+   "rulesOverview": "## But du jeu\nExplorer des **ruines glacées** dont le plateau **tourne**, récupérer des **idoles** et faire avancer la **recherche**.\n\n## Tour de jeu\nTu as **5 points d'action** à dépenser en actions de base : te déplacer, faire **tourner** les ruines ou déplacer des **passerelles**, ramasser une idole, la poser sur un **autel**…\n\n## Idoles\n- Pose-la sur ton plateau pour débloquer un **pouvoir permanent**.\n- Ou défausse-la pour faire avancer tes **cubes de recherche** (points de fin de partie).\n\nAttention au **froid** : il gêne tes déplacements.\n\n## Fin de partie\nQuand un joueur a placé ses **10 cubes de recherche** ou que 4 pistes sont complètes. On compte la recherche et les bonus.\n\n*Résumé établi d'après des critiques : le livret détaille le froid et les autels.*",
+   "setupSteps": [
+    {
+     "text": "Assembler le plateau rotatif des ruines comme indiqué."
+    },
+    {
+     "text": "Placer les passerelles et les idoles selon le livret."
+    },
+    {
+     "text": "Donner à chaque joueur son explorateur, son plateau et ses cubes de recherche."
+    },
+    {
+     "text": "Distribuer les personnages (capacités) si vous les utilisez."
+    },
+    {
+     "text": "Désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "C62F1B97-79A4-578E-81E7-4DB5410CB9C0",
+   "name": "Les Aventuriers du Rail",
+   "rulesOverview": "## But du jeu\nMarquer le plus de points en construisant des **lignes de train** à travers l'Amérique du Nord et en réalisant ses **destinations**.\n\n## Tour de jeu : une seule action\n- **Piocher 2 cartes Wagon** (visibles ou cachées). Une **locomotive** visible compte pour les 2 cartes.\n- **Prendre une route** : défausse autant de cartes de **la même couleur** que de cases sur la route (les routes grises acceptent n'importe quelle couleur) et pose tes wagons. Les locomotives sont des jokers.\n- **Piocher 3 cartes Destination** et en garder au moins 1.\n\n## Points\nSelon la longueur de chaque route posée (1 case = 1 point… 6 cases = 15 points).\n\n## Fin de partie\nQuand un joueur n'a plus que **2 wagons ou moins**, chacun joue un dernier tour. Destinations réussies : + leur valeur ; ratées : − leur valeur. Bonus pour le **plus long chemin continu**.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau au centre et donner à chaque joueur 45 wagons et un marqueur de score."
+    },
+    {
+     "text": "Mélanger les cartes Wagon, en distribuer 4 à chacun et révéler 5 cartes face visible."
+    },
+    {
+     "text": "Distribuer 3 cartes Destination à chacun : il en garde au moins 2."
+    },
+    {
+     "text": "Placer le bonus du plus long chemin près du plateau."
+    },
+    {
+     "text": "Le joueur qui a le plus voyagé commence."
+    }
+   ]
+  },
+  {
+   "id": "7E06D889-0FBE-5414-844F-ABB3DD186604",
+   "name": "Azul – Pavillon d'été",
+   "rulesOverview": "## But du jeu\nDécorer le **pavillon d'été** avec les plus belles étoiles de tuiles.\n\n## Phase 1 : prendre des tuiles\nPrends toutes les tuiles **d'une couleur** sur une fabrique (le reste va au centre) ou au centre. La **couleur joker** change à chaque manche : tu peux en prendre une en plus avec ta couleur.\n\n## Phase 2 : poser des tuiles\nÀ tour de rôle, place une tuile sur une case de ton plateau en **payant** autant de tuiles de la couleur de l'étoile que le chiffre de la case (des jokers peuvent compléter). Tu marques selon les tuiles **adjacentes** déjà posées.\n\n## Bonus\nEntourer une **statue, une fenêtre ou une colonne** donne des tuiles bonus.\n\n## Fin de partie\nAprès **6 manches** : bonus pour chaque étoile complète et pour chaque chiffre posé dans toutes les étoiles. Tuiles restantes : pénalité.",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur un plateau personnel et un marqueur de score."
+    },
+    {
+     "text": "Placer le plateau de score avec le tour de manche et les fabriques au centre."
+    },
+    {
+     "text": "Remplir le sac et placer 4 tuiles au hasard sur chaque fabrique."
+    },
+    {
+     "text": "Placer le pion premier joueur au centre."
+    },
+    {
+     "text": "Le premier joueur commence la première manche."
+    }
+   ]
+  },
+  {
+   "id": "773AA0E2-8189-50F4-815E-2C15A2DF7C57",
+   "name": "Azul – Le Jardin de la Reine",
+   "rulesOverview": "## But du jeu\nAménager le plus beau **jardin royal** avec des groupes de tuiles de même couleur ou de même motif.\n\n## Phase 1 : prendre des tuiles\nÀ ton tour, prends des tuiles sur un présentoir ou au centre : toutes les tuiles **d'une couleur** ou **d'un motif**, sans en prendre deux identiques.\n\n## Phase 2 : construire\nPlace des tuiles sur ton **jardin hexagonal** : chaque **groupe** doit avoir soit **la même couleur**, soit **le même motif** (jamais deux tuiles identiques dans un groupe). Poser une tuile coûte des tuiles supplémentaires selon l'emplacement (voir le livret).\n\n## Décorations\nDes **plateaux d'extension** et des éléments décoratifs agrandissent ton jardin et donnent des bonus.\n\n## Fin de partie\nAprès **6 manches**, on compte les groupes complets, les décorations et on retire les pénalités.\n\n*Jeu le plus complexe de la série : garde le livret à portée de main pour les premières parties.*",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur son plateau de départ, un plateau de stockage et un marqueur de score."
+    },
+    {
+     "text": "Remplir le sac avec toutes les tuiles et préparer les présentoirs au centre."
+    },
+    {
+     "text": "Placer les tuiles sur les présentoirs selon le nombre de joueurs."
+    },
+    {
+     "text": "Préparer le plateau de score et la réserve d'éléments décoratifs."
+    },
+    {
+     "text": "Le premier joueur prend le pion premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "D3F67DFF-41B9-5CE6-B9F2-99456549712D",
+   "name": "Azul – Les Vitraux de Sintra",
+   "rulesOverview": "## But du jeu\nCompléter les plus beaux **vitraux** du palais de Sintra.\n\n## Phase 1 : prendre des verres\nPrends toutes les vitres **d'une couleur** sur une fabrique (le reste va au centre) ou au centre.\n\n## Pose immédiate\nPose-les toutes **dans une seule bande** de vitrail, située **à droite de ton maître verrier** ou sous lui. Les cases doivent pouvoir accueillir ces couleurs ; tu peux déplacer ton verrier tout à gauche (sans prendre de vitres) pour tout réinitialiser.\n\n## Bande complète\nUne bande pleine marque des points (selon le plateau), ses vitres vont à la défausse, puis la bande est **retournée** sur son autre face, plus difficile.\n\n## Fin de partie\nAprès **6 manches**, on applique les bonus et les pénalités (vitres cassées tombées au sol).",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur un plateau palais, 8 bandes de vitrail, un maître verrier et un marqueur de score."
+    },
+    {
+     "text": "Chaque joueur dispose ses bandes au hasard, face claire visible."
+    },
+    {
+     "text": "Placer la tour au centre avec le plateau de score et les fabriques."
+    },
+    {
+     "text": "Remplir le sac et placer 4 vitres sur chaque fabrique."
+    },
+    {
+     "text": "Placer le pion premier joueur au centre."
+    }
+   ]
+  },
+  {
+   "id": "025C47D5-D058-55E1-ADB4-CCC8B0934715",
+   "name": "Fromage",
+   "rulesOverview": "## But du jeu\nAffiner les meilleurs **fromages** et honorer des commandes en exploitant un **plateau tournant**.\n\n## Tour de jeu (tous en même temps)\n1. Récupère les ouvriers et fromages **arrivés à maturité** (leur ✓ te fait face).\n2. Sur le **quart de plateau devant toi** seulement, tu peux :\n   - **collecter des ressources** en posant un ouvrier en haut du quartier ;\n   - **faire un fromage** en posant un fromage sur un emplacement vide (il affine pendant que le plateau tourne).\n3. Le plateau **tourne d'un quart de tour**.\n\n## Points\nNotation de chaque lieu, fruits, structures, **commandes** livrées et ressources restantes.\n\n## Fin de partie\nQuand un joueur a placé **tous ses fromages**.",
+   "setupSteps": [
+    {
+     "text": "Assembler le plateau rotatif au centre (4 quartiers)."
+    },
+    {
+     "text": "Donner à chaque joueur ses ouvriers, ses fromages et son plateau personnel."
+    },
+    {
+     "text": "Révéler les cartes Commande."
+    },
+    {
+     "text": "Préparer les ressources en réserve."
+    },
+    {
+     "text": "Chaque joueur s'assoit face à un quartier différent."
+    }
+   ]
+  },
+  {
+   "id": "BB2B6E39-1267-5FE7-AD9B-6663B67A20FE",
+   "name": "World Wonders",
+   "rulesOverview": "## But du jeu\nConstruire la ville la plus prospère autour de **merveilles du monde**, en **10 manches** au plus.\n\n## Manche\n1. Chaque joueur commence avec **7 pièces d'or**.\n2. À tour de rôle, dépense ton or pour **une action d'achat** : bâtiment, route, tour ou merveille, à placer sur ton plateau.\n3. Quand tout le monde a dépensé son or, la manche se termine et de nouvelles tuiles arrivent.\n\n## Placement\n- Un bâtiment touche une **route** ou un bâtiment **du même type**.\n- Une route touche le trottoir, une autre route ou une tour (jamais un bâtiment).\n- Les merveilles ont leurs propres règles.\n\n## Fin de partie\nAprès 10 manches, ou plus tôt si un joueur atteint la limite de population. Points : merveilles, pistes de ressources, bâtiments entourés, moins les emprunts non remboursés.",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur un plateau de ville et ses marqueurs."
+    },
+    {
+     "text": "Former les piles de tuiles bâtiment (10 par pile) et révéler l'offre."
+    },
+    {
+     "text": "Révéler les merveilles disponibles."
+    },
+    {
+     "text": "Préparer les routes, tours et pièces en réserve."
+    },
+    {
+     "text": "Placer les marqueurs d'or à 7 ; désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "6932F51F-7DB3-56C7-ACD6-6E62182C73EE",
+   "name": "Bunny Kingdom",
+   "rulesOverview": "## But du jeu\nBâtir le royaume lapin le plus prospère sur **4 manches**.\n\n## Manche\n1. Chacun reçoit une main de cartes.\n2. **Draft** : choisis **2 cartes**, passe le reste à ton voisin ; recommence jusqu'à épuisement.\n3. **Jouer les cartes** :\n   - **Territoire** : place un lapin sur la case indiquée ;\n   - **Bâtiment** : ajoute une ville (tours) ou une ressource ;\n   - **Parchemin** : objectif secret pour la fin de partie ;\n   - **Provision** : à jouer plus tard.\n\n## Score de fin de manche\nChaque **fief** (zone de lapins reliés) rapporte : **nombre de tours** × **nombre de ressources différentes**.\n\n## Fin de partie\nAprès la 4ᵉ manche, on ajoute les **parchemins**. Le plus haut score gagne.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau du Nouveau Monde au centre."
+    },
+    {
+     "text": "Donner à chaque joueur les lapins de sa couleur."
+    },
+    {
+     "text": "Placer les bâtiments en réserve à côté du plateau."
+    },
+    {
+     "text": "Mélanger toutes les cartes Exploration."
+    },
+    {
+     "text": "Distribuer le nombre de cartes indiqué selon le nombre de joueurs."
+    }
+   ]
+  },
+  {
+   "id": "F080B42B-B34E-5451-A745-F4B48A824084",
+   "name": "Century – La Route des épices",
+   "rulesOverview": "## But du jeu\nGagner le plus de points en **livrant des épices** contre des cartes Points.\n\n## Tour de jeu : une action\n- **Jouer une carte** de ta main : gagner des épices, **améliorer** des épices (curcuma → safran → cardamome → cannelle), ou **échanger** des épices.\n- **Acquérir une carte Marchand** : la première est gratuite ; pour une autre, dépose 1 épice sur chaque carte à sa gauche (tu prends aussi les épices posées sur ta carte).\n- **Se reposer** : reprends en main toutes tes cartes jouées.\n- **Réclamer une carte Points** en payant les épices demandées ; les 2 premières de la rangée donnent une pièce d'or ou d'argent.\n\nTa caravane contient au maximum **10 épices**.\n\n## Fin de partie\nQuand un joueur a **5 cartes Points** (6 à 2-3 joueurs, selon le livret), on termine le tour : points des cartes + pièces + 1 par épice non jaune.",
+   "setupSteps": [
+    {
+     "text": "Mélanger les cartes Points et en révéler 5 ; placer les pièces d'or et d'argent au-dessus des 2 premières."
+    },
+    {
+     "text": "Mélanger les cartes Marchand et en révéler 6."
+    },
+    {
+     "text": "Donner à chaque joueur une caravane et ses 2 cartes de départ."
+    },
+    {
+     "text": "Distribuer les épices de départ selon la place autour de la table."
+    },
+    {
+     "text": "Le premier joueur prend le marqueur."
+    }
+   ]
+  },
+  {
+   "id": "FF2B853A-AB9B-5C4D-9B76-1E9D47DE2DD8",
+   "name": "Life of the Amazonia",
+   "rulesOverview": "## But du jeu\nFaire grandir ta **jungle amazonienne** et gagner le plus de **points environnementaux**.\n\n## Tour de jeu\n1. **Phase d'action** : pioche des jetons ressources de ton **sac** (comme un jeu de construction de deck) et utilise-les pour les **8 actions** possibles, autant de fois que tes ressources le permettent : agrandir ta jungle avec des **tuiles terrain**, planter des arbres et des fleurs aquatiques, accueillir des **animaux**, améliorer ton sac, prendre des **cartes Nature**, avancer sur la cascade…\n2. **Nettoyage** : garde ou défausse les jetons inutilisés.\n\nQuand ton sac est vide, remets-y ta défausse.\n\n## Fin de partie\nQuand **5 des 8 espèces** d'animaux sont épuisées en réserve. Le plus haut score environnemental gagne.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau central (cascade) et les tuiles terrain disponibles."
+    },
+    {
+     "text": "Donner à chaque joueur son sac, ses 10 jetons de départ et sa tuile de départ."
+    },
+    {
+     "text": "Placer les animaux, arbres et fleurs en réserve."
+    },
+    {
+     "text": "Révéler les cartes Nature."
+    },
+    {
+     "text": "Chaque joueur pioche ses premiers jetons ; désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "DC7B1AC1-B57A-59A1-8BDA-70E3049958C1",
+   "name": "Smartphone Inc.",
+   "rulesOverview": "## But du jeu\nDiriger un fabricant de **smartphones** pendant **5 manches** et gagner le plus de points.\n\n## Manche\n1. **Planification** (secrète et simultanée) : superpose tes **2 tuiles hexagonales** pour programmer ta stratégie : prix, production, recherche, développement et expansion.\n2. **Prix et production** : fixe ton prix et fabrique des téléphones.\n3. **Expansion** : ouvre des bureaux dans de nouvelles régions du monde.\n4. **Recherche et développement** : obtiens des technologies et des améliorations.\n5. **Ventes** : vends dans les régions où tu es présent, en commençant par le prix le plus bas ; satisfais les **demandes** pour des bonus.\n\n## Fin de partie\nAprès la 5ᵉ manche, le plus de points gagne (ventes, objectifs, technologies).",
+   "setupSteps": [
+    {
+     "text": "Installer le plateau monde selon le nombre de joueurs."
+    },
+    {
+     "text": "Donner à chaque joueur ses 2 tuiles hexagonales, son plateau d'entreprise et ses bureaux."
+    },
+    {
+     "text": "Révéler les technologies et les objectifs."
+    },
+    {
+     "text": "Placer les marqueurs de prix et de score à leur départ."
+    },
+    {
+     "text": "Placer chaque joueur dans sa région de départ."
+    }
+   ]
+  },
+  {
+   "id": "B472F241-0525-505A-AD6D-CF3104EC5614",
+   "name": "Rajas of the Ganges",
+   "rulesOverview": "## But du jeu\nFaire se **rencontrer** tes deux pistes : la **gloire** et l'**argent** avancent en sens inverse ; le premier dont les marqueurs se croisent déclenche la fin.\n\n## Tour de jeu\nPlace un ouvrier sur une action, en payant souvent avec des **dés** de couleur :\n- **Carrière** : construire des **provinces** (tuiles) dans ton domaine.\n- **Palais** : recruter, obtenir des avantages.\n- **Marché** : vendre des marchandises contre de l'argent.\n- **Gange** : naviguer sur le fleuve pour des bonus.\n- Gagner des **dés**, du **karma**, etc.\n\nLe **karma** permet de retourner un dé sur sa face opposée.\n\n## Fin de partie\nDès que les marqueurs de gloire et d'argent d'un joueur se croisent ou se touchent, on termine le tour. Le joueur avec le plus d'écart gagne.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau et donner à chaque joueur son domaine, ses ouvriers et ses marqueurs."
+    },
+    {
+     "text": "Placer les marqueurs de gloire et d'argent au départ de leurs pistes."
+    },
+    {
+     "text": "Donner à chaque joueur ses dés de départ et une tuile karma."
+    },
+    {
+     "text": "Révéler les tuiles province de la carrière."
+    },
+    {
+     "text": "Désigner le premier joueur ; les suivants reçoivent un bonus de départ."
+    }
+   ]
+  },
+  {
+   "id": "65FEA59A-4E4A-5F1A-9765-E1FDCC5603E6",
+   "name": "Empires du Nord",
+   "rulesOverview": "## But du jeu\nMener ton **clan nordique** à la gloire : être le premier à atteindre **25 points de victoire**.\n\n## Manche\n1. **Vigie** : pioche des cartes de ton paquet ; paie des **ouvriers** pour en garder davantage.\n2. **Actions** (à tour de rôle, jusqu'à ce que tout le monde passe) :\n   - **Construire** un lieu de ta main (avec des matériaux, parfois des ouvriers) ;\n   - **Produire**, **commercer**, activer tes cartes de clan ;\n   - **Naviguer** vers une île proche ou lointaine pour la **piller** ou la **conquérir**.\n3. **Expédition** : résolution des voyages.\n4. **Nettoyage** : préparation de la manche suivante.\n\nChaque clan a son propre paquet et son style de jeu.\n\n## Fin de partie\nDès qu'un joueur atteint 25 points pendant la phase d'actions (en solo : après 4 manches).",
+   "setupSteps": [
+    {
+     "text": "Chaque joueur choisit un clan et prend son plateau et son paquet."
+    },
+    {
+     "text": "Prendre les ressources de ses cartes de départ et 5 ouvriers."
+    },
+    {
+     "text": "Placer le plateau d'expédition et révéler 2 îles proches et 2 îles lointaines."
+    },
+    {
+     "text": "Disposer les 5 tuiles d'action en cercle."
+    },
+    {
+     "text": "Placer les marqueurs sur la piste de score à 0 ; désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "20979893-45E8-5E3D-B6D1-830688F26BA8",
+   "name": "My City",
+   "rulesOverview": "## But du jeu\nJeu **héritage** en **24 chapitres** : construire sa ville sur son plateau, partie après partie. Les règles et le plateau évoluent avec des autocollants.\n\n## Tour de jeu\n1. On révèle une **carte Bâtiment** : elle indique la **forme** et la couleur du bâtiment à poser.\n2. Tout le monde place ce même bâtiment sur son plateau, en respectant les règles du chapitre (adjacence, terrain…).\n3. Tu peux aussi **passer** : tu ne poses plus rien de la partie.\n\n## Points\nSelon le chapitre : cases recouvertes, arbres et rochers, bâtiments reliés, églises… Chaque partie se note dans l'**épisode** en cours.\n\n## Fin de partie\nQuand la pioche est vide ou que tout le monde a passé. Les résultats de chaque partie s'additionnent sur l'épisode et décident des récompenses pour la suite.",
+   "setupSteps": [
+    {
+     "text": "Sortir le chapitre en cours et lire les nouvelles règles (enveloppes ou livret)."
+    },
+    {
+     "text": "Chaque joueur prend son plateau (avec ses autocollants des parties précédentes) et ses bâtiments."
+    },
+    {
+     "text": "Mélanger les cartes Bâtiment et former la pioche."
+    },
+    {
+     "text": "Préparer la fiche de score de l'épisode."
+    }
+   ]
+  },
+  {
+   "id": "77F7570F-C42E-5FC3-BB2E-8632FE6EF8BA",
+   "name": "Atlantes",
+   "rulesOverview": "## But du jeu\nRégner sur les océans : gagner le plus de **points de prospérité** en recrutant des personnages, en acquérant des **lieux** et en remplissant des **objectifs**.\n\n## Tour de jeu\n1. **Action principale** (obligatoire) : joue une **carte Personnage** de ta main, applique ses effets, puis défausse-la.\n2. **Actions secondaires** (autant que tu veux, dans l'ordre que tu veux, mais jamais au milieu de l'action principale) :\n   - acheter un lieu avec de l'**or** ou le conquérir avec la force militaire (**tridents**) ;\n   - utiliser une **manta** (4 alliées par joueur, aux pouvoirs spéciaux) ;\n   - exploiter un lieu, recruter un personnage de l'océan…\n\nOn ne peut pas avoir plus de **5 lieux**.\n\n## Fin de partie\nQuand la dernière carte Lieu ou Personnage est révélée, ou qu'un joueur a rempli tous les objectifs : chacun joue un dernier tour. Le plus de prospérité gagne.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau central avec la rivière de personnages et la rivière de lieux."
+    },
+    {
+     "text": "Placer 4 objectifs dans la zone du haut (objectifs imprimés pour une première partie)."
+    },
+    {
+     "text": "Donner à chaque joueur son paquet de départ, son plateau et ses 4 mantas."
+    },
+    {
+     "text": "Chaque joueur mélange son paquet et pioche sa main."
+    },
+    {
+     "text": "Désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "7FFBB937-96CA-52F7-B8D7-3CD38E389897",
+   "name": "Puerto Rico 1897",
+   "rulesOverview": "## But du jeu\nDévelopper ta colonie et obtenir le plus de **points** (expéditions + bâtiments).\n\n## Tour de jeu\nÀ tour de rôle, chaque joueur choisit un **rôle** ; tout le monde fait l'action, mais celui qui l'a choisi a un **privilège** :\n- **Colon** : prendre une plantation. **Prospecteur** : 1 pièce.\n- **Maire** : recevoir des **travailleurs** et les placer.\n- **Bâtisseur** : construire un bâtiment.\n- **Producteur** : produire des marchandises.\n- **Marchand** : vendre une marchandise au comptoir.\n- **Capitaine** : expédier des marchandises contre des points (obligatoire).\n\nLes rôles non choisis gagnent une pièce pour le tour suivant.\n\n## Fin de partie\nQuand les travailleurs ou les jetons de points sont épuisés, ou qu'un joueur remplit ses 12 cases de bâtiment. On finit le tour et on compte.",
+   "setupSteps": [
+    {
+     "text": "Placer les plateaux et donner à chaque joueur son plateau d'île."
+    },
+    {
+     "text": "Distribuer les plantations de départ selon la place (indigo ou maïs)."
+    },
+    {
+     "text": "Donner l'argent de départ selon le nombre de joueurs."
+    },
+    {
+     "text": "Préparer les bâtiments, marchandises, travailleurs, navires et le comptoir."
+    },
+    {
+     "text": "Placer les jetons de points selon le nombre de joueurs ; le gouverneur commence."
+    }
+   ]
+  },
+  {
+   "id": "23789FD7-56CF-5FD8-8FA9-2E67AD365FBF",
+   "name": "Jamaica",
+   "rulesOverview": "## But du jeu\nCourse de **pirates** autour de la Jamaïque : finir avec le plus d'**or**, en arrivant tôt et en récupérant des trésors.\n\n## Tour de jeu\n1. Le **capitaine** lance les **2 dés** et les place : un pour le **matin**, un pour le **soir**.\n2. Chaque joueur choisit une **carte** de sa main. Chaque carte montre deux actions (matin à gauche, soir à droite) :\n   - **charger** des marchandises (nourriture, or, poudre) selon le dé ;\n   - **avancer** ou **reculer** son bateau du nombre du dé.\n3. En arrivant sur une case, paie le **coût du port** ou de la mer (nourriture ou or), sinon tu recules.\n4. Arriver sur une case occupée déclenche un **combat** (dé de combat + poudre) : le gagnant vole une cale ou un trésor.\n\n## Fin de partie\nDès qu'un bateau atteint **Port Royal** : on finit la manche. Points : position sur la piste + or + trésors.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau et les bateaux au départ (Port Royal)."
+    },
+    {
+     "text": "Donner à chaque joueur son plateau de cales et son paquet de cartes Action."
+    },
+    {
+     "text": "Chaque joueur pioche 3 cartes."
+    },
+    {
+     "text": "Distribuer l'or de départ et préparer la réserve (nourriture, poudre, or)."
+    },
+    {
+     "text": "Mélanger les trésors et les placer sur les cases trésor."
+    },
+    {
+     "text": "Le premier joueur prend les dés et le statut de capitaine."
+    }
+   ]
+  },
+  {
+   "id": "3CD7D649-0ACA-5F01-AC9F-81DF71F9A6BF",
+   "name": "After Us",
+   "rulesOverview": "## But du jeu\nFaire prospérer ta **tribu de singes** : le premier à atteindre **80 points de victoire** gagne.\n\n## Manche\n1. Chacun pioche les **4 cartes** du dessus de son paquet et les aligne de gauche à droite.\n2. Les cartes s'emboîtent et forment des **lignes d'activation** : résous-les de gauche à droite pour gagner des **ressources**, des **points** ou déclencher des pouvoirs.\n3. Recrute **un nouveau singe** (chimpanzé, gorille, mandrill ou orang-outan) en payant son coût ; chaque espèce a sa spécialité (les mandrills donnent des points, les orangs-outans de l'énergie…).\n\nTu peux retirer une carte de ta ligne à tout moment, mais elle n'est pas remplacée.\n\n## Fin de partie\nDès qu'un joueur atteint 80 points, on termine la manche ; le plus haut score gagne.",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur son plateau et son paquet de départ, puis le mélanger."
+    },
+    {
+     "text": "Trier les cartes Singe par espèce et par niveau."
+    },
+    {
+     "text": "Placer les ressources (nourriture, fleurs, énergie…) en réserve."
+    },
+    {
+     "text": "Placer les marqueurs de score à 0."
+    }
+   ]
+  },
+  {
+   "id": "6DAC6EEB-2ADE-5FA8-92E6-AB1952346EA6",
+   "name": "New York Zoo",
+   "rulesOverview": "## But du jeu\nÊtre le premier à **remplir entièrement** son terrain de zoo avec des enclos et des attractions.\n\n## Tour de jeu\n1. Avance l'**éléphant** de 1 à 4 cases sur la piste.\n2. Selon la case :\n   - prends l'**enclos** indiqué, place-le sur ton plateau et ajoute les animaux montrés ;\n   - ou prends **1 à 2 animaux** (de types différents) et place-les dans tes enclos.\n\n## Naissances\nQuand l'éléphant passe une **case naissance**, chaque enclos ayant au moins **2 animaux** de ce type gagne un bébé.\n\n## Enclos complet\nUn enclos complètement rempli se vide (voir le livret pour les animaux qu'on peut garder) et te donne une **attraction** à poser sur ton plateau.\n\n## Fin de partie\nLe premier joueur dont le terrain est **complètement couvert** gagne.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau central et la piste de l'éléphant selon le nombre de joueurs."
+    },
+    {
+     "text": "Disposer les enclos sur la piste comme indiqué."
+    },
+    {
+     "text": "Donner à chaque joueur un plateau de zoo."
+    },
+    {
+     "text": "Placer les animaux et les attractions en réserve."
+    },
+    {
+     "text": "Poser l'éléphant sur sa case de départ."
+    }
+   ]
+  },
+  {
+   "id": "19368AD6-17F6-5F2F-979C-9AC954C537EE",
+   "name": "Pantheum",
+   "rulesOverview": "## But du jeu\nIncarner un **dieu grec** et façonner une terre aride (forêts, montagnes, rivières) selon ton **plan divin secret**, tout en recrutant de puissants **demi-dieux**.\n\n## Tour de jeu\n- Lance le **dé de ressources** : tu gagnes 2 ressources au hasard.\n- Déplace ton dieu sur la grille de **4 × 4** pour **influencer** des cases et y **fixer** un terrain.\n- Recrute des **demi-dieux** (Persée, Ulysse, Icare…) : leurs pouvoirs renforcent tes tours suivants.\n\nLes autres dieux poursuivent leurs propres plans : surveille-les et contrarie-les !\n\n## Fin de partie\nOn révèle les plans divins : points pour les terrains qui correspondent à ton plan, les cases contrôlées et les demi-dieux (seul le plus fort de chaque colonne compte).\n\n*Résumé établi d'après des critiques : consulte le livret et les cartes Guide rapide.*",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau (grille de 4 × 4, côté désert)."
+    },
+    {
+     "text": "Chaque joueur choisit un dieu et prend sa figurine, son plateau et ses marqueurs."
+    },
+    {
+     "text": "Distribuer secrètement un plan divin à chaque joueur."
+    },
+    {
+     "text": "Révéler l'offre de demi-dieux."
+    },
+    {
+     "text": "Préparer les tuiles terrain, les ressources et le dé ; désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "92F1F829-6C44-52E7-A00B-0162F1C0CF19",
+   "name": "Honey Buzz",
+   "rulesOverview": "## But du jeu\nConstruire la **ruche** la plus productive et gagner le plus d'**argent** (points).\n\n## Tour de jeu : un choix\n- **Placer des abeilles** sur l'un des 6 lieux de la ruche commune ; il faut y mettre **une abeille de plus** que le dernier joueur qui y est allé :\n  - **Butiner** (prendre une tuile nectar) ; **Produire** du miel ; **Marché** (vendre) ; **Nouvelle abeille** ; **Décret** (action joker) ; **Comptabilité** (5 pièces).\n- **Ou rappeler** toutes tes abeilles.\n\n## Ta ruche\nPose les tuiles alvéoles sur ton plateau : compléter un **motif** autour d'une tuile déclenche ses actions. Le nectar produit du miel dans les cases voisines.\n\n## Fin de partie\nQuand 2 des 3 piles de commandes sont épuisées, ou que 4 des 5 prix du marché sont au plus bas : on termine le tour. Points : pièces, miel et pollen restants (1 chacun), concours et commandes.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau de la ruche commune, le marché et les commandes."
+    },
+    {
+     "text": "Donner à chaque joueur son plateau, ses abeilles de départ et ses pièces."
+    },
+    {
+     "text": "Révéler les tuiles alvéoles et nectar disponibles."
+    },
+    {
+     "text": "Préparer le miel et le pollen en réserve."
+    },
+    {
+     "text": "Désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "48D9976A-70C5-5296-976B-3A5442A96436",
+   "name": "The White Castle",
+   "rulesOverview": "## But du jeu\nGagner le plus de prestige au **château de Himeji** en **3 manches** très courtes (3 tours chacun).\n\n## Tour de jeu\n1. Prends un **dé** (corail, noir ou blanc) **à une extrémité d'un pont**.\n2. Place-le sur un emplacement :\n   - **Château** : un dé de la **couleur de la salle** ; une salle avec deux actions de cette couleur les donne toutes les deux.\n   - **Hors des murs** : guerrier, jardinier ou courtisan (tu fais l'une des deux actions voisines).\n   - **Puits** : vaut toujours 1.\n   - **Domaine personnel** : active une rangée de ton plateau.\n3. Selon la valeur du dé et celle de l'emplacement, tu **gagnes ou paies des pièces**.\n\n## Fin de manche\nQuand il ne reste que 3 dés sur les ponts : on relance les dés et on les replace par ordre croissant.\n\n## Fin de partie\nAprès la 3ᵉ manche : courtisans dans le château (plus ils montent, plus ils rapportent), jardiniers, cours, ressources, etc.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau et les ponts ; lancer les dés et les placer par ordre croissant sur les ponts."
+    },
+    {
+     "text": "Donner à chaque joueur son plateau, ses pions et ses ressources de départ."
+    },
+    {
+     "text": "Mélanger et placer les cartes salle, jardin et terrain d'entraînement."
+    },
+    {
+     "text": "Préparer les lanternes et les marqueurs de score."
+    },
+    {
+     "text": "Déterminer l'ordre du tour selon le livret."
+    }
+   ]
+  },
+  {
+   "id": "BF2523BC-3E87-592F-8CF8-D82D43DC3AF1",
+   "name": "Harmonies",
+   "rulesOverview": "## But du jeu\nFaçonner un paysage qui accueille le plus d'**animaux** et réunit les meilleurs **éléments de terrain**.\n\n## Tour de jeu\n1. **Obligatoire** : prends les **3 jetons** d'un emplacement du plateau central et place-les sur ton plateau (une seule pile par case, en respectant les règles d'empilement).\n2. **Option** : prends **1 carte Animal** (4 au maximum devant toi).\n3. **Option** : place des **cubes animal** sur ton paysage quand un motif de carte est réalisé.\n\n## Empilements\n- **Arbres** : 1 à 2 bruns surmontés d'un vert. **Montagnes** : 1 à 3 gris.\n- **Bâtiments** : un rouge sur un gris, brun ou rouge. **Eau** (bleu) et **champs** (jaune) : seuls.\n\n## Fin de partie\nQuand le sac est vide ou qu'un joueur n'a plus que 2 cases libres ou moins : on termine le tour. Points : arbres (hauteur), montagnes reliées, champs, bâtiments entourés de 3 couleurs, eau (rivière ou îles selon la face) et cartes Animal.",
+   "setupSteps": [
+    {
+     "text": "Choisir la face des plateaux (A : rivière, B : îles) ; chacun prend un plateau."
+    },
+    {
+     "text": "Mettre tous les jetons dans le sac et remplir le plateau central (3 jetons par emplacement)."
+    },
+    {
+     "text": "Mélanger les cartes Animal et en révéler 5 face visible."
+    },
+    {
+     "text": "Placer les cubes animal en réserve."
+    },
+    {
+     "text": "Le dernier joueur à avoir vu un animal sauvage commence."
+    }
+   ]
+  },
+  {
+   "id": "A447874E-C467-562C-BB7B-47BEAA1F9A92",
+   "name": "Let's Go! To Japan",
+   "rulesOverview": "## But du jeu\nPlanifier un voyage de **6 jours** (lundi à samedi) entre **Tokyo** et **Kyoto**, puis le vivre pour marquer le plus de points d'expérience.\n\n## Planification (13 tours, simultanés)\n1. Choisis le nombre de cartes **Activité** indiqué (bleues : Tokyo, roses : Kyoto, jaunes : au choix), et passe le reste à ton voisin.\n2. Place les cartes dans tes colonnes de jours (**3 cartes** au maximum par jour), ou défausse une carte pour une **Promenade**.\n3. Chaque changement de ville demande un **train** entre deux cartes : le train de départ gratuit, un train de luxe (+2) gagné en bonus, ou un train ordinaire (−2).\n\n## Voyage\nLes cartes se résolvent jour par jour : points de la carte, bonus si sa condition est remplie, **icônes** qui font avancer tes pistes, et **humeur** (atteindre le haut rapporte des points de bonheur).\n\n## Fin de partie\nAprès le samedi : on additionne tout.",
+   "setupSteps": [
+    {
+     "text": "Donner à chaque joueur un plateau de voyage et ses marqueurs de piste."
+    },
+    {
+     "text": "Mélanger les cartes Activité et préparer la pioche."
+    },
+    {
+     "text": "Placer le suivi des tours (nombre de cartes à prendre) au centre."
+    },
+    {
+     "text": "Préparer les trains de luxe et ordinaires en réserve."
+    },
+    {
+     "text": "Distribuer la première main de cartes."
+    }
+   ]
+  },
+  {
+   "id": "9DDFB1EB-09C0-590A-8502-2EC65BBF7D25",
+   "name": "Fit to Print",
+   "rulesOverview": "## But du jeu\nComposer en **temps réel** la une de ton journal sur **3 jours** (vendredi, samedi, dimanche) pour marquer le plus de points.\n\n## Manche\n1. **Reportage** (temps réel, sablier de 3 à 5 min) : tout le monde pioche des tuiles au centre en même temps, les retourne, et les garde ou les remet face visible.\n2. Quand tu as ce qu'il te faut, crie **« Mise en page ! »**.\n3. **Mise en page** : place tes tuiles sur ta une autour de la pièce centrale :\n   - rien ne dépasse, tout est à l'endroit ;\n   - deux **articles du même sujet**, deux **pubs** ou deux **photos** ne se touchent pas.\n4. Crie **« Imprimez ! »** et prends un jeton Finition.\n\n## Points\nArticles, photos (selon leurs voisins), bonus de la pièce centrale, plus grand espace blanc, et **revenus publicitaires** : le journal qui en a le moins fait faillite. Les tuiles non placées coûtent des points.\n\n## Fin de partie\nAprès la manche du dimanche. Des modes **famille**, **au tour par tour** et **solo** existent.",
+   "setupSteps": [
+    {
+     "text": "Mélanger toutes les tuiles face cachée au centre de la table."
+    },
+    {
+     "text": "Donner à chaque joueur un plateau de une, un bureau et la pièce centrale de vendredi."
+    },
+    {
+     "text": "Préparer les jetons Finition et le sablier (3, 4 ou 5 minutes)."
+    },
+    {
+     "text": "Tout le monde commence en même temps au signal."
+    }
+   ]
+  },
+  {
+   "id": "2F41D638-1F03-50D1-8695-8A4D4247F57F",
+   "name": "Undergrove",
+   "rulesOverview": "## But du jeu\nFaire pousser des **semis** et des **arbres** en échangeant du **carbone** avec le réseau de **champignons** de la forêt.\n\n## Tour de jeu : une action parmi 5\nAvec tes **tuiles champignon** en main (3 au maximum) : poser une tuile dans la forêt commune, placer un semis, étendre tes **racines** vers les tuiles voisines, activer les **capacités** des champignons reliés, absorber du carbone…\n\n## Arbres\nUn semis qui porte **3 carbones** devient un **arbre** (4 arbres au maximum par joueur).\n\n## Fin de partie\nQuand un joueur atteint le bout de la **piste carbone**, on joue un dernier tour. Points : chaque racine vaut les points de sa tuile champignon (les semis comptent une partie de leurs racines, les arbres toutes), plus les bonus, les **3 objectifs communs** et les ressources restantes.",
+   "setupSteps": [
+    {
+     "text": "Placer les tuiles champignon de départ au centre pour former la forêt."
+    },
+    {
+     "text": "Mélanger les autres tuiles et en donner 3 à chaque joueur."
+    },
+    {
+     "text": "Donner à chaque joueur ses semis, ses arbres, ses racines et son plateau."
+    },
+    {
+     "text": "Révéler les 3 objectifs communs."
+    },
+    {
+     "text": "Placer les marqueurs sur la piste carbone et préparer la réserve de ressources."
+    }
+   ]
+  },
+  {
+   "id": "F5771E9E-2A45-5F49-BE2D-5810FD9D70CC",
+   "name": "Paladins du Royaume de l'Ouest",
+   "rulesOverview": "## But du jeu\nDéfendre ton royaume en **7 manches** et avoir le plus de **points**.\n\n## Manche\n1. **Choisis un paladin** : il donne des ouvriers et une capacité pour la manche.\n2. **Engage des ouvriers** supplémentaires (cartes de la taverne).\n3. À tour de rôle, place tes ouvriers (de la bonne couleur) sur les actions de ton plateau : **fortifier**, **garnison**, **absoudre**, **commander** des moines, **attaquer**, **convertir**, **développer**, gagner des ressources…\n4. Fais monter tes trois pistes : **foi**, **force** et **influence**.\n\n## Fin de partie\nAprès la 7ᵉ manche : points des pistes, bâtiments, moines, etc.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau principal et donner à chaque joueur son plateau et ses ressources de départ."
+    },
+    {
+     "text": "Mélanger les ouvriers de la taverne et les cartes de la partie."
+    },
+    {
+     "text": "Révéler les rois et les objectifs selon le livret."
+    },
+    {
+     "text": "Placer les marqueurs sur les pistes de foi, force et influence."
+    },
+    {
+     "text": "Désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "85072652-DF45-57FF-90CE-D83377C48701",
+   "name": "Nocturne",
+   "rulesOverview": "## But du jeu\nRéunir les meilleures séries d'**objets magiques** de la forêt sur **2 manches** (crépuscule et clair de lune).\n\n## Phase de sorts (enchères)\n1. Le premier joueur **lance un sort** : pose un de ses **jetons numérotés** sur une tuile de la forêt.\n2. Dans l'ordre, chacun **surenchérit** avec un jeton plus fort sur une tuile **adjacente**, ou passe.\n3. Dès que personne ne peut ou ne veut surenchérir, le **sort le plus fort gagne la tuile** ; la phase s'arrête et le gagnant commence la suivante.\n4. Bien placer ses sorts dans les coins permet de gagner des tuiles avec des jetons faibles.\n\nLes jetons **Ombre** peuvent remplacer tes jetons pour lancer des sorts.\n\n## Points\nLes objets valent des points par séries, et peuvent servir de recettes pour des **concoctions** (plus de points). Les **objectifs** de chaque manche rapportent aussi.\n\n## Fin de partie\nAprès la 2ᵉ manche, le plus haut score gagne.",
+   "setupSteps": [
+    {
+     "text": "Disposer la forêt : une grille de tuiles Objet face visible."
+    },
+    {
+     "text": "Donner à chaque joueur sa carte Personnage (face A pour débuter) et ses jetons de sort."
+    },
+    {
+     "text": "Révéler les objectifs du crépuscule et les cartes Concoction."
+    },
+    {
+     "text": "Préparer les jetons Ombre en réserve."
+    },
+    {
+     "text": "Désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "A3E45030-83FE-5D2A-B11D-5060E538D53F",
+   "name": "Cascadia",
+   "rulesOverview": "## But du jeu\nCréer le plus bel écosystème du Nord-Ouest pacifique : **habitats** bien reliés et **animaux** placés selon les cartes de score.\n\n## Tour de jeu\n1. **Choisir une paire** parmi les 4 proposées : une **tuile habitat** + un **jeton animal**.\n2. **Poser la tuile** adjacente à ton paysage.\n3. **Poser le jeton** (option) sur une tuile qui accepte cet animal, sans jeton déjà présent.\n4. Compléter le marché.\n\n## Jetons Nature\nGagnés en posant un animal sur une **tuile clé de voûte**. Dépense-en un pour prendre une tuile et un jeton **séparés**, ou pour **remplacer** des jetons du marché. Si 4 jetons identiques sortent, ils sont remplacés automatiquement (3 identiques : au choix).\n\n## Fin de partie\nAprès **20 tours** chacun. On compte : les **5 cartes animaux**, le plus grand corridor de chaque habitat (+ bonus de majorité), et 1 point par jeton Nature restant.",
+   "setupSteps": [
+    {
+     "text": "Choisir une carte de score par animal (les cartes A pour débuter) et les placer au centre."
+    },
+    {
+     "text": "Donner à chaque joueur une tuile de départ (3 hexagones)."
+    },
+    {
+     "text": "Mettre tous les jetons animaux dans le sac et mélanger les tuiles habitat face cachée."
+    },
+    {
+     "text": "Former le marché : 4 tuiles face visible, chacune avec un jeton tiré du sac."
+    },
+    {
+     "text": "Préparer la réserve de jetons Nature ; le premier joueur prend le marqueur."
+    }
+   ]
+  },
+  {
+   "id": "6354DB08-AB3C-5DB8-BD1B-72B604380AB4",
+   "name": "River Valley Glassworks",
+   "rulesOverview": "## But du jeu\nRemplir les étagères de ta boutique de **verre soufflé** pour marquer le plus de points.\n\n## Tour de jeu : une action\n- **Pose un jeton verre** de ta main sur l'une des **6 tuiles rivière**, puis **récupère tous les jetons** d'une des deux tuiles voisines.\n- **Ou prends des jetons dans le lac** pour regarnir ta réserve.\n\nRange ensuite les jetons gagnés sur les étagères de ton plateau ; chaque étagère et chaque couleur ont leurs conditions de score.\n\n## Fin de partie\nDès qu'un joueur a placé **17 pièces de verre** dans sa boutique, chacun joue un dernier tour. Le plus haut score gagne.\n\n*Résumé établi d'après des critiques : la feuille de règles détaille le score des étagères.*",
+   "setupSteps": [
+    {
+     "text": "Placer les 6 tuiles rivière en cercle (ou en ligne) au centre."
+    },
+    {
+     "text": "Mettre les jetons verre dans le sac et en placer sur chaque tuile rivière."
+    },
+    {
+     "text": "Installer le plateau du lac avec ses jetons."
+    },
+    {
+     "text": "Donner à chaque joueur un plateau boutique (même face pour tous) et sa main de départ."
+    },
+    {
+     "text": "Désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "3B4AE2FF-D37C-5629-9433-F892A18CEF11",
+   "name": "Les Charlatans de Belcastel",
+   "rulesOverview": "## But du jeu\nÊtre le meilleur **charlatan** après **9 manches** en préparant des potions… sans faire exploser sa marmite.\n\n## Manche\n1. **Carte Bonne aventure** : un effet pour la manche.\n2. **Rats** : les joueurs en retard au score placent leur goutte plus loin.\n3. **Préparer la potion** (tous en même temps) : pioche des ingrédients dans ton **sac** un par un et pose-les sur la spirale de ton chaudron (chaque jeton avance du nombre indiqué). Arrête-toi quand tu veux.\n4. Si la somme des **pétards blancs** dépasse **7**, ton chaudron **explose** : tu choisis soit les points, soit les achats.\n\n## Évaluation\n- Le joueur allé le plus loin lance le dé bonus.\n- Effets des ingrédients, puis **rubis** et **points** selon la case atteinte.\n- **Achats** : avec la valeur de la case, achète jusqu'à 2 ingrédients de couleurs différentes.\n- 2 rubis : remplir la fiole ou avancer sa goutte.\n\n## Fin de partie\nAprès la 9ᵉ manche, le plus de points gagne.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau de score et choisir le jeu de livres d'ingrédients (set 1 pour débuter)."
+    },
+    {
+     "text": "Donner à chaque joueur un chaudron, une fiole pleine, un sac et les ingrédients de départ."
+    },
+    {
+     "text": "Chaque joueur met ses ingrédients de départ dans son sac."
+    },
+    {
+     "text": "Mélanger les cartes Bonne aventure."
+    },
+    {
+     "text": "Placer les marqueurs de score et de rat au départ."
+    }
+   ]
+  },
+  {
+   "id": "CABE5B10-749C-56CA-9AC7-4079F5A5E48B",
+   "name": "Everdell – Silverfrost (Essentials Edition)",
+   "rulesOverview": "## But du jeu\nBâtir la cité de la vallée la plus prestigieuse… en plein **hiver**. Jeu autonome de la famille *Everdell*, plus exigeant que l'original.\n\n## Tour de jeu : une action\n- **Placer un ouvrier** sur un lieu pour gagner ses ressources.\n- **Jouer une carte** (construction ou créature) en payant son coût.\n- **Préparer la saison** : récupérer tes ouvriers et en gagner un nouveau.\n\n## Nouveautés\n- La **neige** recouvre des lieux et des cartes et bloque leur effet ; le **feu** sert à la faire fondre.\n- Des **cheminées** permettent de jouer gratuitement une créature d'une certaine couleur.\n- Un nouveau type d'ouvrier, le **Ranger**, et des **quêtes des Hautes-Terres** à réaliser.\n- Des **objectifs personnels** en plus des objectifs communs.\n\n## Fin de partie\nQuand tout le monde a terminé la dernière saison. Points : cartes, jetons, quêtes, objectifs, neige fondue…",
+   "setupSteps": [
+    {
+     "text": "Installer le plateau et l'arbre ou le repère des saisons."
+    },
+    {
+     "text": "Mélanger les cartes et remplir la prairie."
+    },
+    {
+     "text": "Révéler les quêtes et les objectifs communs ; distribuer les objectifs personnels."
+    },
+    {
+     "text": "Placer la neige sur les lieux indiqués."
+    },
+    {
+     "text": "Donner à chaque joueur ses ouvriers et ses cartes de départ ; préparer les ressources."
+    }
+   ]
+  },
+  {
+   "id": "7FDCEB28-9E75-5BFF-880D-624BE14A3FC5",
+   "name": "Great Western Trail",
+   "rulesOverview": "## But du jeu\nConduire tes **troupeaux** du Texas jusqu'à **Kansas City** et marquer le plus de points.\n\n## Tour de jeu\n1. **Avance ton cowboy** sur la piste (de 1 à plusieurs cases selon tes améliorations).\n2. **Fais l'action** du lieu où tu t'arrêtes : bâtiment neutre ou à toi (actions noires et de ta couleur). Les bâtiments adverses, risques et Indiens peuvent te coûter de l'argent en chemin.\n3. **Défausse et pioche** pour revenir à ta main.\n\n## Kansas City\nArrivé au bout, tu **livres** ton troupeau : la valeur de ta main (types de bétail différents) détermine jusqu'où tu peux l'expédier en **train**. Plus loin = plus de points ; trop près = des pénalités.\n\n## Fin de partie\nQuand le marqueur du marché de l'emploi atteint la dernière case, on finit le tour. Points : livraisons, bâtiments, bétail, objectifs, gares, chefs de gare…",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau et les tuiles bâtiment neutres sur leurs cases."
+    },
+    {
+     "text": "Remplir le marché du bétail et le marché de l'emploi."
+    },
+    {
+     "text": "Donner à chaque joueur son plateau, son cowboy, sa locomotive, ses disques et son paquet de bétail de départ (14 cartes)."
+    },
+    {
+     "text": "Chaque joueur mélange son paquet et pioche sa main de départ."
+    },
+    {
+     "text": "Distribuer l'argent de départ selon l'ordre du tour."
+    }
+   ]
+  },
+  {
+   "id": "ABF9AC46-4366-535D-B554-F34346C9A7D3",
+   "name": "Terraforming Mars",
+   "rulesOverview": "## But du jeu\nRendre **Mars** habitable en dirigeant une corporation, et avoir le plus de **points** à la fin.\n\n## Une génération\n1. **Ordre du tour** et **recherche** : achète des cartes Projet (3 M€ chacune).\n2. **Actions** : à tour de rôle, fais 1 ou 2 actions, jusqu'à ce que tout le monde passe :\n   - jouer une **carte Projet** ;\n   - utiliser un **projet standard** ;\n   - convertir **8 plantes** en forêt ou **8 chaleurs** en hausse de température ;\n   - réclamer un **jalon** ou financer une **récompense** ;\n   - utiliser l'action d'une carte bleue.\n3. **Production** : reçois tes ressources ; ton **NT** (note de terraformation) s'ajoute à tes M€.\n\n## Fin de partie\nQuand **oxygène**, **température** et **océans** sont tous au maximum, on termine la génération. Points : NT, jalons, récompenses, forêts, villes et cartes.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau de Mars et les marqueurs (température, oxygène, génération)."
+    },
+    {
+     "text": "Placer les 9 tuiles océan sur leur emplacement."
+    },
+    {
+     "text": "Donner à chaque joueur un plateau de production, des cubes de sa couleur, 2 corporations et 10 cartes Projet."
+    },
+    {
+     "text": "Chaque joueur choisit sa corporation et les cartes à garder (3 M€ chacune)."
+    },
+    {
+     "text": "Placer les marqueurs de NT à 20 ; le premier joueur commence."
+    }
+   ]
+  },
+  {
+   "id": "ACEFF436-BA20-5A62-BABF-8286B59266FA",
+   "name": "Evacuation",
+   "rulesOverview": "## But du jeu\nTa planète se meurt : déplacer ta population et ton économie vers une **nouvelle planète** en **4 manches**.\n\n## Tour de jeu\nEn mode **course**, chaque joueur fait une action à son tour : produire, construire des usines, transporter des gens et des ressources, développer la nouvelle planète… Les ressources ne se mélangent pas entre les deux planètes : il faut bien planifier le déménagement.\n\n## Conditions de victoire (mode course)\nLe premier à atteindre une **production de niveau 8** dans **trois ressources** et à avoir **trois machines de réalité virtuelle** sur la nouvelle planète gagne.\n\n## Fin de partie\nSinon, on compare les points après la 4ᵉ manche. Un **mode points** (et un mode solo) et des modules optionnels sont aussi proposés.\n\n*Résumé établi d'après des critiques : la FAQ communautaire liste les règles souvent mal jouées.*",
+   "setupSteps": [
+    {
+     "text": "Installer le plateau de l'ancienne et de la nouvelle planète."
+    },
+    {
+     "text": "Donner à chaque joueur son économie de départ (usines, population, ressources) sur l'ancienne planète."
+    },
+    {
+     "text": "Choisir le mode (course conseillé) et les modules optionnels."
+    },
+    {
+     "text": "Préparer les vaisseaux et les jetons en réserve."
+    },
+    {
+     "text": "Désigner le premier joueur."
+    }
+   ]
+  },
+  {
+   "id": "B19A32D5-A509-58C4-BDE7-CB13129981DA",
+   "name": "Lost Ruins of Arnak",
+   "rulesOverview": "## But du jeu\nExplorer une **île mystérieuse** en **5 manches** : découvrir des sites, vaincre des gardiens, faire avancer ta **recherche**.\n\n## Tour de jeu : une action principale\n- **Fouiller un site** : envoie un archéologue en payant le **déplacement** (cartes à bottes, voiture, bateau, avion), récupère les ressources.\n- **Découvrir un nouveau site** (avec de la boussole) : une idole et un gardien apparaissent.\n- **Vaincre un gardien** présent sur ton site.\n- **Acheter** une carte Objet (pièces) ou Artefact (boussoles).\n- **Jouer une carte** pour son effet.\n- **Rechercher** : monter sur la piste du temple (loupe et carnet).\n- **Passer**.\n\nActions gratuites possibles à tout moment.\n\n## Fin de partie\nAprès la 5ᵉ manche : recherche, idoles, gardiens vaincus, cartes, tuiles temple, moins les peurs.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau (face débutant) et les sites niveau I et II face cachée."
+    },
+    {
+     "text": "Placer les idoles et les gardiens sur leurs emplacements."
+    },
+    {
+     "text": "Révéler la rangée de cartes Objet et Artefact."
+    },
+    {
+     "text": "Donner à chaque joueur ses 2 archéologues, son paquet de départ (2 peurs, 2 fonds, 2 explorations) et ses ressources selon l'ordre du tour."
+    },
+    {
+     "text": "Placer les marqueurs de recherche au départ ; le premier joueur commence."
+    }
+   ]
+  },
+  {
+   "id": "0459C0F9-A297-5024-AF24-61DF3A22AC1D",
+   "name": "Endless Winter",
+   "rulesOverview": "## But du jeu\nGuider ta **tribe préhistorique** pendant **4 manches** et marquer le plus de points.\n\n## Manche\n1. À tour de rôle, envoie des **membres de ta tribu** sur des emplacements d'action, en payant avec tes **cartes** et ressources. Chacun fait **3 tours**.\n2. Les cartes **Tribu** donnent de la main-d'œuvre ; les cartes **Culture** donnent des effets variés.\n3. **Éclipse** : les cartes gardées sont révélées en même temps ; la plus forte main devient premier joueur.\n\n## Points\nMégaliths, migrations, chasse, cartes, objectifs…\n\n## Fin de partie\nAprès la 4ᵉ manche, on compte ; la tribu avec le plus de points gagne.\n\n*Résumé établi d'après des critiques : le livret détaille chaque action.*",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau principal et les tuiles de terrain selon le livret."
+    },
+    {
+     "text": "Donner à chaque joueur son plateau, ses membres de tribu et son paquet de départ."
+    },
+    {
+     "text": "Révéler les cartes du marché (Tribu, Culture)."
+    },
+    {
+     "text": "Préparer les ressources, animaux et mégalithes en réserve."
+    },
+    {
+     "text": "Placer les marqueurs d'ordre du tour."
+    }
+   ]
+  },
+  {
+   "id": "E886BDD9-3E49-5B0F-81F4-04313EE75C6E",
+   "name": "Ark Nova",
+   "rulesOverview": "## But du jeu\nCréer un **zoo moderne** : faire se croiser tes pistes d'**attrait** et de **conservation**.\n\n## Tour de jeu\nChoisis une de tes **5 cartes Action** ; sa **force** (1 à 5) dépend de sa position. Elle retourne ensuite en position 1 et les autres glissent.\n- **Animaux** : jouer des animaux dans des enclos adaptés.\n- **Construire** : enclos et bâtiments sur ton plan de zoo.\n- **Cartes** : piocher des cartes (ou en prendre dans l'exposition).\n- **Association** : dons, partenaires, projets de conservation.\n- **Mécènes** : jouer un mécène, ou avancer et gagner de l'argent.\n\nUne action non utilisée peut aussi donner un jeton **X** (renforcer une action plus tard).\n\n## Fin de partie\nQuand les marqueurs d'un joueur se **croisent** (attrait et conservation), chacun fait un dernier tour. Score : écart entre tes deux marqueurs + bonus.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau de l'association et les projets de conservation de base."
+    },
+    {
+     "text": "Donner à chaque joueur un plan de zoo (face 0 pour débuter), ses 5 cartes Action et ses marqueurs."
+    },
+    {
+     "text": "Distribuer 8 cartes zoo à chaque joueur : chacun en garde 4."
+    },
+    {
+     "text": "Révéler l'exposition de cartes (6 cartes)."
+    },
+    {
+     "text": "Distribuer l'argent de départ selon l'ordre du tour et 2 cartes Décompte final (en garder 1)."
+    }
+   ]
+  },
+  {
+   "id": "DD8AF9B8-1112-505A-9713-C7CBFF97AC3B",
+   "name": "Root",
+   "rulesOverview": "## But du jeu\nÊtre le premier à **30 points** de victoire (ou réaliser une carte **Domination**) dans la forêt.\n\n## Factions asymétriques\nChaque faction a ses propres règles (voir sa fiche) :\n- **Marquise de Chat** : industrie, construction de bâtiments, armée nombreuse.\n- **Dynastie de la Canopée** : programme d'actions (Décret) obligatoire qui grandit à chaque tour.\n- **Alliance de la Forêt** : sympathisants, révoltes et soutien de la population.\n- **Vagabond** : un seul pion, quêtes, objets, alliances changeantes.\n\n## Tour de jeu (pour tous)\n1. **Aurore**, 2. **Jour**, 3. **Crépuscule** : chaque phase a ses actions propres à ta faction. On pioche toujours au moins une carte à la fin du tour.\n\n## Combats\nLancez 2 dés : l'attaquant prend le plus grand, le défenseur le plus petit ; chacun retire autant de pions adverses.\n\n## Fin de partie\nLe premier à 30 points gagne immédiatement.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau (forêt d'automne pour débuter) et les ruines."
+    },
+    {
+     "text": "Chaque joueur choisit une faction et prend sa fiche, ses pions et ses jetons."
+    },
+    {
+     "text": "Installer chaque faction dans l'ordre de mise en place indiqué sur les fiches."
+    },
+    {
+     "text": "Mélanger le paquet commun et distribuer 3 cartes à chacun."
+    },
+    {
+     "text": "Placer les marqueurs de score à 0 et désigner le premier joueur selon le livret."
+    }
+   ]
+  },
+  {
+   "id": "2CC57F4B-79A0-5D2D-805F-FC34570FF999",
+   "name": "The A.R.T. Project",
+   "rulesOverview": "## But du jeu\nJeu **coopératif** : retrouver les **œuvres d'art** volées par l'organisation de la Main blanche avant d'épuiser la pioche Mission.\n\n## Manche\n1. Chaque joueur pioche **2 cartes Mission**.\n2. Ensemble, décidez de **l'ordre** dans lequel vous jouerez ce tour. Vous pouvez **décrire** vos cartes mais pas les montrer.\n3. Chacun joue ses cartes : déplacer son agent, combattre les voleurs, rechercher des indices, récupérer et transporter les œuvres…\n\n## Fin de partie\n- **Victoire** : les **7 œuvres** sont retrouvées.\n- **Défaite** : la pioche Mission est épuisée, un agent meurt, ou **trois villes** sont perdues.\n\nSix cartes du monde (Japon pour débuter) modifient légèrement les règles.\n\n*Résumé établi d'après des critiques : le livret détaille les combats et déplacements.*",
+   "setupSteps": [
+    {
+     "text": "Choisir une carte du monde (le Japon pour débuter) et l'installer."
+    },
+    {
+     "text": "Placer les œuvres d'art et les voleurs selon la mise en place de la carte."
+    },
+    {
+     "text": "Donner à chaque joueur un agent et sa carte personnage."
+    },
+    {
+     "text": "Mélanger la pioche Mission."
+    }
+   ]
+  },
+  {
+   "id": "27C1D985-D281-5D9D-B3F1-E5C41D4F1F33",
+   "name": "Horrified (Universal Monsters)",
+   "rulesOverview": "## But du jeu\nJeu **coopératif** : sauver le village en **vainquant les monstres** (Dracula, la Créature, la Momie…), chacun à sa manière.\n\n## Tour de jeu\n1. **Actions du héros** (son nombre est sur sa carte) : se déplacer, guider un villageois, ramasser des objets, partager, **avancer** la tâche d'un monstre (en dépensant des objets), **vaincre** un monstre, utiliser sa capacité spéciale.\n2. **Phase des monstres** : pioche une carte Monstre : ajoute des objets sur le plateau, applique l'événement, puis les monstres indiqués se déplacent et attaquent.\n\n## Défaite\nSi le **niveau de terreur** atteint le maximum, ou si la pioche Monstre est vide.\n\n## Fin de partie\nVictoire quand tous les monstres de la partie sont vaincus.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau du village et choisir les monstres (2 pour débuter, par exemple Dracula et la Créature)."
+    },
+    {
+     "text": "Placer les fiches et figurines des monstres selon leur mise en place."
+    },
+    {
+     "text": "Chaque joueur choisit un héros, prend sa carte et une carte Avantage."
+    },
+    {
+     "text": "Mélanger les objets dans le sac et en piocher le nombre indiqué."
+    },
+    {
+     "text": "Mélanger les cartes Monstre et placer le marqueur de terreur à 0."
+    }
+   ]
+  },
+  {
+   "id": "129BF354-068A-59D7-A85A-80E9126B627E",
+   "name": "Pandemic",
+   "rulesOverview": "## But du jeu\nJeu **coopératif** : découvrir les **remèdes des 4 maladies** avant que le monde soit débordé.\n\n## Tour de jeu\n1. **4 actions** parmi : se déplacer (voiture, vol direct, vol charter, navette), construire une **station de recherche**, **traiter** une maladie, **partager** des connaissances, **découvrir un remède** (5 cartes d'une couleur dans une station).\n2. **Piocher 2 cartes Joueur**. Une carte **Épidémie** : augmente le taux d'infection, infecte une nouvelle ville (3 cubes), puis remet la défausse d'infection sur la pioche.\n3. **Infecter** des villes (selon le taux d'infection). Une ville à 3 cubes qui en reçoit un 4ᵉ provoque une **éclosion**.\n\n## Fin de partie\n- **Victoire** : les 4 remèdes sont découverts.\n- **Défaite** : 8 éclosions, plus assez de cubes d'une couleur, ou la pioche Joueur est vide.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau, une station de recherche à Atlanta et tous les pions à Atlanta."
+    },
+    {
+     "text": "Placer les marqueurs d'éclosion et de taux d'infection à leur départ."
+    },
+    {
+     "text": "Infecter 9 villes : 3 cubes sur les 3 premières, 2 sur les 3 suivantes, 1 sur les 3 dernières."
+    },
+    {
+     "text": "Distribuer un rôle et des cartes Joueur (4 cartes chacun à 2, 3 à 3, 2 à 4)."
+    },
+    {
+     "text": "Diviser la pioche Joueur en piles, y glisser les Épidémies (4 pour débuter) et les empiler."
+    }
+   ]
+  },
+  {
+   "id": "1ED957AA-4BF8-5892-858D-7FC5FBC146EA",
+   "name": "Sub Terra",
+   "rulesOverview": "## But du jeu\nJeu **coopératif** : votre équipe de spéléologues est piégée sous terre. **Trouver la sortie** et s'échapper avant la fin du temps.\n\n## Tour de jeu\n1. **2 actions** par joueur : explorer (révéler une tuile), se déplacer, se reposer, soigner, creuser, nager, sauter… Tu peux te **surmener** (1 dégât) pour une action de plus.\n2. **Danger** : on vérifie les risques de la tuile où tu es (éboulement, inondation, gaz).\n3. **Pioche Danger** : on tire une ou plusieurs cartes qui déclenchent des dangers ou font avancer les **horreurs**.\n\n## Fin de partie\n- **Victoire** si au moins la moitié de l'équipe (selon le livret) sort par la tuile Sortie.\n- **Défaite** quand la pioche du temps est épuisée et que tout le monde n'est pas sorti.",
+   "setupSteps": [
+    {
+     "text": "Placer la tuile de départ au centre et les spéléologues dessus."
+    },
+    {
+     "text": "Préparer la pioche des tuiles : y glisser la tuile Sortie dans la partie basse selon le livret."
+    },
+    {
+     "text": "Mélanger la pioche Danger selon le niveau de difficulté."
+    },
+    {
+     "text": "Chaque joueur choisit un personnage (capacité spéciale) et ses points de vie."
+    },
+    {
+     "text": "Placer les horreurs à côté."
+    }
+   ]
+  },
+  {
+   "id": "FD5634A1-FBC8-5C65-A287-3238E8D73AD3",
+   "name": "Sub Terra II",
+   "rulesOverview": "## But du jeu\nJeu **coopératif** : explorer le temple sous un volcan pour voler un **artefact légendaire**, puis **ressortir** par où vous êtes venus.\n\n## Déroulement\n1. Trouvez les **3 clés** qui ouvrent la chambre de l'artefact.\n2. Atteignez le sanctuaire, récupérez l'artefact et faites demi-tour.\n\n## Tour de jeu\n- **2 actions** par joueur (certaines en coûtent 2) : explorer, se déplacer, soigner, utiliser son pouvoir… Te surmener (1 dégât) donne une action en plus.\n- **Phase de danger** : lancez les **dés de danger**. La **lave** se propage en chaîne : toutes les tuiles reliées à la lave se retournent d'un coup.\n- Des **gardiens** vous poursuivent (au lieu des horreurs du premier jeu).\n\n## Fin de partie\nVictoire si l'artefact sort du temple avant la fin ; défaite si l'équipe est décimée ou que le temps s'écoule.",
+   "setupSteps": [
+    {
+     "text": "Placer la tuile d'entrée et les explorateurs dessus."
+    },
+    {
+     "text": "Préparer les tuiles du temple, des clés et du sanctuaire selon le livret."
+    },
+    {
+     "text": "Chaque joueur choisit un personnage et prend sa carte et ses points de vie."
+    },
+    {
+     "text": "Préparer les dés de danger, les gardiens et le compteur de temps."
+    }
+   ]
+  },
+  {
+   "id": "90212003-A034-5ECC-A46B-E87115E97ABF",
+   "name": "Atlantis Rising",
+   "rulesOverview": "## But du jeu\nJeu **coopératif** : **Atlantide** s'enfonce dans la mer. Construire la **porte cosmique** pour vous échapper avant d'être engloutis.\n\n## Manche\n1. **Malheurs** : chaque joueur pioche et résout une carte qui **inonde** des tuiles (quelques cartes « Mer calme » ne font rien).\n2. **Placement** : envoie tes Atlantes sur l'île ou le continent pour **récolter des ressources** (en lançant un dé ; plus il y a d'Atlantes sur une même case, plus c'est sûr).\n3. **Construire** : dépense les ressources pour bâtir les **éléments de la porte** (ils ouvrent de nouveaux emplacements) ou des barrières.\n4. **Colère des dieux** : l'équipe choisit ensemble des tuiles à inonder selon la piste de colère.\n\n## Fin de partie\n- **Victoire** : la porte est terminée.\n- **Défaite** : la cité (le sommet) est complètement inondée.",
+   "setupSteps": [
+    {
+     "text": "Placer les plateaux d'Atlantide et du continent ainsi que les emplacements de la porte."
+    },
+    {
+     "text": "Choisir la difficulté en composant la pioche Malheurs (nombre de cartes Mer calme et Inondation contrôlée)."
+    },
+    {
+     "text": "Donner à chaque joueur ses Atlantes et une carte de conseiller."
+    },
+    {
+     "text": "Préparer les ressources, les barrières et le dé."
+    },
+    {
+     "text": "Placer le marqueur de colère des dieux au départ."
+    }
+   ]
+  },
+  {
+   "id": "D5615DE7-B706-5F04-813C-7F3A56624696",
+   "name": "Paleo",
+   "rulesOverview": "## But du jeu\nJeu **coopératif** : survivre à l'âge de pierre et réaliser la **fresque** (le nombre de parties demandé par le scénario) avant de récolter **5 crânes**.\n\n## Phase de jour\n- Chaque joueur a sa propre **pioche** et regarde sa carte du dessus. Il choisit : **affronter** cette carte (ce qu'il voit) ou la **remettre** et passer à la suivante.\n- Les cartes demandent des compétences, des outils et de l'aide des autres pour surmonter les épreuves.\n- Les joueurs peuvent **s'entraider** sur la même carte.\n\n## Phase de nuit\n**Nourrissez** la tribu (1 nourriture par personne) ; sinon, prenez un crâne. Préparez les pioches de la journée suivante.\n\n## Fin de partie\n- **Victoire** : la fresque est terminée.\n- **Défaite** : 5 crânes.",
+   "setupSteps": [
+    {
+     "text": "Choisir un scénario (le 1 pour débuter) et préparer les cartes indiquées."
+    },
+    {
+     "text": "Construire la pioche de chaque joueur avec les modules du scénario."
+    },
+    {
+     "text": "Donner à chaque joueur un personnage de départ, sa nourriture et son matériel."
+    },
+    {
+     "text": "Placer la fresque et le plateau de crânes."
+    },
+    {
+     "text": "Mélanger les cartes Rêve et Idée selon le scénario."
+    }
+   ]
+  },
+  {
+   "id": "4BEE345F-0762-5B02-B0D3-7068FE039588",
+   "name": "Robinson Crusoé",
+   "rulesOverview": "## But du jeu\nJeu **coopératif** : survivre sur une **île maudite** et accomplir l'objectif du **scénario** avant la fin du temps.\n\n## Phases d'un tour\n1. **Événement** : pioche une carte Événement (menaces à régler).\n2. **Moral** : le premier joueur gagne ou perd de la détermination.\n3. **Production** : collecte les ressources du camp.\n4. **Actions** (le cœur du jeu) : placez vos **2 pions** chacun :\n   - **2 pions** sur une action = réussite sûre ;\n   - **1 pion** = lance les dés (succès, blessure, aventure).\n   Actions : construire, chercher des ressources, explorer, chasser, ranger le camp, se reposer…\n5. **Météo** : pluie, neige, tempêtes (il faut un toit et du bois).\n6. **Nuit** : manger et dormir à l'abri.\n\n## Fin de partie\nVictoire si l'objectif est atteint dans les délais ; défaite si un personnage meurt ou si le temps est écoulé.",
+   "setupSteps": [
+    {
+     "text": "Choisir un scénario (« Les naufragés » pour débuter) et préparer son plateau."
+    },
+    {
+     "text": "Placer la tuile île de départ et les cartes Événement indiquées."
+    },
+    {
+     "text": "Chaque joueur choisit un personnage et prend ses 2 pions."
+    },
+    {
+     "text": "Ajouter Vendredi et le chien si le nombre de joueurs le demande."
+    },
+    {
+     "text": "Préparer les ressources, les dés, les cartes Aventure et Mystère."
+    },
+    {
+     "text": "Placer les marqueurs de vie, de moral et de toit au départ."
+    }
+   ]
+  },
+  {
+   "id": "2D07075D-1F59-57C7-9FD7-4958505E6356",
+   "name": "Forgotten Waters",
+   "rulesOverview": "## But du jeu\nJeu **coopératif narratif** de pirates, avec une **application** qui lit l'histoire. Chaque scénario a son propre objectif.\n\n## Tour de jeu\n1. L'application annonce un **carrefour** ; chaque joueur, à tour de rôle, place son pion sur une **action** du plateau de lieu ou du navire.\n2. Les actions se résolvent dans l'ordre : l'application raconte, propose des choix et des **tests de compétence** (lancer de dé + compétence).\n3. Les réussites font avancer ta **constellation** de personnage (récompenses, nouvelles capacités).\n\nLe navire a une **coque**, de l'**équipage** et des provisions à surveiller.\n\n## Fin de partie\nQuand l'histoire se termine (victoire ou défaite) ; le nombre d'étoiles de réputation et l'histoire décident du dénouement.",
+   "setupSteps": [
+    {
+     "text": "Installer l'application et choisir un scénario."
+    },
+    {
+     "text": "Placer le plateau du navire et les jetons de suivi."
+    },
+    {
+     "text": "Chaque joueur choisit un personnage (fiche, carnet de personnage)."
+    },
+    {
+     "text": "Préparer les dés, les jetons et la carte de navigation."
+    },
+    {
+     "text": "Lancer l'application et suivre le prologue."
+    }
+   ]
+  },
+  {
+   "id": "8BC8A628-F0D8-5148-98F4-A108F1BF1EE1",
+   "name": "Agricola – La Big Box",
+   "rulesOverview": "## But du jeu\nDévelopper la **ferme** la plus prospère en **14 manches** : champs, pâturages, animaux, maison agrandie et famille nombreuse.\n\n## Manche\n1. Une nouvelle **action** apparaît sur le plateau.\n2. À tour de rôle, place un **membre de ta famille** sur une case libre : prendre des ressources (bois, argile, roseau, pierre, nourriture), labourer, semer, construire des clôtures, des pièces, agrandir ta famille, jouer des **aménagements** et des **savoir-faire**…\n3. Les ressources s'accumulent sur les cases non prises.\n\n## Récoltes (après les manches 4, 7, 9, 11, 13, 14)\n- **Champs** : récolte les céréales et légumes.\n- **Nourrir** : 2 nourritures par personne (1 pour un nouveau-né) ; sinon, carte **mendicité** (−3).\n- **Reproduction** des animaux (au moins 2 d'une espèce).\n\n## Fin de partie\nAprès la 14ᵉ manche : points pour chaque catégorie de la ferme, pénalités pour les cases inutilisées et la mendicité.",
+   "setupSteps": [
+    {
+     "text": "Installer les plateaux d'actions selon le nombre de joueurs."
+    },
+    {
+     "text": "Mélanger les cartes Manche par étape et les placer face cachée."
+    },
+    {
+     "text": "Donner à chaque joueur son plateau ferme (2 pièces en bois), 2 membres de famille et la nourriture de départ."
+    },
+    {
+     "text": "Distribuer 7 aménagements mineurs et 7 savoir-faire à chaque joueur (ou jouer sans pour la version famille)."
+    },
+    {
+     "text": "Placer les aménagements majeurs et les ressources en réserve ; le premier joueur prend le jeton."
+    }
+   ]
+  },
+  {
+   "id": "51D290B0-599F-564F-B442-8933EF5AF003",
+   "name": "Caper Europe",
+   "rulesOverview": "## But du jeu\nOrganiser les meilleurs **casses** dans 3 villes d'Europe pendant **6 manches**.\n\n## Manches\nLes manches alternent :\n- **Manches Voleurs** (1, 3, 5) : place un **voleur** dans une ville de ton côté (3 maximum par ville). Beaucoup rapportent des **pièces** ou déclenchent un effet.\n- **Manches Équipement** (2, 4, 6) : place un **équipement** sur un de tes voleurs (3 maximum par voleur), en payant son coût ; ou défausse-le pour 1 pièce.\n\n## Tour de jeu\nJoue **une carte** de ta main, puis **passe le reste** à l'adversaire. La dernière carte de chaque manche est défaussée.\n\n## Lieux\nChaque ville a un **curseur** de casse : celui qui le tire de son côté remporte la ville et ses points.\n\n## Fin de partie\nAprès la 6ᵉ manche, on compte : **villes**, **voleurs**, **équipements** et **objets volés** (par séries). Le plus haut score gagne.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau entre les joueurs et tirer 3 villes au hasard."
+    },
+    {
+     "text": "Placer les curseurs de casse au milieu de chaque ville."
+    },
+    {
+     "text": "Mélanger séparément les cartes Voleur et Équipement."
+    },
+    {
+     "text": "Donner à chaque joueur ses pièces de départ (voir le livret)."
+    },
+    {
+     "text": "Placer le marqueur de manche sur la manche 1 : il indique le premier joueur et le nombre de cartes à piocher."
+    }
+   ]
+  },
+  {
+   "id": "9338126F-7CE5-503F-9025-FA6BF4AE1439",
+   "name": "Carcassonne",
+   "rulesOverview": "## But du jeu\nMarquer le plus de points en construisant le paysage autour de **Carcassonne** et en y plaçant ses partisans (meeples).\n\n## Tour de jeu\n1. **Pioche une tuile** et pose-la en prolongeant les tuiles déjà posées (routes, villes et prés doivent correspondre).\n2. **Option** : pose un de tes partisans sur cette tuile, sur un élément **qui n'est pas déjà occupé** : voleur (route), chevalier (ville), moine (abbaye) ou paysan (pré).\n3. Si un élément est **terminé**, il marque tout de suite et ses partisans reviennent en réserve.\n\n## Points pendant la partie\n- **Route** : 1 par tuile. **Ville** : 2 par tuile et par blason. **Abbaye** entourée : 9.\n- En cas d'égalité de partisans, tous les joueurs à égalité marquent.\n\n## Fin de partie\nQuand la pioche est vide. Les éléments incomplets marquent moins (ville : 1 par tuile et blason), et les **paysans** marquent 3 par ville terminée touchant leur pré.",
+   "setupSteps": [
+    {
+     "text": "Placer la tuile de départ (dos différent) au centre de la table."
+    },
+    {
+     "text": "Mélanger les autres tuiles et former plusieurs piles face cachée."
+    },
+    {
+     "text": "Donner à chaque joueur 7 partisans de sa couleur (1 sert de marqueur de score)."
+    },
+    {
+     "text": "Placer la piste de score à côté et les marqueurs à 0."
+    },
+    {
+     "text": "Le plus jeune commence."
+    }
+   ]
+  },
+  {
+   "id": "0C44FA52-C359-5B05-A5EC-E0154A7BBBC4",
+   "name": "Tacta",
+   "rulesOverview": "## But du jeu\nAvoir le **plus de points de sa couleur visibles** à la fin de la partie.\n\n## Tour de jeu\n1. Pose une carte de ta main en faisant **correspondre exactement une forme** de ta carte avec une forme d'une carte déjà posée (les contours doivent se superposer ; le remplissage ou les points ne comptent pas).\n2. Tu peux tourner ou retourner ta carte avant de la poser ; une fois posée, elle ne bouge plus.\n3. Recouvre les points des adversaires et **protège les tiens**.\n\n## Fin de partie\nQuand tout le monde a joué ses cartes : chacun compte les points de sa couleur encore visibles. Le plus grand total gagne.\n\n## Variantes\nLe livret propose plusieurs modes : espace limité, partie rapide, en équipe, jeu libre (tout le monde en même temps), sabotage.",
+   "setupSteps": [
+    {
+     "text": "Distribuer à chaque joueur toutes les cartes de sa couleur."
+    },
+    {
+     "text": "Chaque joueur mélange son paquet."
+    },
+    {
+     "text": "Poser une première carte au centre pour démarrer."
+    },
+    {
+     "text": "Désigner le premier joueur ; on joue dans le sens horaire."
+    }
+   ]
+  },
+  {
+   "id": "82F2AB92-4B97-52C7-B1C7-CECC77767F37",
+   "name": "Splendor Duel",
+   "rulesOverview": "## But du jeu\nRemplir **une des trois conditions de victoire** : **20 points de prestige**, **10 couronnes**, ou **10 points** sur des cartes d'une **même couleur**.\n\n## Tour de jeu\n**Actions optionnelles** (avant l'action obligatoire) :\n- Utiliser un **privilège** pour prendre 1 jeton (non or) sur le plateau.\n- **Remplir le plateau** avec le sac (l'adversaire prend alors un privilège).\n\n**Une action obligatoire** :\n- Prendre **jusqu'à 3 jetons** alignés et adjacents (en ligne, colonne ou diagonale), sans or.\n- Prendre **1 or** pour **réserver** une carte (3 réservées au maximum).\n- **Acheter** une carte de la pyramide ou réservée : ses bonus réduisent tes achats suivants ; certaines ont un pouvoir.\n\nPrendre 3 jetons identiques ou 2 perles donne un privilège à l'adversaire. Les **nobles** s'obtiennent à 3 et 6 couronnes.\n\n## Fin de partie\nDès qu'une condition de victoire est atteinte. Max **10 jetons** en fin de tour.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau de jetons au centre et remplir le sac avec tous les jetons."
+    },
+    {
+     "text": "Remplir le plateau en spirale depuis le centre avec les jetons du sac."
+    },
+    {
+     "text": "Mélanger les cartes par niveau et former la pyramide (5, 4 et 3 cartes)."
+    },
+    {
+     "text": "Placer les 4 nobles et les privilèges à côté."
+    },
+    {
+     "text": "Le second joueur reçoit 1 privilège ; le premier joueur commence."
+    }
+   ]
+  },
+  {
+   "id": "C45448A6-F836-5D2F-9CEB-7D467698C2E3",
+   "name": "Jaipur",
+   "rulesOverview": "## But du jeu\nGagner **2 manches** en étant le marchand le plus riche (le plus de roupies) de chaque manche.\n\n## Tour de jeu : une action\n- **Prendre** : 1 marchandise du marché, **ou** échanger plusieurs cartes du marché contre autant de cartes (marchandises et/ou chameaux), **ou** prendre **tous les chameaux**.\n- **Vendre** : des cartes d'**une seule sorte** de marchandise, et prendre les jetons de cette marchandise (les premiers valent le plus). Diamants, or et argent : au moins 2 cartes.\n- Vendre 3, 4 ou 5 cartes d'un coup donne un **jeton bonus**.\n\nMaximum **7 cartes** en main (les chameaux ne comptent pas).\n\n## Fin de manche\nQuand **3 piles de jetons** sont vides ou que la pioche est épuisée. Le joueur avec le plus de chameaux gagne le jeton **chameau** (5 roupies). Le plus riche gagne un **sceau d'excellence**.",
+   "setupSteps": [
+    {
+     "text": "Placer 3 chameaux face visible au marché."
+    },
+    {
+     "text": "Mélanger le reste des cartes, en distribuer 5 à chaque joueur et compléter le marché à 5 cartes."
+    },
+    {
+     "text": "Chaque joueur pose ses chameaux face visible devant lui (son troupeau)."
+    },
+    {
+     "text": "Trier les jetons marchandise par sorte, en piles décroissantes ; mélanger les jetons bonus par valeur."
+    },
+    {
+     "text": "Placer le jeton chameau et les sceaux d'excellence à côté."
+    }
+   ]
+  },
+  {
+   "id": "BA248F58-BFDF-57BA-8E8D-66A3539C8DBD",
+   "name": "Patchwork",
+   "rulesOverview": "## But du jeu\nCoudre la plus belle courtepointe : avoir **le plus de boutons**, sans trous dans son plateau de 9 × 9.\n\n## Tour de jeu\nLe joueur **le plus en arrière** sur la piste du temps joue (en cas d'égalité, celui du dessus) :\n- **Acheter une pièce** parmi les **3 devant le pion neutre** : paie son coût en boutons, avance le pion neutre à cet endroit, place la pièce sur ton plateau et avance ton pion temps de sa durée.\n- **Ou avancer** jusqu'à la case devant l'adversaire et **gagner 1 bouton par case** parcourue.\n\n## Sur la piste\n- Passer un **bouton** : gagne autant de boutons que tes pièces en montrent.\n- Passer un **carré de cuir** : place-le sur ton plateau.\n- Le premier à remplir un carré **7 × 7** gagne la tuile bonus (+7).\n\n## Fin de partie\nQuand les deux pions atteignent la fin. Score : **boutons − 2 par case vide**.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau du temps au centre et les pions des joueurs au départ."
+    },
+    {
+     "text": "Donner à chaque joueur un plateau de courtepointe et 5 boutons."
+    },
+    {
+     "text": "Disposer toutes les pièces en cercle autour du plateau."
+    },
+    {
+     "text": "Placer le pion neutre après la plus petite pièce (2 × 1)."
+    },
+    {
+     "text": "Placer les 5 carrés de cuir sur la piste et la tuile 7 × 7 à côté."
+    }
+   ]
+  },
+  {
+   "id": "2A47A0D0-82D1-527A-A700-1AAE128A43EC",
+   "name": "7 Wonders Duel",
+   "rulesOverview": "## But du jeu\nGagner par **suprématie militaire**, **suprématie scientifique** ou, sinon, aux **points** à la fin de l'âge III.\n\n## Tour de jeu\nPrends une carte **accessible** (non recouverte) de la structure et :\n- **construis-la** en payant son coût (ressources produites, sinon pièces au commerce) ;\n- **défausse-la** pour gagner 2 pièces + 1 par carte jaune ;\n- ou **construis une Merveille** en glissant la carte dessous.\n\n## Victoires immédiates\n- **Militaire** : le pion conflit atteint la capitale adverse.\n- **Scientifique** : réunir **6 symboles différents** (une paire identique donne un jeton Progrès).\n\n## Fin de partie\nAprès l'âge III, on compte : cartes, Merveilles, jetons Progrès, pièces (1 point par 3) et position militaire. Seules **7 Merveilles** au total peuvent être construites.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau militaire avec le pion conflit au centre et les jetons militaires."
+    },
+    {
+     "text": "Tirer 5 jetons Progrès au hasard et les placer sur le plateau."
+    },
+    {
+     "text": "Choisir les Merveilles par draft : 4 révélées, A en prend 1, B en prend 2, A la dernière ; recommencer avec 4 autres."
+    },
+    {
+     "text": "Donner 7 pièces à chaque joueur."
+    },
+    {
+     "text": "Préparer l'âge I : retirer 3 cartes au hasard et former la structure indiquée."
+    }
+   ]
+  },
+  {
+   "id": "D588CC61-4E34-5917-B6D3-FC89DF62513D",
+   "name": "Bang! Duel",
+   "rulesOverview": "## But du jeu\n**Éliminer tous les personnages** adverses : les **hors-la-loi** contre les **shérifs**.\n\n## Principe\nChaque joueur a 2 personnages en jeu : un **actif** devant, un **arrière-garde** derrière, et une **réserve** de remplaçants. Chaque camp a son propre paquet (shérifs : plus de pioche ; hors-la-loi : plus de coups tordus).\n\n## Tour de jeu\n1. **Pioche 2 cartes**.\n2. **Joue des cartes** : attaques (**BANG!**, une seule par tour), actions, équipements (sur ton actif ou ton arrière-garde). Tu peux aussi **échanger** ton actif et ton arrière-garde.\n3. **Défausse** si tu as trop de cartes.\n\n## Éliminations\nUn personnage à 0 point de vie quitte le jeu avec ses équipements ; son joueur pioche 2 cartes et le remplace par le prochain de sa réserve.\n\n## Fin de partie\nLe joueur qui n'a plus de personnage perd.",
+   "setupSteps": [
+    {
+     "text": "Chaque joueur prend son camp (shérifs ou hors-la-loi) avec ses personnages et son paquet."
+    },
+    {
+     "text": "Mélanger ses personnages : en placer 2 en jeu (actif devant, arrière-garde derrière) et le reste en réserve."
+    },
+    {
+     "text": "Placer les points de vie de chaque personnage en jeu."
+    },
+    {
+     "text": "Mélanger son paquet et piocher sa main de départ (voir le livret)."
+    },
+    {
+     "text": "Déterminer le premier joueur comme indiqué dans le livret."
+    }
+   ]
+  },
+  {
+   "id": "E072B9B6-FD1A-50C6-853F-A2CBF25A003E",
+   "name": "Toy Battle",
+   "rulesOverview": "## But du jeu\nAtteindre le **QG adverse**, ou réunir le **nombre de médailles** indiqué par le plateau.\n\n## Tour de jeu : une action\n- **Piocher 2 jouets** de ta réserve dans ton présentoir.\n- **Ou poser un jouet** et appliquer son effet. Tu peux le poser sur :\n  - une base vide ou une base à toi ;\n  - une base adverse occupée par un jouet **plus faible** ;\n  - le QG adverse.\n\nChaque jouet posé doit être **relié à ton QG** par des bases que tu contrôles (seul le jouet du dessus contrôle une base).\n\n## Médailles\nContrôle **toutes les bases autour d'une zone** pour prendre ses médailles (elles restent acquises).\n\n## Pouvoirs\nChaque type de jouet a un effet : rejouer, repiocher, ignorer la connexion, recouvrir n'importe quel jouet…\n\n## Fin de partie\nQG adverse atteint, médailles réunies, ou un joueur ne peut plus jouer (le plus de médailles gagne).",
+   "setupSteps": [
+    {
+     "text": "Choisir un plateau (la Plaine des châteaux pour débuter) et l'installer entre les joueurs."
+    },
+    {
+     "text": "Placer les médailles sur les zones indiquées."
+    },
+    {
+     "text": "Chaque joueur prend ses 24 jouets, les mélange et en écarte 4 sans les regarder."
+    },
+    {
+     "text": "Chaque joueur pioche sa main de départ dans son présentoir (voir le livret)."
+    },
+    {
+     "text": "Ignorer les effets des bases spéciales pour les premières parties."
+    }
+   ]
+  },
+  {
+   "id": "0F769BEC-EED9-532A-ABB0-CA8A0E1A3759",
+   "name": "Sky Team",
+   "rulesOverview": "## But du jeu\nJeu **coopératif** : le **pilote** et le **copilote** doivent **atterrir** leur avion sans parler de leurs dés.\n\n## Manche\n1. **Briefing** : discutez librement de la stratégie.\n2. **Lancez vos 4 dés** derrière votre écran : **plus aucune parole** sur les dés.\n3. À tour de rôle, posez un dé sur une case du tableau de bord :\n   - **Axe** (inclinaison) : les deux dés se comparent ;\n   - **Moteurs** : la somme règle la vitesse et fait **avancer l'avion** ;\n   - **Volets, train d'atterrissage, freins**, radio (dégager les avions), café (modifier un dé).\n4. L'avion avance vers l'aéroport.\n\n## Fin de partie\n**Victoire** si, au dernier tour : la piste est libre d'avions, le train et les volets sont sortis, l'avion est à l'horizontale et la vitesse est inférieure aux freins.\n**Défaite** si l'avion se crashe (inclinaison) ou arrive trop vite ou trop tôt.",
+   "setupSteps": [
+    {
+     "text": "Choisir l'aéroport (Montréal YUL pour débuter) et placer la piste d'approche sur le plateau."
+    },
+    {
+     "text": "Placer les jetons Avion sur la piste d'approche selon la tuile aéroport."
+    },
+    {
+     "text": "Mettre l'avion de profil à 0° et les marqueurs à leur position de départ."
+    },
+    {
+     "text": "Chaque joueur prend ses 4 dés et son écran (pilote : bleu ; copilote : orange)."
+    },
+    {
+     "text": "Placer les jetons Café et Reroll prévus par l'aéroport."
+    }
+   ]
+  },
+  {
+   "id": "89D3A101-96FD-5D4C-ADDF-040138A12843",
+   "name": "Mr. Jack",
+   "rulesOverview": "## But du jeu\n**L'enquêteur** doit démasquer Jack ; **Jack** doit s'enfuir ou tenir **8 tours** sans être arrêté.\n\n## Tour de jeu\nChaque tour, 4 personnages sont révélés : l'enquêteur en joue 1, Jack 2, l'enquêteur le dernier (l'inverse au tour suivant). On peut **déplacer** chaque personnage (1 à 3 cases) et utiliser **son pouvoir**.\n\n## Appel à témoin\nÀ la fin du tour, Jack annonce si son personnage est **visible** (à côté d'un réverbère allumé ou d'un autre personnage) ou **invisible**. L'enquêteur innocente les suspects concernés.\n\n## Fin de partie\n- L'enquêteur gagne en **accusant** le bon personnage (s'il accuse le mauvais, Jack gagne).\n- Jack gagne s'il **s'échappe** par une sortie en étant invisible, ou si 8 tours passent.",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau de Whitechapel entre les joueurs."
+    },
+    {
+     "text": "Installer les réverbères, les plaques d'égout et les cordons de police selon le schéma."
+    },
+    {
+     "text": "Placer les 8 personnages sur leur case de départ."
+    },
+    {
+     "text": "Choisir qui joue Jack : il pioche secrètement une carte Alibi qui révèle son identité."
+    },
+    {
+     "text": "Mélanger les cartes Personnage et préparer le jeton de tour."
+    }
+   ]
+  },
+  {
+   "id": "07A04B1B-795D-54A3-97EC-1F13AEE4C92D",
+   "name": "Everdell Duo",
+   "rulesOverview": "## But du jeu\nBâtir la plus belle **cité de la vallée** au fil des saisons (en compétitif), ou atteindre ensemble le score visé (en coopératif).\n\n## Tour de jeu : une action\n- **Placer un ouvrier** (3 chacun, jamais plus) sur un emplacement pour gagner des ressources.\n- **Jouer une carte** (construction ou créature) du **Pré** commun, adjacente au **soleil** ou à la **lune**, ou de ta main, en payant son coût.\n\n## Saisons\n- Le soleil et la lune avancent sur le Pré ; quand ils arrivent au bout, la saison se termine et les ouvriers reviennent.\n- Le premier joueur change à chaque saison.\n\n## Modes\nCompétitif, **coopératif** (avec un partage d'une ressource ou carte par tour) et **campagne** de 15 chapitres, jouable seul ou à deux.\n\n## Fin de partie\nAprès la dernière saison : points des cartes, jetons et bonus. Le plus haut score gagne (ou atteignez la cible en coopératif).",
+   "setupSteps": [
+    {
+     "text": "Placer le plateau au centre et remplir le Pré de cartes face visible."
+    },
+    {
+     "text": "Placer les jetons soleil et lune à leur position de départ."
+    },
+    {
+     "text": "Donner à chaque joueur ses 3 ouvriers et sa main de départ."
+    },
+    {
+     "text": "Placer les ressources en réserve."
+    },
+    {
+     "text": "Placer la tuile Saison : le joueur indiqué commence."
+    }
+   ]
+  },
+  {
+   "id": "CE3D8058-423B-58EE-865E-720499E5FD8E",
+   "name": "Escape Room – Le Jeu (avec le Timer)",
+   "rulesOverview": "## But du jeu\nJeu **coopératif** : sortir de chaque salle en **moins de 60 minutes** en résolvant les énigmes.\n\n## Déroulement\n1. Lancez le **Chrono Décodeur** : il compte les 60 minutes et diffuse l'ambiance.\n2. Ouvrez l'enveloppe de la **première partie** du scénario et fouillez les cartes ensemble.\n3. Chaque énigme donne un **code** : trouvez les **4 clés** correspondantes et insérez-les dans le décodeur pour vérifier.\n4. Code juste : passez à la partie suivante. Code faux : le décodeur vous le signale, continuez à chercher.\n\n## Indices\nLes **cartes Indice** aident en cas de blocage ; chaque indice utilisé coûte du temps ou des points selon la règle du scénario.\n\n## Fin de partie\nVous gagnez si le dernier code est trouvé avant la fin du temps. Le livret donne un score selon le temps restant et les indices utilisés.",
+   "setupSteps": [
+    {
+     "text": "Choisir un scénario et sortir ses enveloppes, sans les ouvrir."
+    },
+    {
+     "text": "Installer le Chrono Décodeur avec des piles chargées et préparer les clés."
+    },
+    {
+     "text": "Placer les cartes Indice du scénario face cachée à portée de main."
+    },
+    {
+     "text": "Prévoir papier et crayon."
+    },
+    {
+     "text": "Démarrer le chrono et ouvrir la première enveloppe."
+    }
+   ]
+  },
+  {
+   "id": "A096B8FE-81C1-5EF8-9C3B-65B51805807B",
+   "name": "Escape Room – Le Magicien",
+   "rulesOverview": "## Extension\nCe scénario se joue **avec le Chrono Décodeur de la boîte de base** Escape Room – Le Jeu.\n\n## But du jeu\nRésoudre les énigmes de le spectacle du magicien et vous échapper en **moins de 60 minutes**.\n\n## Déroulement\n1. Lancez le **Chrono Décodeur** et ouvrez l'enveloppe de la première partie.\n2. Chaque énigme donne un **code** : insérez les **4 clés** correspondantes dans le décodeur pour vérifier.\n3. Code juste : ouvrez la partie suivante. Code faux : continuez à chercher.\n4. Utilisez les **cartes Indice** en cas de blocage.\n\n## Fin de partie\nVous gagnez si le dernier code est trouvé avant la fin du temps ; le score dépend du temps restant et des indices utilisés.",
+   "setupSteps": [
+    {
+     "text": "Sortir le Chrono Décodeur et les clés de la boîte de base."
+    },
+    {
+     "text": "Sortir les enveloppes du scénario dans l'ordre, sans les ouvrir."
+    },
+    {
+     "text": "Placer les cartes Indice face cachée à portée de main."
+    },
+    {
+     "text": "Prévoir papier et crayon."
+    },
+    {
+     "text": "Démarrer le chrono et ouvrir la première enveloppe."
+    }
+   ]
+  },
+  {
+   "id": "4A9B6892-4231-5F96-B646-754AAE048C15",
+   "name": "Escape Room – Le Casse",
+   "rulesOverview": "## Extension\nCe scénario se joue **avec le Chrono Décodeur de la boîte de base** Escape Room – Le Jeu.\n\n## But du jeu\nRésoudre les énigmes de le casse et vous échapper en **moins de 60 minutes**.\n\n## Déroulement\n1. Lancez le **Chrono Décodeur** et ouvrez l'enveloppe de la première partie.\n2. Chaque énigme donne un **code** : insérez les **4 clés** correspondantes dans le décodeur pour vérifier.\n3. Code juste : ouvrez la partie suivante. Code faux : continuez à chercher.\n4. Utilisez les **cartes Indice** en cas de blocage.\n\n## Fin de partie\nVous gagnez si le dernier code est trouvé avant la fin du temps ; le score dépend du temps restant et des indices utilisés.",
+   "setupSteps": [
+    {
+     "text": "Sortir le Chrono Décodeur et les clés de la boîte de base."
+    },
+    {
+     "text": "Sortir les enveloppes du scénario dans l'ordre, sans les ouvrir."
+    },
+    {
+     "text": "Placer les cartes Indice face cachée à portée de main."
+    },
+    {
+     "text": "Prévoir papier et crayon."
+    },
+    {
+     "text": "Démarrer le chrono et ouvrir la première enveloppe."
+    }
+   ]
+  },
+  {
+   "id": "ED028415-8373-5733-A8F8-80514C62EC5D",
+   "name": "Escape Room – Station Spatiale",
+   "rulesOverview": "## Extension\nCe scénario se joue **avec le Chrono Décodeur de la boîte de base** Escape Room – Le Jeu.\n\n## But du jeu\nRésoudre les énigmes de la station spatiale et vous échapper en **moins de 60 minutes**.\n\n## Déroulement\n1. Lancez le **Chrono Décodeur** et ouvrez l'enveloppe de la première partie.\n2. Chaque énigme donne un **code** : insérez les **4 clés** correspondantes dans le décodeur pour vérifier.\n3. Code juste : ouvrez la partie suivante. Code faux : continuez à chercher.\n4. Utilisez les **cartes Indice** en cas de blocage.\n\n## Fin de partie\nVous gagnez si le dernier code est trouvé avant la fin du temps ; le score dépend du temps restant et des indices utilisés.",
+   "setupSteps": [
+    {
+     "text": "Sortir le Chrono Décodeur et les clés de la boîte de base."
+    },
+    {
+     "text": "Sortir les enveloppes du scénario dans l'ordre, sans les ouvrir."
+    },
+    {
+     "text": "Placer les cartes Indice face cachée à portée de main."
+    },
+    {
+     "text": "Prévoir papier et crayon."
+    },
+    {
+     "text": "Démarrer le chrono et ouvrir la première enveloppe."
+    }
+   ]
+  }
+ ]
+}

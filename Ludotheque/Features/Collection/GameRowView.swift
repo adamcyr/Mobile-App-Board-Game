@@ -1,6 +1,7 @@
 import SwiftUI
 
 /// One game in the collection list: cover, name and key characteristics.
+/// Used by the list layout (the grid uses `GameCardView`).
 struct GameRowView: View {
     let game: BoardGame
 
@@ -8,9 +9,12 @@ struct GameRowView: View {
 
     var body: some View {
         HStack(spacing: 12) {
-            CoverImageView(imageData: game.coverImageData)
+            Color.clear
                 .frame(width: coverSize, height: coverSize)
-                .clipShape(RoundedRectangle(cornerRadius: 10))
+                .overlay {
+                    GameCoverView(game: game, showsTitle: false)
+                }
+                .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
 
             VStack(alignment: .leading, spacing: 4) {
                 HStack(alignment: .firstTextBaseline, spacing: 6) {
@@ -36,7 +40,7 @@ struct GameRowView: View {
         }
         .padding(.vertical, 4)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(accessibilityText)
+        .accessibilityLabel(game.accessibilitySummary)
     }
 
     private var summary: String {
@@ -49,20 +53,6 @@ struct GameRowView: View {
 
     private var statusText: String {
         GameFormatter.status(game.status, loanedTo: game.loanedTo)
-    }
-
-    private var accessibilityText: String {
-        var parts = [game.name]
-        if game.isFavorite {
-            parts.append("Favori")
-        }
-        parts.append(GameFormatter.playerCountAccessibility(min: game.minPlayers, max: game.maxPlayers))
-        parts.append(GameFormatter.playTimeAccessibility(min: game.minPlayTime, max: game.maxPlayTime))
-        parts.append("Complexité : \(game.complexity.label)")
-        if game.status != .owned {
-            parts.append(statusText)
-        }
-        return parts.joined(separator: ", ")
     }
 }
 

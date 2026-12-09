@@ -1,0 +1,2347 @@
+{
+  "formatVersion": 1,
+  "exportedAt": "2026-12-09T12:00:00Z",
+  "games": [
+    {
+      "id": "89E17164-324F-5928-8F5E-7DC5DF9B1660",
+      "name": "Quoi?",
+      "notes": "Caractéristiques à compléter : je n'ai pas trouvé ce jeu en ligne.",
+      "status": "owned"
+    },
+    {
+      "id": "089795C6-3978-5620-BABB-19C493570CDD",
+      "name": "Just One",
+      "minPlayers": 3,
+      "maxPlayers": 7,
+      "minPlayTime": 20,
+      "maxPlayTime": 20,
+      "minAge": 8,
+      "complexity": 1,
+      "publisher": "Repos Production",
+      "year": 2018,
+      "playStyles": [
+        "cooperative"
+      ],
+      "mechanics": [
+        "Mots",
+        "Association d'idées"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "8E75EB6A-58A2-5819-88C2-44C6C52E4BEB",
+      "name": "2 Pommes 3 Pains",
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "minPlayTime": 15,
+      "maxPlayTime": 20,
+      "minAge": 8,
+      "complexity": 1,
+      "publisher": "Prétexte",
+      "playStyles": [
+        "competitive"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "B02120E3-99B1-58EA-A542-B28B583A55BB",
+      "name": "Flip 7",
+      "minPlayers": 3,
+      "maxPlayers": 18,
+      "minPlayTime": 20,
+      "maxPlayTime": 20,
+      "minAge": 8,
+      "complexity": 1,
+      "publisher": "The Op",
+      "year": 2024,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Stop ou encore"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "47074289-DCB1-5BF8-BC97-B5BCEA2FD642",
+      "name": "Flip 7 With a Vengeance",
+      "minPlayers": 3,
+      "maxPlayers": 18,
+      "minPlayTime": 20,
+      "maxPlayTime": 20,
+      "minAge": 8,
+      "complexity": 1,
+      "publisher": "The Op",
+      "year": 2025,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Stop ou encore",
+        "Coups bas"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "EC37B5F9-01C4-5E5E-B4D5-F6AEEE8F047C",
+      "name": "Bandida",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 15,
+      "maxPlayTime": 15,
+      "minAge": 6,
+      "complexity": 1,
+      "publisher": "Helvetiq",
+      "playStyles": [
+        "cooperative",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement de cartes"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "C4D88E0C-C162-5468-9E6A-EA30688D4F04",
+      "name": "So Clover!",
+      "minPlayers": 3,
+      "maxPlayers": 6,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "minAge": 10,
+      "complexity": 1,
+      "publisher": "Repos Production",
+      "year": 2021,
+      "playStyles": [
+        "cooperative"
+      ],
+      "mechanics": [
+        "Mots",
+        "Association d'idées"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "BFD96C2F-1697-5AA4-90C1-E3CBE1AEDC0C",
+      "name": "Hitster",
+      "minPlayers": 2,
+      "maxPlayers": 10,
+      "minPlayTime": 30,
+      "maxPlayTime": 60,
+      "minAge": 16,
+      "complexity": 1,
+      "publisher": "Jumbo",
+      "year": 2022,
+      "playStyles": [
+        "competitive",
+        "teams"
+      ],
+      "mechanics": [
+        "Musique",
+        "Chronologie"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "654AF799-F4BD-5D83-A327-795DAB1E8EDA",
+      "name": "Hitster – Guilty Pleasures / Plaisirs coupables",
+      "minPlayers": 2,
+      "maxPlayers": 10,
+      "minPlayTime": 30,
+      "maxPlayTime": 60,
+      "minAge": 16,
+      "complexity": 1,
+      "publisher": "Jumbo",
+      "playStyles": [
+        "competitive",
+        "teams"
+      ],
+      "mechanics": [
+        "Musique",
+        "Chronologie"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "B636E9EE-4DCE-5730-A53A-9CEF4C832B46",
+      "name": "Hitster – Christmas / Noël",
+      "minPlayers": 2,
+      "maxPlayers": 10,
+      "minPlayTime": 30,
+      "maxPlayTime": 60,
+      "minAge": 16,
+      "complexity": 1,
+      "publisher": "Jumbo",
+      "playStyles": [
+        "competitive",
+        "teams"
+      ],
+      "mechanics": [
+        "Musique",
+        "Chronologie"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "7C5A167E-0178-5634-8FD8-6235F2575FF0",
+      "name": "Hitster – 100 % Franco",
+      "minPlayers": 2,
+      "maxPlayers": 10,
+      "minPlayTime": 30,
+      "maxPlayTime": 60,
+      "minAge": 16,
+      "complexity": 1,
+      "publisher": "Jumbo",
+      "playStyles": [
+        "competitive",
+        "teams"
+      ],
+      "mechanics": [
+        "Musique",
+        "Chronologie"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "47648729-C769-5DF1-BAF7-E6686238B54A",
+      "name": "$#!% Happens – Le monde est en feu",
+      "minPlayers": 2,
+      "maxPlayers": 10,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "minAge": 18,
+      "complexity": 1,
+      "publisher": "Goliath",
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Classement"
+      ],
+      "notes": "Édition Québec. Se joue seul ou combiné avec le jeu de base.",
+      "status": "owned"
+    },
+    {
+      "id": "AB19650A-BBFD-5C75-B601-3DFC5A014D6B",
+      "name": "L'Île des Mots Dits",
+      "minPlayers": 2,
+      "maxPlayers": 10,
+      "minPlayTime": 20,
+      "maxPlayTime": 30,
+      "minAge": 10,
+      "complexity": 1,
+      "publisher": "Matagot",
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Mots"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "91C6D4D4-FA59-5755-B39B-5D8CAF311002",
+      "name": "Magic Maze",
+      "minPlayers": 1,
+      "maxPlayers": 8,
+      "minPlayTime": 15,
+      "maxPlayTime": 15,
+      "minAge": 8,
+      "complexity": 2,
+      "publisher": "Sit Down!",
+      "year": 2017,
+      "playStyles": [
+        "cooperative",
+        "solo"
+      ],
+      "mechanics": [
+        "Temps réel",
+        "Communication limitée"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "5BCE1D2B-ABA9-5A15-929F-415AD7C02678",
+      "name": "Odin",
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "minPlayTime": 15,
+      "maxPlayTime": 20,
+      "minAge": 8,
+      "complexity": 1,
+      "publisher": "Helvetiq",
+      "year": 2023,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Combinaisons de cartes",
+        "Gestion de main"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "EFDBE635-342E-515C-9C95-496AAEB2C55A",
+      "name": "Présages",
+      "minPlayers": 4,
+      "maxPlayers": 6,
+      "minPlayTime": 25,
+      "maxPlayTime": 30,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Spiral Éditions",
+      "year": 2025,
+      "playStyles": [
+        "teams"
+      ],
+      "mechanics": [
+        "Plis"
+      ],
+      "notes": "Toujours en équipes (à 5 : 2 contre 3).",
+      "status": "owned"
+    },
+    {
+      "id": "4E85091B-88F1-5D56-8A5A-A8665B01CABB",
+      "name": "Symbiose",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 15,
+      "maxPlayTime": 30,
+      "minAge": 8,
+      "complexity": 1,
+      "publisher": "Subverti",
+      "year": 2025,
+      "playStyles": [
+        "competitive",
+        "teams"
+      ],
+      "mechanics": [
+        "Combinaisons de cartes"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "DB8D71E8-F06F-5857-805F-688DBAAEB1D4",
+      "name": "Coup",
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "minPlayTime": 15,
+      "maxPlayTime": 15,
+      "minAge": 13,
+      "complexity": 1,
+      "publisher": "Indie Boards & Cards",
+      "year": 2012,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Bluff",
+        "Élimination"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "6C9AB25E-355E-5F43-B202-F33451FD216D",
+      "name": "Taco vs Burrito",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 20,
+      "maxPlayTime": 20,
+      "minAge": 7,
+      "complexity": 1,
+      "publisher": "Taco vs Burrito",
+      "year": 2018,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Collection",
+        "Coups bas"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "E985467E-27AD-553A-933B-AB0664625E48",
+      "name": "Sea Salt & Paper",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 30,
+      "maxPlayTime": 45,
+      "minAge": 8,
+      "complexity": 1,
+      "publisher": "Bombyx",
+      "year": 2022,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Collection",
+        "Stop ou encore"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "30EC15A2-73BC-515C-BA62-E17A693D3961",
+      "name": "Pixies",
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "minAge": 8,
+      "complexity": 1,
+      "publisher": "Bombyx",
+      "year": 2023,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Draft",
+        "Placement de cartes"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "E9498E96-EAC0-5EC9-8A85-02A78E3D573D",
+      "name": "Courtisans",
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "minPlayTime": 20,
+      "maxPlayTime": 30,
+      "minAge": 10,
+      "complexity": 1,
+      "publisher": "Catch Up Games",
+      "year": 2023,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Majorités"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "D4645200-D066-54E5-8E56-5A238A94E606",
+      "name": "Point Galaxy",
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "minPlayTime": 15,
+      "maxPlayTime": 30,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Flatout Games / AEG",
+      "year": 2025,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Draft",
+        "Collection"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "0E915BB5-8098-5B82-9760-27452C3281A7",
+      "name": "Point City",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 20,
+      "maxPlayTime": 30,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Flatout Games / AEG",
+      "year": 2024,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Draft",
+        "Construction de moteur"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "CAB530EB-1590-58A7-BC11-4B949766354B",
+      "name": "Far Away",
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "minPlayTime": 20,
+      "maxPlayTime": 30,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Catch Up Games",
+      "year": 2023,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Placement de cartes",
+        "Collection"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "D964CEEA-A318-5436-A252-EA3C6BE07119",
+      "name": "Codenames Images",
+      "minPlayers": 2,
+      "maxPlayers": 8,
+      "minPlayTime": 15,
+      "maxPlayTime": 15,
+      "minAge": 10,
+      "complexity": 1,
+      "publisher": "Iello",
+      "year": 2016,
+      "playStyles": [
+        "teams"
+      ],
+      "mechanics": [
+        "Association d'idées",
+        "Déduction"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "58446A63-34A9-5ACA-BF13-4BB53EF9C85F",
+      "name": "Take Time",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 30,
+      "maxPlayTime": 45,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Libellud",
+      "year": 2025,
+      "playStyles": [
+        "cooperative"
+      ],
+      "mechanics": [
+        "Communication limitée"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "1792ED09-16C0-5843-B7A4-476890CE963C",
+      "name": "Le Chat et la Tour",
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "minPlayTime": 20,
+      "maxPlayTime": 20,
+      "minAge": 8,
+      "complexity": 1,
+      "publisher": "Unfriendly Games",
+      "playStyles": [
+        "cooperative",
+        "solo"
+      ],
+      "notes": "Coopératif, avec une variante compétitive.",
+      "status": "owned"
+    },
+    {
+      "id": "6AE5A99C-3E62-54A7-9C28-B2F0E7FDC56E",
+      "name": "Agent Avenue",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 10,
+      "maxPlayTime": 20,
+      "minAge": 8,
+      "complexity": 1,
+      "publisher": "Nerdlab Games",
+      "year": 2024,
+      "playStyles": [
+        "competitive",
+        "teams"
+      ],
+      "mechanics": [
+        "Bluff",
+        "Déduction"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "06EBED68-7A17-5ADE-A2C3-281AD2C79CEC",
+      "name": "Bomb Busters",
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "minAge": 12,
+      "complexity": 2,
+      "publisher": "Cocktail Games",
+      "year": 2024,
+      "playStyles": [
+        "cooperative"
+      ],
+      "mechanics": [
+        "Déduction",
+        "Communication limitée"
+      ],
+      "notes": "66 missions de difficulté croissante.",
+      "status": "owned"
+    },
+    {
+      "id": "8BB80927-79A7-5DB1-8588-3D51F60786C7",
+      "name": "Sleeping Gods",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 60,
+      "maxPlayTime": 120,
+      "minAge": 13,
+      "complexity": 3,
+      "publisher": "Red Raven Games",
+      "year": 2021,
+      "playStyles": [
+        "cooperative",
+        "solo"
+      ],
+      "mechanics": [
+        "Exploration",
+        "Narratif"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "2ACD65EA-CF3F-5A5E-B950-E29FC05B782C",
+      "name": "Dinosaur World",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 90,
+      "maxPlayTime": 90,
+      "minAge": 14,
+      "complexity": 4,
+      "publisher": "Pandasaurus / La Boîte de Jeu",
+      "year": 2021,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Placement d'ouvriers",
+        "Gestion de ressources"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "1897DE1D-914A-551A-A99D-D2CFCE595EFC",
+      "name": "The Fox Experiment",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 60,
+      "maxPlayTime": 90,
+      "minAge": 10,
+      "complexity": 3,
+      "publisher": "Pandasaurus Games",
+      "year": 2023,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement de dés"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "F6DC628D-25C5-5685-A8D5-8CE1F1B9D10B",
+      "name": "Earth",
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "minPlayTime": 45,
+      "maxPlayTime": 90,
+      "minAge": 14,
+      "complexity": 3,
+      "publisher": "Lucky Duck Games",
+      "year": 2023,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Construction de moteur",
+        "Placement de cartes"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "9433482D-026A-55A8-804D-3DC528CEDAFD",
+      "name": "Whistle Mountain",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 60,
+      "maxPlayTime": 90,
+      "minAge": 14,
+      "complexity": 3,
+      "publisher": "Bézier Games",
+      "year": 2023,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Placement d'ouvriers",
+        "Placement de tuiles"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "844A425E-34F6-523D-AC27-CFC894A89786",
+      "name": "À tire d'ailes",
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "minPlayTime": 40,
+      "maxPlayTime": 70,
+      "minAge": 10,
+      "complexity": 3,
+      "publisher": "Matagot / Stonemaier",
+      "year": 2019,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Construction de moteur",
+        "Collection"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "47C8D7BB-4292-59A7-B15F-DAAA20DFF7A6",
+      "name": "Wingspan Pocket",
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "minPlayTime": 25,
+      "maxPlayTime": 35,
+      "minAge": 8,
+      "complexity": 2,
+      "publisher": "Stonemaier Games",
+      "year": 2026,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Construction de moteur",
+        "Collection"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "64FFE849-C1AD-51A8-A706-8A71EEB4E384",
+      "name": "Wyrmspan",
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "minPlayTime": 90,
+      "maxPlayTime": 90,
+      "minAge": 14,
+      "complexity": 3,
+      "publisher": "Matagot / Stonemaier",
+      "year": 2024,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Construction de moteur"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "29CCDBCB-F3B4-5281-8102-DD45D21F9F1C",
+      "name": "Viticulture – Édition Essentielle",
+      "minPlayers": 1,
+      "maxPlayers": 6,
+      "minPlayTime": 45,
+      "maxPlayTime": 90,
+      "minAge": 14,
+      "complexity": 3,
+      "publisher": "Matagot / Stonemaier",
+      "year": 2015,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement d'ouvriers"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "3CB7C166-523D-5597-B591-AC98F3A12941",
+      "name": "Honeypot",
+      "minPlayers": 1,
+      "maxPlayers": 6,
+      "minPlayTime": 15,
+      "maxPlayTime": 30,
+      "minAge": 10,
+      "complexity": 1,
+      "publisher": "Flatout Games / AEG",
+      "year": 2026,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Je coupe, tu choisis",
+        "Collection"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "8EF84480-003B-541A-BEA9-E1433E964E7B",
+      "name": "Forage",
+      "minPlayers": 1,
+      "maxPlayers": 6,
+      "minPlayTime": 15,
+      "maxPlayTime": 30,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Flatout Games / AEG",
+      "year": 2026,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Flip & write"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "6BAEC817-0CBF-54A6-885C-C3EAA5F3FDA7",
+      "name": "Deep Dive",
+      "minPlayers": 1,
+      "maxPlayers": 6,
+      "minPlayTime": 15,
+      "maxPlayTime": 20,
+      "minAge": 10,
+      "complexity": 1,
+      "publisher": "Flatout Games / AEG",
+      "year": 2023,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Stop ou encore",
+        "Collection"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "E0F2835B-2548-5EDE-84B7-6C6D0627D6B4",
+      "name": "Camping Season",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 45,
+      "maxPlayTime": 60,
+      "minAge": 10,
+      "complexity": 3,
+      "publisher": "Sweaterbear Games",
+      "year": 2024,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement de tuiles",
+        "Gestion de ressources"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "9A41B1FF-E719-5340-A57A-C715A11967E7",
+      "name": "Distilled",
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "minPlayTime": 30,
+      "maxPlayTime": 150,
+      "minAge": 14,
+      "complexity": 3,
+      "publisher": "Matagot / Paverson",
+      "year": 2023,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Gestion de ressources",
+        "Construction de moteur"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "B1C4AF01-DFD3-5A6C-B29B-FED20418591E",
+      "name": "Forest Shuffle",
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "minPlayTime": 40,
+      "maxPlayTime": 60,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Lookout Games",
+      "year": 2023,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Construction de moteur",
+        "Combinaisons de cartes"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "8C534C62-0E57-5BBE-963A-F520A173B919",
+      "name": "Propolis",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 15,
+      "maxPlayTime": 30,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Flatout Games / AEG",
+      "year": 2025,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement d'ouvriers",
+        "Construction de moteur"
+      ],
+      "bestPlayerCount": 3,
+      "status": "owned"
+    },
+    {
+      "id": "849E839A-47ED-5628-BA49-CF40A8535D9F",
+      "name": "Fort",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 20,
+      "maxPlayTime": 40,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Leder Games",
+      "year": 2020,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Deck-building"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "AB0C6ED4-827D-5691-83A3-30A5FE44DCDA",
+      "name": "Innovation",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 45,
+      "maxPlayTime": 60,
+      "minAge": 14,
+      "complexity": 3,
+      "publisher": "Asmadi Games",
+      "year": 2010,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Construction de moteur",
+        "Combinaisons de cartes"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "D234B552-DFED-5D30-AA44-F28DE0810307",
+      "name": "Château Combo",
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "minPlayTime": 20,
+      "maxPlayTime": 30,
+      "minAge": 8,
+      "complexity": 2,
+      "publisher": "Catch Up Games",
+      "year": 2023,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Combinaisons de cartes",
+        "Construction de moteur"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "8B1E9736-AF4A-518C-A36F-354B01C86C3A",
+      "name": "Welcome… (to your perfect home)",
+      "minPlayers": 1,
+      "maxPlayers": 100,
+      "minPlayTime": 25,
+      "maxPlayTime": 25,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Blue Cocker",
+      "year": 2018,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Flip & write"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "F4C9269A-28E1-5FF1-A3DD-CEFDB903BA9C",
+      "name": "Welcome to the Moon",
+      "minPlayers": 1,
+      "maxPlayers": 6,
+      "minPlayTime": 25,
+      "maxPlayTime": 25,
+      "minAge": 10,
+      "complexity": 3,
+      "publisher": "Blue Cocker",
+      "year": 2021,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Flip & write",
+        "Campagne"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "11265E9B-03DD-558E-A8B0-04C36BCD7FCD",
+      "name": "Scholars of the South Tigris",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 60,
+      "maxPlayTime": 90,
+      "minAge": 12,
+      "complexity": 4,
+      "publisher": "Renegade / Garphill Games",
+      "year": 2023,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement d'ouvriers",
+        "Gestion de main"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "3F385272-8753-55DB-A44B-5A2B1F094477",
+      "name": "Intarsia",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 40,
+      "maxPlayTime": 60,
+      "minAge": 10,
+      "complexity": 3,
+      "publisher": "Deep Print Games / Pegasus",
+      "year": 2024,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Abstrait",
+        "Placement de tuiles"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "98EC8D46-E956-5948-B8F3-00C421864CCA",
+      "name": "Ice and Idols",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 45,
+      "maxPlayTime": 60,
+      "minAge": 14,
+      "publisher": "Inside Up Games",
+      "playStyles": [
+        "competitive"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "C62F1B97-79A4-578E-81E7-4DB5410CB9C0",
+      "name": "Les Aventuriers du Rail",
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "minPlayTime": 30,
+      "maxPlayTime": 60,
+      "minAge": 8,
+      "complexity": 2,
+      "publisher": "Days of Wonder",
+      "year": 2004,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Collection",
+        "Réseau de routes"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "7E06D889-0FBE-5414-844F-ABB3DD186604",
+      "name": "Azul – Pavillon d'été",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 30,
+      "maxPlayTime": 45,
+      "minAge": 8,
+      "complexity": 2,
+      "publisher": "Next Move / Plan B",
+      "year": 2019,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Draft",
+        "Placement de tuiles"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "773AA0E2-8189-50F4-815E-2C15A2DF7C57",
+      "name": "Azul – Le Jardin de la Reine",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 45,
+      "maxPlayTime": 60,
+      "minAge": 10,
+      "complexity": 3,
+      "publisher": "Next Move / Plan B",
+      "year": 2021,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Draft",
+        "Placement de tuiles"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "D3F67DFF-41B9-5CE6-B9F2-99456549712D",
+      "name": "Azul – Les Vitraux de Sintra",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 30,
+      "maxPlayTime": 45,
+      "minAge": 8,
+      "complexity": 2,
+      "publisher": "Next Move / Plan B",
+      "year": 2018,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Draft",
+        "Placement de tuiles"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "025C47D5-D058-55E1-ADB4-CCC8B0934715",
+      "name": "Fromage",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 30,
+      "maxPlayTime": 45,
+      "minAge": 14,
+      "complexity": 3,
+      "publisher": "R2i Games",
+      "year": 2024,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement d'ouvriers"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "BB2B6E39-1267-5FE7-AD9B-6663B67A20FE",
+      "name": "World Wonders",
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "minPlayTime": 70,
+      "maxPlayTime": 70,
+      "minAge": 10,
+      "complexity": 3,
+      "publisher": "Arcane Wonders / Super Meeple",
+      "year": 2022,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement de tuiles",
+        "Gestion de ressources"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "6932F51F-7DB3-56C7-ACD6-6E62182C73EE",
+      "name": "Bunny Kingdom",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 40,
+      "maxPlayTime": 60,
+      "minAge": 12,
+      "complexity": 2,
+      "publisher": "Iello",
+      "year": 2017,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Draft",
+        "Contrôle de territoire"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "F080B42B-B34E-5451-A745-F4B48A824084",
+      "name": "Century – La Route des épices",
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "minPlayTime": 30,
+      "maxPlayTime": 45,
+      "minAge": 8,
+      "complexity": 2,
+      "publisher": "Plan B Games",
+      "year": 2017,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Construction de moteur",
+        "Gestion de main",
+        "Commerce"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "FF2B853A-AB9B-5C4D-9B76-1E9D47DE2DD8",
+      "name": "Life of the Amazonia",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 60,
+      "maxPlayTime": 150,
+      "minAge": 14,
+      "complexity": 3,
+      "publisher": "Bad Comet",
+      "year": 2023,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement de tuiles",
+        "Gestion de ressources"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "DC7B1AC1-B57A-59A1-8BDA-70E3049958C1",
+      "name": "Smartphone Inc.",
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "minPlayTime": 60,
+      "maxPlayTime": 90,
+      "minAge": 12,
+      "complexity": 4,
+      "publisher": "Cosmodrome Games / Arcane Wonders",
+      "year": 2018,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Programmation",
+        "Contrôle de territoire"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "B472F241-0525-505A-AD6D-CF3104EC5614",
+      "name": "Rajas of the Ganges",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 45,
+      "maxPlayTime": 75,
+      "minAge": 12,
+      "complexity": 3,
+      "publisher": "HUCH!",
+      "year": 2017,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Placement d'ouvriers",
+        "Gestion de dés"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "65FEA59A-4E4A-5F1A-9765-E1FDCC5603E6",
+      "name": "Empires du Nord",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 45,
+      "maxPlayTime": 90,
+      "minAge": 10,
+      "complexity": 3,
+      "publisher": "Portal Games",
+      "year": 2019,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Construction de moteur"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "20979893-45E8-5E3D-B6D1-830688F26BA8",
+      "name": "My City",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Kosmos",
+      "year": 2020,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Legacy",
+        "Polyominos"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "77F7570F-C42E-5FC3-BB2E-8632FE6EF8BA",
+      "name": "Atlantes",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 60,
+      "maxPlayTime": 60,
+      "minAge": 14,
+      "complexity": 3,
+      "publisher": "Gigamic",
+      "year": 2020,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "7FFBB937-96CA-52F7-B8D7-3CD38E389897",
+      "name": "Puerto Rico 1897",
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "minPlayTime": 90,
+      "maxPlayTime": 150,
+      "minAge": 12,
+      "complexity": 4,
+      "publisher": "alea / Ravensburger",
+      "year": 2022,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Sélection de rôles",
+        "Construction de moteur"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "23789FD7-56CF-5FD8-8FA9-2E67AD365FBF",
+      "name": "Jamaica",
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "minPlayTime": 30,
+      "maxPlayTime": 60,
+      "minAge": 8,
+      "complexity": 2,
+      "publisher": "GameWorks",
+      "year": 2007,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Course"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "3CD7D649-0ACA-5F01-AC9F-81DF71F9A6BF",
+      "name": "After Us",
+      "minPlayers": 1,
+      "maxPlayers": 6,
+      "minPlayTime": 40,
+      "maxPlayTime": 60,
+      "minAge": 12,
+      "complexity": 2,
+      "publisher": "Catch Up Games",
+      "year": 2023,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Deck-building"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "6DAC6EEB-2ADE-5FA8-92E6-AB1952346EA6",
+      "name": "New York Zoo",
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "minPlayTime": 30,
+      "maxPlayTime": 60,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Feuerland / Super Meeple",
+      "year": 2020,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Polyominos"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "19368AD6-17F6-5F2F-979C-9AC954C537EE",
+      "name": "Pantheum",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 45,
+      "maxPlayTime": 60,
+      "minAge": 12,
+      "complexity": 3,
+      "publisher": "Archwood Games",
+      "year": 2025,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "92F1F829-6C44-52E7-A00B-0162F1C0CF19",
+      "name": "Honey Buzz",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 45,
+      "maxPlayTime": 90,
+      "minAge": 10,
+      "complexity": 3,
+      "publisher": "Elf Creek Games",
+      "year": 2020,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement d'ouvriers",
+        "Placement de tuiles"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "48D9976A-70C5-5296-976B-3A5442A96436",
+      "name": "The White Castle",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 45,
+      "maxPlayTime": 80,
+      "minAge": 12,
+      "complexity": 4,
+      "publisher": "Devir",
+      "year": 2023,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement de dés",
+        "Construction de moteur"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "BF2523BC-3E87-592F-8CF8-D82D43DC3AF1",
+      "name": "Harmonies",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 30,
+      "maxPlayTime": 45,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Libellud",
+      "year": 2024,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement de tuiles",
+        "Collection"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "A447874E-C467-562C-BB7B-47BEAA1F9A92",
+      "name": "Let's Go! To Japan",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 45,
+      "maxPlayTime": 60,
+      "minAge": 10,
+      "complexity": 3,
+      "publisher": "AEG",
+      "year": 2024,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Gestion de main",
+        "Collection"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "9DDFB1EB-09C0-590A-8502-2EC65BBF7D25",
+      "name": "Fit to Print",
+      "minPlayers": 1,
+      "maxPlayers": 6,
+      "minPlayTime": 30,
+      "maxPlayTime": 45,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Flatout Games / AEG",
+      "year": 2024,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Temps réel",
+        "Placement de tuiles"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "2F41D638-1F03-50D1-8695-8A4D4247F57F",
+      "name": "Undergrove",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 60,
+      "maxPlayTime": 75,
+      "minAge": 10,
+      "complexity": 3,
+      "publisher": "AEG",
+      "year": 2024,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement de tuiles",
+        "Placement d'ouvriers"
+      ],
+      "bestPlayerCount": 3,
+      "status": "owned"
+    },
+    {
+      "id": "F5771E9E-2A45-5F49-BE2D-5810FD9D70CC",
+      "name": "Paladins du Royaume de l'Ouest",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 90,
+      "maxPlayTime": 90,
+      "minAge": 12,
+      "complexity": 5,
+      "publisher": "Garphill Games / Pixie Games",
+      "year": 2019,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement d'ouvriers"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "85072652-DF45-57FF-90CE-D83377C48701",
+      "name": "Nocturne",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 30,
+      "maxPlayTime": 45,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Flatout Games / AEG",
+      "year": 2024,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Enchères",
+        "Collection"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "A3E45030-83FE-5D2A-B11D-5060E538D53F",
+      "name": "Cascadia",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 30,
+      "maxPlayTime": 45,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Flatout Games / AEG",
+      "year": 2021,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Draft",
+        "Placement de tuiles"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "6354DB08-AB3C-5DB8-BD1B-72B604380AB4",
+      "name": "River Valley Glassworks",
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "minPlayTime": 25,
+      "maxPlayTime": 45,
+      "minAge": 8,
+      "complexity": 2,
+      "publisher": "Allplay",
+      "year": 2024,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Collection"
+      ],
+      "bestPlayerCount": 2,
+      "status": "owned"
+    },
+    {
+      "id": "3B4AE2FF-D37C-5629-9433-F892A18CEF11",
+      "name": "Les Charlatans de Belcastel",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 45,
+      "maxPlayTime": 45,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Schmidt",
+      "year": 2018,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Stop ou encore",
+        "Pioche dans un sac"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "CABE5B10-749C-56CA-9AC7-4079F5A5E48B",
+      "name": "Everdell – Silverfrost (Essentials Edition)",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 40,
+      "maxPlayTime": 80,
+      "minAge": 10,
+      "complexity": 3,
+      "publisher": "Starling Games",
+      "year": 2025,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement d'ouvriers",
+        "Construction de moteur"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "7FDCEB28-9E75-5BFF-880D-624BE14A3FC5",
+      "name": "Great Western Trail",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 75,
+      "maxPlayTime": 150,
+      "minAge": 12,
+      "complexity": 5,
+      "publisher": "Plan B / eggertspiele",
+      "year": 2016,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Deck-building",
+        "Gestion de ressources"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "ABF9AC46-4366-535D-B554-F34346C9A7D3",
+      "name": "Terraforming Mars",
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "minPlayTime": 120,
+      "maxPlayTime": 120,
+      "minAge": 12,
+      "complexity": 4,
+      "publisher": "FryxGames / Intrafin",
+      "year": 2016,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Construction de moteur",
+        "Placement de tuiles"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "ACEFF436-BA20-5A62-BABF-8286B59266FA",
+      "name": "Evacuation",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 90,
+      "maxPlayTime": 120,
+      "minAge": 14,
+      "complexity": 4,
+      "publisher": "Rio Grande Games",
+      "year": 2023,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Gestion de ressources"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "B19A32D5-A509-58C4-BDE7-CB13129981DA",
+      "name": "Lost Ruins of Arnak",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 30,
+      "maxPlayTime": 120,
+      "minAge": 12,
+      "complexity": 3,
+      "publisher": "Czech Games Edition",
+      "year": 2020,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Deck-building",
+        "Placement d'ouvriers"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "0459C0F9-A297-5024-AF24-61DF3A22AC1D",
+      "name": "Endless Winter",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 30,
+      "maxPlayTime": 120,
+      "minAge": 14,
+      "complexity": 4,
+      "publisher": "Fantasia Games",
+      "year": 2022,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Deck-building",
+        "Placement d'ouvriers"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "E886BDD9-3E49-5B0F-81F4-04313EE75C6E",
+      "name": "Ark Nova",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 90,
+      "maxPlayTime": 150,
+      "minAge": 14,
+      "complexity": 5,
+      "publisher": "Feuerland / Super Meeple",
+      "year": 2021,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Construction de moteur",
+        "Gestion de main"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "DD8AF9B8-1112-505A-9713-C7CBFF97AC3B",
+      "name": "Root",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 60,
+      "maxPlayTime": 90,
+      "minAge": 10,
+      "complexity": 5,
+      "publisher": "Leder Games / Matagot",
+      "year": 2018,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Asymétrique",
+        "Contrôle de territoire"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "2CC57F4B-79A0-5D2D-805F-FC34570FF999",
+      "name": "The A.R.T. Project",
+      "minPlayers": 1,
+      "maxPlayers": 6,
+      "minPlayTime": 40,
+      "maxPlayTime": 40,
+      "minAge": 12,
+      "complexity": 2,
+      "publisher": "Lumberjacks Studio",
+      "year": 2023,
+      "playStyles": [
+        "cooperative",
+        "solo"
+      ],
+      "mechanics": [
+        "Gestion de main"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "27C1D985-D281-5D9D-B3F1-E5C41D4F1F33",
+      "name": "Horrified (Universal Monsters)",
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "minPlayTime": 60,
+      "maxPlayTime": 60,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Ravensburger",
+      "year": 2019,
+      "playStyles": [
+        "cooperative",
+        "solo"
+      ],
+      "mechanics": [
+        "Points d'action"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "129BF354-068A-59D7-A85A-80E9126B627E",
+      "name": "Pandemic",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "minPlayTime": 45,
+      "maxPlayTime": 45,
+      "minAge": 8,
+      "complexity": 3,
+      "publisher": "Z-Man Games",
+      "year": 2008,
+      "playStyles": [
+        "cooperative"
+      ],
+      "mechanics": [
+        "Points d'action",
+        "Collection"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "1ED957AA-4BF8-5892-858D-7FC5FBC146EA",
+      "name": "Sub Terra",
+      "minPlayers": 1,
+      "maxPlayers": 6,
+      "minPlayTime": 60,
+      "maxPlayTime": 60,
+      "minAge": 12,
+      "complexity": 2,
+      "publisher": "Inside the Box",
+      "year": 2017,
+      "playStyles": [
+        "cooperative",
+        "solo"
+      ],
+      "mechanics": [
+        "Exploration",
+        "Points d'action"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "FD5634A1-FBC8-5C65-A287-3238E8D73AD3",
+      "name": "Sub Terra II",
+      "minPlayers": 1,
+      "maxPlayers": 6,
+      "minPlayTime": 60,
+      "maxPlayTime": 60,
+      "minAge": 12,
+      "complexity": 2,
+      "publisher": "Inside the Box",
+      "year": 2020,
+      "playStyles": [
+        "cooperative",
+        "solo"
+      ],
+      "mechanics": [
+        "Exploration",
+        "Points d'action"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "90212003-A034-5ECC-A46B-E87115E97ABF",
+      "name": "Atlantis Rising",
+      "minPlayers": 1,
+      "maxPlayers": 7,
+      "minPlayTime": 60,
+      "maxPlayTime": 120,
+      "minAge": 10,
+      "complexity": 3,
+      "publisher": "Elf Creek Games",
+      "year": 2019,
+      "playStyles": [
+        "cooperative",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement d'ouvriers"
+      ],
+      "bestPlayerCount": 4,
+      "status": "owned"
+    },
+    {
+      "id": "D5615DE7-B706-5F04-813C-7F3A56624696",
+      "name": "Paleo",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 45,
+      "maxPlayTime": 60,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Z-Man Games",
+      "year": 2020,
+      "playStyles": [
+        "cooperative",
+        "solo"
+      ],
+      "mechanics": [
+        "Exploration",
+        "Gestion de main"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "4BEE345F-0762-5B02-B0D3-7068FE039588",
+      "name": "Robinson Crusoé",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 60,
+      "maxPlayTime": 120,
+      "minAge": 14,
+      "complexity": 5,
+      "publisher": "Portal Games",
+      "year": 2012,
+      "playStyles": [
+        "cooperative",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement d'ouvriers",
+        "Narratif"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "2D07075D-1F59-57C7-9FD7-4958505E6356",
+      "name": "Forgotten Waters",
+      "minPlayers": 3,
+      "maxPlayers": 7,
+      "minPlayTime": 120,
+      "maxPlayTime": 240,
+      "minAge": 14,
+      "complexity": 2,
+      "publisher": "Plaid Hat Games",
+      "year": 2020,
+      "playStyles": [
+        "cooperative"
+      ],
+      "mechanics": [
+        "Narratif",
+        "Application"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "8BC8A628-F0D8-5148-98F4-A108F1BF1EE1",
+      "name": "Agricola – La Big Box",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minPlayTime": 30,
+      "maxPlayTime": 150,
+      "minAge": 12,
+      "complexity": 5,
+      "publisher": "Lookout / Funforge",
+      "year": 2016,
+      "playStyles": [
+        "competitive",
+        "solo"
+      ],
+      "mechanics": [
+        "Placement d'ouvriers"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "51D290B0-599F-564F-B442-8933EF5AF003",
+      "name": "Caper Europe",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Keymaster Games",
+      "year": 2022,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Draft"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "9338126F-7CE5-503F-9025-FA6BF4AE1439",
+      "name": "Carcassonne",
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "minPlayTime": 35,
+      "maxPlayTime": 35,
+      "minAge": 7,
+      "complexity": 2,
+      "publisher": "Z-Man Games",
+      "year": 2000,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Placement de tuiles",
+        "Majorités"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "0C44FA52-C359-5B05-A5EC-E0154A7BBBC4",
+      "name": "Tacta",
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "minPlayTime": 20,
+      "maxPlayTime": 20,
+      "minAge": 7,
+      "complexity": 1,
+      "publisher": "USAopoly",
+      "playStyles": [
+        "competitive"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "82F2AB92-4B97-52C7-B1C7-CECC77767F37",
+      "name": "Splendor Duel",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Space Cowboys",
+      "year": 2022,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Collection",
+        "Construction de moteur"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "C45448A6-F836-5D2F-9CEB-7D467698C2E3",
+      "name": "Jaipur",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Space Cowboys",
+      "year": 2009,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Collection",
+        "Commerce"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "BA248F58-BFDF-57BA-8E8D-66A3539C8DBD",
+      "name": "Patchwork",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "minPlayTime": 15,
+      "maxPlayTime": 30,
+      "minAge": 8,
+      "complexity": 2,
+      "publisher": "Lookout / Funforge",
+      "year": 2014,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Polyominos"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "2A47A0D0-82D1-527A-A700-1AAE128A43EC",
+      "name": "7 Wonders Duel",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "minAge": 10,
+      "complexity": 3,
+      "publisher": "Repos Production",
+      "year": 2015,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Draft",
+        "Construction de moteur"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "D588CC61-4E34-5917-B6D3-FC89DF62513D",
+      "name": "Bang! Duel",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "minAge": 8,
+      "complexity": 2,
+      "publisher": "dV Giochi",
+      "year": 2019,
+      "playStyles": [
+        "competitive"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "E072B9B6-FD1A-50C6-853F-A2CBF25A003E",
+      "name": "Toy Battle",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "minPlayTime": 15,
+      "maxPlayTime": 30,
+      "minAge": 8,
+      "complexity": 2,
+      "publisher": "Repos Production",
+      "year": 2025,
+      "playStyles": [
+        "competitive"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "0F769BEC-EED9-532A-ABB0-CA8A0E1A3759",
+      "name": "Sky Team",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "minPlayTime": 15,
+      "maxPlayTime": 15,
+      "minAge": 12,
+      "complexity": 2,
+      "publisher": "Le Scorpion Masqué",
+      "year": 2023,
+      "playStyles": [
+        "cooperative"
+      ],
+      "mechanics": [
+        "Placement de dés",
+        "Communication limitée"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "89D3A101-96FD-5D4C-ADDF-040138A12843",
+      "name": "Mr. Jack",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "minAge": 9,
+      "complexity": 2,
+      "publisher": "Hurrican",
+      "year": 2006,
+      "playStyles": [
+        "competitive"
+      ],
+      "mechanics": [
+        "Déduction",
+        "Asymétrique"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "07A04B1B-795D-54A3-97EC-1F13AEE4C92D",
+      "name": "Everdell Duo",
+      "minPlayers": 1,
+      "maxPlayers": 2,
+      "minPlayTime": 30,
+      "maxPlayTime": 45,
+      "minAge": 10,
+      "complexity": 2,
+      "publisher": "Tabletop Tycoon",
+      "year": 2024,
+      "mechanics": [
+        "Placement d'ouvriers",
+        "Construction de moteur"
+      ],
+      "status": "owned"
+    },
+    {
+      "id": "CE3D8058-423B-58EE-865E-720499E5FD8E",
+      "name": "Escape Room – Le Jeu (avec le Timer)",
+      "minPlayers": 3,
+      "maxPlayers": 5,
+      "minPlayTime": 60,
+      "maxPlayTime": 60,
+      "minAge": 16,
+      "complexity": 2,
+      "publisher": "Identity Games",
+      "playStyles": [
+        "cooperative"
+      ],
+      "mechanics": [
+        "Énigmes",
+        "Temps réel"
+      ],
+      "notes": "Boîte de base : le Timer (60 min) et le décodeur servent aux extensions.",
+      "status": "owned"
+    },
+    {
+      "id": "A096B8FE-81C1-5EF8-9C3B-65B51805807B",
+      "name": "Escape Room – Le Magicien",
+      "minPlayers": 3,
+      "maxPlayers": 5,
+      "minPlayTime": 60,
+      "maxPlayTime": 60,
+      "minAge": 16,
+      "complexity": 2,
+      "publisher": "Identity Games",
+      "playStyles": [
+        "cooperative"
+      ],
+      "mechanics": [
+        "Énigmes",
+        "Temps réel"
+      ],
+      "notes": "Extension : nécessite la boîte de base (Timer).",
+      "status": "owned"
+    },
+    {
+      "id": "4A9B6892-4231-5F96-B646-754AAE048C15",
+      "name": "Escape Room – Le Casse",
+      "minPlayers": 3,
+      "maxPlayers": 5,
+      "minPlayTime": 60,
+      "maxPlayTime": 60,
+      "minAge": 16,
+      "complexity": 2,
+      "publisher": "Identity Games",
+      "playStyles": [
+        "cooperative"
+      ],
+      "mechanics": [
+        "Énigmes",
+        "Temps réel"
+      ],
+      "notes": "Extension : nécessite la boîte de base (Timer).",
+      "status": "owned"
+    },
+    {
+      "id": "ED028415-8373-5733-A8F8-80514C62EC5D",
+      "name": "Escape Room – Station Spatiale",
+      "minPlayers": 3,
+      "maxPlayers": 5,
+      "minPlayTime": 60,
+      "maxPlayTime": 60,
+      "minAge": 16,
+      "complexity": 2,
+      "publisher": "Identity Games",
+      "playStyles": [
+        "cooperative"
+      ],
+      "mechanics": [
+        "Énigmes",
+        "Temps réel"
+      ],
+      "notes": "Extension : nécessite la boîte de base (Timer).",
+      "status": "owned"
+    }
+  ]
+}

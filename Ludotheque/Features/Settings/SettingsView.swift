@@ -1,10 +1,11 @@
 import SwiftUI
 
-/// App settings. Backup (export / import) will live here.
+/// App settings: backup import, sample games, about.
 struct SettingsView: View {
     var body: some View {
         NavigationStack {
             Form {
+                BackupSection()
                 SampleGamesSection()
 
                 Section("À propos") {

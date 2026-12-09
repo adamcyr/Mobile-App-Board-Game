@@ -31,8 +31,9 @@ Ludotheque/                    App target sources — any file added here is com
     GameDetail/                Game sheet: badges, rules (Markdown), setup checklist
     GameEditor/                Add / edit form with validation
     Settings/                  JSON export / import, sample data management, about
-  Shared/                      Reusable code: Components/ (views), SampleData/ (first-launch
-                               example games, seeder, preview container), formatters, Markdown, backup
+  Shared/                      Reusable code: Design/ (tokens, palettes), Components/ (views),
+                               SampleData/ (first-launch example games, seeder, preview container),
+                               formatters, Markdown, backup
   Resources/Assets.xcassets    App icon, accent color
 LudothequeTests/               Swift Testing unit tests (`@testable import Ludotheque`)
 ```
@@ -52,6 +53,11 @@ build settings (and keep it valid: Xcode cannot open a malformed `pbxproj`).
 - **Markdown**: `Shared/Markdown/MarkdownParser` handles the block subset (headings, paragraphs,
   bullet / numbered lists nested by 2-space indentation); inline styles are rendered with
   `AttributedString(markdown:)`. Extend the parser (with tests) rather than adding a dependency.
+- **Editing** goes through `GameDraft` (a value copy of a game with validation); nothing touches the
+  model until the user saves. Cover photos come from VisionKit's document camera (device only, edge
+  detection and crop) or `PhotosPicker`, then `CoverImageProcessor` downsizes them (1600 px max, JPEG).
+- **Deleting a displayed game**: pop the screen first, delete in `onDisappear` (never delete a model
+  that a visible view still reads).
 - **Filtering is done in memory** on the fetched games (a personal collection is small, and
   SwiftData predicates cannot query arrays of Codable values).
 
@@ -72,6 +78,11 @@ build settings (and keep it valid: Xcode cannot open a malformed `pbxproj`).
   with defaults) so new fields can be added later.
 - The JSON backup format (`BackupDocument`, with a `formatVersion`) is a separate DTO layer,
   decoupled from the SwiftData models.
+  Every game field except `name` is optional: on import, games are matched by `id` and a missing
+  field keeps the current value (so partial files, e.g. characteristics only, can be merged).
+  Nothing is deleted by an import. `collection/ma-collection.json` is the owner's collection in
+  this format (ids are stable UUIDv5 from the name); `ma-collection-images.json` (box covers) and
+  `ma-collection-regles.json` (rules overview + setup steps) are partial files for the same games.
 
 ### Planned features (do not block them)
 
@@ -79,6 +90,23 @@ Play history (dates, players, winner, scores) · "What do we play tonight?" sugg
 (reuses the collection filters) · import from an online source (e.g. BoardGameGeek) ·
 iCloud/CloudKit family sync · game tools (timer, first-player picker, score counter) ·
 barcode scan to add a game.
+
+## Visual style ("Vitrine")
+
+Mockups: https://claude.ai/artifact/3jksze9JnNPQQTdKnZyPju (owner-only canvas).
+
+- Simple but vibrant: white / system background, heavy black titles, **one accent color: green**
+  (`AccentColor` asset, #0B7F57 light / #1FA571 dark). Strong colors come from the covers.
+- Covers are the hero: square cards in a 2-column grid (1 column at accessibility sizes), a large
+  cover on the game sheet with the content in a rounded panel overlapping it.
+- Games without a photo get a sober generated cover (`GeneratedCoverView`: deep color, thin inset
+  frame, small die, serif title) from a stable `CoverPalette` picked from the game's `id` (FNV-1a
+  hash). The palette also colors the game's setup progress card.
+- "Photos des boîtes" (`CoverPhotoQueueView`, Collection toolbar) chains box photos: tap a game,
+  the VisionKit scanner opens, the photo is saved. Scanner and image downsizing live in `Shared/Photos/`.
+- Layout constants live in `Shared/Design/DesignTokens.swift`; use them instead of magic numbers.
+- Key numbers are tiles (`GameStatsView`), secondary traits are capsule chips (`GameBadgeView`),
+  complexity is five pips (`ComplexityPipsView`).
 
 ## UX conventions
 
