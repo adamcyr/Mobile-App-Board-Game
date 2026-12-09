@@ -13,13 +13,13 @@ struct CollectionFilterSheet: View {
                 Section {
                     Picker("Nombre de joueurs", selection: $filter.playerCount) {
                         Text("Peu importe").tag(Int?.none)
-                        ForEach(CollectionFilter.playerCountOptions, id: \.self) { count in
+                        ForEach(Self.options(CollectionFilter.playerCountOptions, including: filter.playerCount), id: \.self) { count in
                             Text(GameFormatter.playerCount(min: count, max: count)).tag(Int?.some(count))
                         }
                     }
                     Picker("Temps disponible", selection: $filter.availableTime) {
                         Text("Peu importe").tag(Int?.none)
-                        ForEach(CollectionFilter.availableTimeOptions, id: \.self) { minutes in
+                        ForEach(Self.options(CollectionFilter.availableTimeOptions, including: filter.availableTime), id: \.self) { minutes in
                             Text(GameFormatter.playTime(min: minutes, max: minutes)).tag(Int?.some(minutes))
                         }
                     }
@@ -100,6 +100,13 @@ struct CollectionFilterSheet: View {
                 .background(.bar)
             }
         }
+    }
+
+    /// The picker choices, plus the current value when a smart search set one that is not listed
+    /// (e.g. 40 minutes), so the picker can show it.
+    nonisolated static func options(_ options: [Int], including value: Int?) -> [Int] {
+        guard let value, !options.contains(value) else { return options }
+        return (options + [value]).sorted()
     }
 
     private var resultButtonTitle: String {

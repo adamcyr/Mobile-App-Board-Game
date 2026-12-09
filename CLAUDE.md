@@ -63,6 +63,12 @@ build settings (and keep it valid: Xcode cannot open a malformed `pbxproj`).
   `CollectionSearch` (accent-insensitive, every word must match), `CollectionFilter` (reusable
   by the planned suggestion feature) and `CollectionSort` in `CollectionQuery`. Sort order and
   grid / list layout are kept in `@AppStorage`; search and filters reset at launch.
+- **Smart search** (`Features/Collection/SmartSearch/`): a sentence typed in the search field
+  ("un jeu coop rapide pour 5") becomes a `SmartSearchInterpretation` (a `CollectionFilter` plus
+  keywords). `SmartSearchInterpreter` uses Apple's on-device model (`FoundationModels`, guarded by
+  `#if canImport` and `@available(iOS 26.0, *)`, free and private) when Apple Intelligence is
+  available, otherwise the tested French rules of `SmartSearchParser`. Keywords matching no game
+  are dropped (`resolved(against:)`). No network, no API key.
 - A game can be deleted from Settings while it is shown in the Collection tab: `CollectionView`
   drives its `NavigationStack` with a path and pops deleted games.
 
