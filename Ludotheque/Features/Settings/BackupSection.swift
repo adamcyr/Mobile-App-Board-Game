@@ -23,7 +23,9 @@ struct BackupSection: View {
             } label: {
                 Label("Importer des jeux (JSON)", systemImage: "square.and.arrow.down")
             }
-            .fileImporter(isPresented: $isPickingFile, allowedContentTypes: [.json]) { result in
+            // Any file can be picked: a JSON file received by AirDrop or saved from another app is not
+            // always typed as JSON. The content is validated when decoding.
+            .fileImporter(isPresented: $isPickingFile, allowedContentTypes: [.json, .plainText, .data]) { result in
                 readFile(result)
             }
             .confirmationDialog(
