@@ -163,5 +163,57 @@ struct BackupImporterTests {
     @Test func describesTheSummaryInFrench() {
         let text = BackupSection.describe(BackupImporter.Summary(added: 3, updated: 1, skipped: 0))
         #expect(text == "3 jeux ajoutés, 1 jeu mis à jour.")
+        let withDeletion = BackupSection.describe(BackupImporter.Summary(added: 0, updated: 2, skipped: 1, deleted: 5))
+        #expect(withDeletion == "0 jeux ajoutés, 2 jeux mis à jour, 5 jeux supprimés, 1 entrée sans nom ignorée.")
+    }
+
+    @Test func mergeNeverDeletes() throws {
+        context.insert(BoardGame(name: "Absent du fichier"))
+        let summary = try BackupImporter.importGames(from: BackupDocument(games: [BackupGame(name: "Azul")]), into: context)
+
+        #expect(summary.deleted == 0)
+        #expect(try allGames().map(\.name) == ["Absent du fichier", "Azul"])
+    }
+
+    @Test func replaceDeletesGamesAbsentFromTheFileAndUpdatesTheOthers() throws {
+        let kept = BoardGame(name: "Azul", isFavorite: true)
+        context.insert(kept)
+        context.insert(BoardGame(name: "Absent du fichier"))
+        try context.save()
+
+        var entry = BackupGame(id: kept.id, name: "Azul")
+        entry.maxPlayers = 3
+        let document = BackupDocument(games: [entry, BackupGame(name: "Cascadia")])
+        let summary = try BackupImporter.importGames(from: document, into: context, mode: .replace)
+
+        #expect(summary == BackupImporter.Summary(added: 1, updated: 1, skipped: 0, deleted: 1))
+        let games = try allGames()
+        #expect(games.map(\.name) == ["Azul", "Cascadia"])
+        #expect(games.first?.maxPlayers == 3)
+        #expect(games.first?.isFavorite == true)
+    }
+
+    @Test(arguments: [BackupImporter.Mode.merge, .replace])
+    func previewMatchesTheActualImport(mode: BackupImporter.Mode) throws {
+        let present = BoardGame(name: "Azul")
+        context.insert(present)
+        context.insert(BoardGame(name: "Absent du fichier"))
+        try context.save()
+
+        let newID = UUID()
+        let document = BackupDocument(games: [
+            BackupGame(id: present.id, name: "Azul"),
+            BackupGame(id: newID, name: "Cascadia"),
+            BackupGame(id: newID, name: "Cascadia (doublon)"),
+            BackupGame(name: "Sans id"),
+            BackupGame(name: "  "),
+        ])
+        let existingIDs = Set(try allGames().map(\.id))
+        let preview = BackupImporter.summary(of: document, existingIDs: existingIDs, mode: mode)
+
+        let summary = try BackupImporter.importGames(from: document, into: context, mode: mode)
+
+        #expect(preview == summary)
+        #expect(summary.deleted == (mode == .replace ? 1 : 0))
     }
 }

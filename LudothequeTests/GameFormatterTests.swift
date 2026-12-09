@@ -20,6 +20,15 @@ struct GameFormatterTests {
         #expect(GameFormatter.range(min: 30, max: 30) == "30")
     }
 
+    @Test func formatsGameCount() {
+        #expect(GameFormatter.gameCount(0) == "Aucun jeu")
+        #expect(GameFormatter.gameCount(1) == "1 jeu")
+        #expect(GameFormatter.gameCount(12) == "12 jeux")
+        #expect(GameFormatter.gameCount(12, of: 12) == "12 jeux")
+        #expect(GameFormatter.gameCount(1, of: 118) == "1 jeu sur 118")
+        #expect(GameFormatter.gameCount(12, of: 118) == "12 jeux sur 118")
+    }
+
     @Test func formatsAge() {
         #expect(GameFormatter.minimumAge(8) == "8 ans et +")
     }

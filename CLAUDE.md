@@ -59,7 +59,12 @@ build settings (and keep it valid: Xcode cannot open a malformed `pbxproj`).
 - **Deleting a displayed game**: pop the screen first, delete in `onDisappear` (never delete a model
   that a visible view still reads).
 - **Filtering is done in memory** on the fetched games (a personal collection is small, and
-  SwiftData predicates cannot query arrays of Codable values).
+  SwiftData predicates cannot query arrays of Codable values). The Collection screen combines
+  `CollectionSearch` (accent-insensitive, every word must match), `CollectionFilter` (reusable
+  by the planned suggestion feature) and `CollectionSort` in `CollectionQuery`. Sort order and
+  grid / list layout are kept in `@AppStorage`; search and filters reset at launch.
+- A game can be deleted from Settings while it is shown in the Collection tab: `CollectionView`
+  drives its `NavigationStack` with a path and pops deleted games.
 
 ### SwiftData and future-proofing
 
@@ -80,9 +85,12 @@ build settings (and keep it valid: Xcode cannot open a malformed `pbxproj`).
   decoupled from the SwiftData models.
   Every game field except `name` is optional: on import, games are matched by `id` and a missing
   field keeps the current value (so partial files, e.g. characteristics only, can be merged).
-  Nothing is deleted by an import. `collection/ma-collection.json` is the owner's collection in
-  this format (ids are stable UUIDv5 from the name); `ma-collection-images.json` (box covers) and
-  `ma-collection-regles.json` (rules overview + setup steps) are partial files for the same games.
+  A merge import deletes nothing; a replace import also deletes the games absent from the file
+  (the confirmation shows the counts, computed by `BackupImporter.summary`). Export
+  (`BackupExporter`) writes every field, photos optional, and leaves sample games out.
+  `collection/ma-collection.json` is the owner's collection in this format (ids are stable
+  UUIDv5 from the name); `ma-collection-images.json` (box covers) and `ma-collection-regles.json`
+  (rules overview + setup steps) are partial files for the same games.
 
 ### Planned features (do not block them)
 
@@ -105,6 +113,8 @@ Mockups: https://claude.ai/artifact/3jksze9JnNPQQTdKnZyPju (owner-only canvas).
 - "Photos des boîtes" (`CoverPhotoQueueView`, Collection toolbar) chains box photos: tap a game,
   the VisionKit scanner opens, the photo is saved. Scanner and image downsizing live in `Shared/Photos/`.
 - Layout constants live in `Shared/Design/DesignTokens.swift`; use them instead of magic numbers.
+- App icon (`AppIcon`, light / dark / tinted 1024 px PNGs): deep green, thin inset frame and two
+  dice, echoing the generated covers.
 - Key numbers are tiles (`GameStatsView`), secondary traits are capsule chips (`GameBadgeView`),
   complexity is five pips (`ComplexityPipsView`).
 
@@ -112,9 +122,15 @@ Mockups: https://claude.ai/artifact/3jksze9JnNPQQTdKnZyPju (owner-only canvas).
 
 - `NavigationStack` per tab, native `Form` / `List`, respect safe areas.
 - Support Dynamic Type (no fixed font sizes; use text styles) and dark mode (semantic colors).
+  Sizes tied to text use `@ScaledMetric`; image heights (covers) do not scale, so content stays
+  reachable at accessibility sizes. Fixed white / black is only used on top of covers.
 - Touch targets at least 44 × 44 pt.
 - Every icon-only control and every badge has a VoiceOver label
   (`accessibilityLabel`, combine badge contents with `accessibilityElement(children: .combine)`).
+- Context menu actions are also VoiceOver actions (`gameActions(for:onEdit:onDelete:)`);
+  a long press alone is hard to discover with VoiceOver.
+- Destructive actions ask for confirmation; swipe actions use no destructive role so the row
+  stays until the deletion is confirmed.
 - Use `ContentUnavailableView` for empty states.
 - Previews use `PreviewSampleData.container` (in-memory, filled with the sample games).
 

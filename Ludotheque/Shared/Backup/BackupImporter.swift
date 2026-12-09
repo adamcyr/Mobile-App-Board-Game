@@ -67,22 +67,67 @@ extension BackupGame {
     }
 }
 
-/// Imports a backup into the store, merging by game id: games already present are updated,
-/// the others are added. Nothing is ever deleted.
+/// Imports a backup into the store, matching games by id: games already present are updated
+/// (a field missing from the file keeps its current value), the others are added.
+/// `merge` never deletes anything; `replace` also deletes the games that are not in the file.
 @MainActor
 enum BackupImporter {
+    enum Mode {
+        case merge
+        case replace
+    }
+
     struct Summary: Equatable {
         var added = 0
         var updated = 0
         /// Entries without a name.
         var skipped = 0
+        /// Games absent from the file, deleted by `replace`.
+        var deleted = 0
     }
 
-    static func importGames(from document: BackupDocument, into context: ModelContext) throws -> Summary {
-        let existing = try context.fetch(FetchDescriptor<BoardGame>())
-        var gamesByID = Dictionary(existing.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
+    /// What an import would do, without touching the store (shown before confirming).
+    nonisolated static func summary(of document: BackupDocument, existingIDs: Set<UUID>, mode: Mode) -> Summary {
+        var summary = Summary()
+        var knownIDs = existingIDs
+        if mode == .replace {
+            let fileIDs = fileIDs(in: document)
+            summary.deleted = existingIDs.subtracting(fileIDs).count
+            knownIDs = existingIDs.intersection(fileIDs)
+        }
+        for entry in document.games {
+            if entry.trimmedName.isEmpty {
+                summary.skipped += 1
+            } else if let id = entry.id, knownIDs.contains(id) {
+                summary.updated += 1
+            } else {
+                summary.added += 1
+                if let id = entry.id {
+                    knownIDs.insert(id)
+                }
+            }
+        }
+        return summary
+    }
+
+    static func importGames(
+        from document: BackupDocument,
+        into context: ModelContext,
+        mode: Mode = .merge
+    ) throws -> Summary {
+        var existing = try context.fetch(FetchDescriptor<BoardGame>())
         var summary = Summary()
 
+        if mode == .replace {
+            let fileIDs = fileIDs(in: document)
+            for game in existing where !fileIDs.contains(game.id) {
+                context.delete(game)
+                summary.deleted += 1
+            }
+            existing.removeAll { !fileIDs.contains($0.id) }
+        }
+
+        var gamesByID = Dictionary(existing.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
         for entry in document.games {
             guard !entry.trimmedName.isEmpty else {
                 summary.skipped += 1
@@ -102,5 +147,10 @@ enum BackupImporter {
 
         try context.save()
         return summary
+    }
+
+    /// Ids of the named entries of the file.
+    private nonisolated static func fileIDs(in document: BackupDocument) -> Set<UUID> {
+        Set(document.games.filter { !$0.trimmedName.isEmpty }.compactMap(\.id))
     }
 }

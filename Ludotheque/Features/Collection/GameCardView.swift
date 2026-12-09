@@ -46,13 +46,16 @@ struct GameCardView: View {
 private struct CoverMarks: View {
     let game: BoardGame
 
+    /// Grows with the caption text so the heart stays inside its circle at large sizes.
+    @ScaledMetric(relativeTo: .caption) private var markSize: CGFloat = 28
+
     var body: some View {
         HStack(spacing: 6) {
             if game.isFavorite {
                 Image(systemName: "heart.fill")
                     .font(.caption.weight(.bold))
                     .foregroundStyle(Color.accentColor)
-                    .frame(width: 28, height: 28)
+                    .frame(width: markSize, height: markSize)
                     .background(.white, in: Circle())
             }
             if let statusText {
@@ -60,7 +63,7 @@ private struct CoverMarks: View {
                     .font(.caption.weight(.bold))
                     .foregroundStyle(.black)
                     .padding(.horizontal, 10)
-                    .frame(minHeight: 26)
+                    .frame(minHeight: markSize)
                     .background(.white, in: Capsule())
             }
         }
