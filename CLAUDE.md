@@ -78,6 +78,10 @@ build settings (and keep it valid: Xcode cannot open a malformed `pbxproj`).
   with defaults) so new fields can be added later.
 - The JSON backup format (`BackupDocument`, with a `formatVersion`) is a separate DTO layer,
   decoupled from the SwiftData models.
+  Every game field except `name` is optional: on import, games are matched by `id` and a missing
+  field keeps the current value (so partial files, e.g. characteristics only, can be merged).
+  Nothing is deleted by an import. `collection/ma-collection.json` is the owner's collection in
+  this format (ids are stable UUIDv5 from the name).
 
 ### Planned features (do not block them)
 
