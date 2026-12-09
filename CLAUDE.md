@@ -80,8 +80,10 @@ build settings (and keep it valid: Xcode cannot open a malformed `pbxproj`).
   decoupled from the SwiftData models.
   Every game field except `name` is optional: on import, games are matched by `id` and a missing
   field keeps the current value (so partial files, e.g. characteristics only, can be merged).
-  Nothing is deleted by an import. `collection/ma-collection.json` is the owner's collection in
-  this format (ids are stable UUIDv5 from the name); `ma-collection-images.json` (box covers) and
+  A merge import deletes nothing; a replace import also deletes the games absent from the file
+  (the confirmation shows the counts, computed by `BackupImporter.summary`). Export
+  (`BackupExporter`) writes every field, photos optional, and leaves sample games out.
+  `collection/ma-collection.json` is the owner's collection in this format (ids are stable UUIDv5 from the name); `ma-collection-images.json` (box covers) and
   `ma-collection-regles.json` (rules overview + setup steps) are partial files for the same games.
 
 ### Planned features (do not block them)

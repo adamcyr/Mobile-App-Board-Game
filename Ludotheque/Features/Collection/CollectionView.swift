@@ -15,9 +15,10 @@ struct CollectionView: View {
     @State private var gamePendingDeletion: BoardGame?
     @State private var isShowingPhotoQueue = false
     @State private var isShowingFilters = false
+    @State private var path: [BoardGame] = []
 
     var body: some View {
-        NavigationStack {
+        NavigationStack(path: $path) {
             Group {
                 if games.isEmpty {
                     CollectionEmptyStateView {
@@ -33,6 +34,11 @@ struct CollectionView: View {
                 GameDetailView(game: game)
             }
             .toolbar { toolbarContent }
+            .onChange(of: games) {
+                // A game can be deleted from Settings (replace import, sample games) while its
+                // sheet is open in this tab: pop it rather than keep showing a deleted model.
+                path.removeAll { $0.modelContext == nil || $0.isDeleted }
+            }
             .sheet(isPresented: $isShowingPhotoQueue) {
                 CoverPhotoQueueView()
             }
