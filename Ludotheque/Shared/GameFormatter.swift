@@ -33,6 +33,17 @@ enum GameFormatter {
         min == max ? "\(min) minutes" : "De \(min) à \(max) minutes"
     }
 
+    /// "12 jeux", or "12 jeux sur 118" when only part of the collection is shown.
+    static func gameCount(_ count: Int, of total: Int? = nil) -> String {
+        let shown = switch count {
+        case 0: "Aucun jeu"
+        case 1: "1 jeu"
+        default: "\(count) jeux"
+        }
+        guard let total, total != count else { return shown }
+        return "\(shown) sur \(total)"
+    }
+
     static func minimumAge(_ age: Int) -> String {
         "\(age) ans et +"
     }

@@ -1,14 +1,20 @@
 import SwiftData
 import SwiftUI
 
-/// The user's board games as a grid of covers, sorted by name.
+/// The user's board games, searchable, filterable and sortable, as a grid of covers or a list.
 struct CollectionView: View {
-    @Query(sort: \BoardGame.name) private var games: [BoardGame]
+    @Query private var games: [BoardGame]
     @Environment(\.modelContext) private var modelContext
+
+    @AppStorage("collection.sort") private var sort: CollectionSort = .name
+    @AppStorage("collection.layout") private var layout: CollectionLayout = .grid
+    @State private var searchText = ""
+    @State private var filter = CollectionFilter()
 
     @State private var editorMode: GameEditorMode?
     @State private var gamePendingDeletion: BoardGame?
     @State private var isShowingPhotoQueue = false
+    @State private var isShowingFilters = false
 
     var body: some View {
         NavigationStack {
@@ -18,37 +24,20 @@ struct CollectionView: View {
                         editorMode = .add
                     }
                 } else {
-                    CollectionGridView(
-                        games: games,
-                        onEdit: { editorMode = .edit($0) },
-                        onDelete: { gamePendingDeletion = $0 }
-                    )
+                    results
+                        .searchable(text: $searchText, prompt: "Nom, éditeur, mécanique…")
                 }
-            }
-            .sheet(isPresented: $isShowingPhotoQueue) {
-                CoverPhotoQueueView()
             }
             .navigationTitle("Collection")
             .navigationDestination(for: BoardGame.self) { game in
                 GameDetailView(game: game)
             }
-            .toolbar {
-                if !games.isEmpty {
-                    ToolbarItem(placement: .topBarLeading) {
-                        Button {
-                            isShowingPhotoQueue = true
-                        } label: {
-                            Label("Photos des boîtes", systemImage: "camera")
-                        }
-                    }
-                }
-                ToolbarItem(placement: .primaryAction) {
-                    Button {
-                        editorMode = .add
-                    } label: {
-                        Label("Ajouter un jeu", systemImage: "plus")
-                    }
-                }
+            .toolbar { toolbarContent }
+            .sheet(isPresented: $isShowingPhotoQueue) {
+                CoverPhotoQueueView()
+            }
+            .sheet(isPresented: $isShowingFilters) {
+                CollectionFilterSheet(filter: $filter, resultCount: filteredGames.count)
             }
             .sheet(item: $editorMode) { mode in
                 GameEditorView(mode: mode)
@@ -68,6 +57,80 @@ struct CollectionView: View {
         }
     }
 
+    private var query: CollectionQuery {
+        CollectionQuery(searchText: searchText, filter: filter, sort: sort)
+    }
+
+    private var filteredGames: [BoardGame] {
+        query.apply(to: games)
+    }
+
+    @ViewBuilder
+    private var results: some View {
+        let shown = filteredGames
+        if shown.isEmpty {
+            CollectionNoResultsView(searchText: searchText, isFiltered: filter.isActive) {
+                clearFilters()
+            }
+        } else {
+            let header = CollectionResultsHeader(
+                count: shown.count,
+                total: games.count,
+                isFiltered: filter.isActive,
+                onClearFilters: clearFilters
+            )
+            switch layout {
+            case .grid:
+                CollectionGridView(games: shown, onEdit: edit, onDelete: confirmDeletion) { header }
+            case .list:
+                CollectionListView(games: shown, onEdit: edit, onDelete: confirmDeletion) { header }
+            }
+        }
+    }
+
+    @ToolbarContentBuilder
+    private var toolbarContent: some ToolbarContent {
+        if !games.isEmpty {
+            ToolbarItem(placement: .topBarLeading) {
+                Button {
+                    isShowingPhotoQueue = true
+                } label: {
+                    Label("Photos des boîtes", systemImage: "camera")
+                }
+            }
+        }
+        ToolbarItemGroup(placement: .topBarTrailing) {
+            if !games.isEmpty {
+                Button {
+                    isShowingFilters = true
+                } label: {
+                    Label(
+                        "Filtres",
+                        systemImage: filter.isActive
+                            ? "line.3.horizontal.decrease.circle.fill"
+                            : "line.3.horizontal.decrease.circle"
+                    )
+                }
+                .accessibilityValue(filterAccessibilityValue)
+
+                CollectionDisplayMenu(sort: $sort, layout: $layout)
+            }
+            Button {
+                editorMode = .add
+            } label: {
+                Label("Ajouter un jeu", systemImage: "plus")
+            }
+        }
+    }
+
+    private var filterAccessibilityValue: String {
+        switch filter.activeCount {
+        case 0: "Aucun filtre"
+        case 1: "1 filtre actif"
+        default: "\(filter.activeCount) filtres actifs"
+        }
+    }
+
     private var isConfirmingDeletion: Binding<Bool> {
         Binding(
             get: { gamePendingDeletion != nil },
@@ -79,54 +142,22 @@ struct CollectionView: View {
         )
     }
 
+    private func edit(_ game: BoardGame) {
+        editorMode = .edit(game)
+    }
+
+    private func confirmDeletion(of game: BoardGame) {
+        gamePendingDeletion = game
+    }
+
+    private func clearFilters() {
+        filter = CollectionFilter()
+    }
+
     private func delete(_ game: BoardGame) {
         modelContext.delete(game)
         try? modelContext.save()
         gamePendingDeletion = nil
-    }
-}
-
-private struct CollectionGridView: View {
-    let games: [BoardGame]
-    let onEdit: (BoardGame) -> Void
-    let onDelete: (BoardGame) -> Void
-
-    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
-
-    var body: some View {
-        let columnCount = dynamicTypeSize.isAccessibilitySize ? 1 : 2
-        let columns = Array(repeating: GridItem(.flexible(), spacing: 14, alignment: .top), count: columnCount)
-
-        ScrollView {
-            VStack(alignment: .leading, spacing: 12) {
-                Text(games.count == 1 ? "1 jeu" : "\(games.count) jeux")
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
-
-                LazyVGrid(columns: columns, alignment: .leading, spacing: 22) {
-                    ForEach(games) { game in
-                        NavigationLink(value: game) {
-                            GameCardView(game: game)
-                        }
-                        .buttonStyle(.plain)
-                        .contextMenu {
-                            Button {
-                                onEdit(game)
-                            } label: {
-                                Label("Modifier", systemImage: "pencil")
-                            }
-                            Button(role: .destructive) {
-                                onDelete(game)
-                            } label: {
-                                Label("Supprimer", systemImage: "trash")
-                            }
-                        }
-                    }
-                }
-            }
-            .padding(.horizontal, 20)
-            .padding(.bottom, 24)
-        }
     }
 }
 
